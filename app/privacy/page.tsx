@@ -43,7 +43,7 @@ export default function Privacy() {
       <ul>
         <li><Link href="/base">BASE</Link> requests an Earth texture from <code>raw.githubusercontent.com</code>.</li>
         <li><Link href="/osp">OSP</Link> loads preview video from <code>media.b-tec.org</code>.</li>
-        <li>The security feed requests <code>/api/security-feed</code> on this site. Our server retrieves public CISA vulnerability data; your browser does not contact CISA for that feed.</li>
+        <li>The security feed requests <code>/api/security-feed</code> on this site. Our server retrieves public CISA and NIST NVD vulnerability data; your browser does not contact CISA or NVD for that feed.</li>
         <li>Site fonts are served as site assets. Following an external link, including a payment, project or source link, sends a request to that destination. Those services have their own practices.</li>
       </ul>
       <p>External resource servers receive the corresponding network requests, which can include IP addresses and browser headers. Their settings and retention periods have not been verified. The <a href="#data-console">Data console</a> lists hostnames observed by this browser; its view is partial and excludes server-to-server traffic.</p>

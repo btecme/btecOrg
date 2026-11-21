@@ -1,6 +1,19 @@
 # Security console and WordPress build policy
 
-Updated 2026-11-09. Requested by Brian in the btec-web thread.
+Updated 2026-11-21. Requested by Brian in the btec-web thread.
+
+## 2026-11-21 coverage update
+
+Owner request: the console missed major relevant CVEs (Contact Form 7 6.2.5, Apache 2.4.71, nginx, PHP) and must refresh at least twice daily.
+
+- Refresh: unchanged and already above requirement. `/api/security-feed` revalidates hourly; mounted browsers refresh hourly.
+- CISA KEV selection now uses KEV `dateAdded`, not the CVE identifier year. Older identifiers newly confirmed as exploited (for example CVE-2025-42884 SAP NetWeaver, CVE-2024-10441 Synology DSM) now appear. WordPress group: up to 3 entries added in the past 365 days. Other platforms: up to 8 entries added in the past 90 days (was 4).
+- New "Newly disclosed · web software watchlist" section from the NIST NVD CVE API 2.0, published in the past 30 days. Five requests per refresh, inside the public no-key rate limit (5 requests per rolling 30 seconds): F5 CNA (nginx), exact keyword "Apache HTTP Server", PHP CNA, OpenSSL CNA, keyword "WordPress". `WATCHLIST` in `lib/security-feed.ts` matches each product's own NVD description styles, so add-ons named after a plugin (for example "Ultra Addons for Contact Form 7") are excluded. Plugins: Contact Form 7, WooCommerce, Elementor, Yoast SEO, Gravity Forms, WPForms, Wordfence, Jetpack, Akismet, All in One SEO, LiteSpeed Cache, UpdraftPlus, Really Simple Security.
+- Each product shows its total count, critical/high counts, and the top 3 CVEs (KEV-listed first, then severity, then date), each linked to NVD, plus a vendor advisory link. CVEs also in CISA KEV carry an "Exploited · CISA KEV" label. Severity is shown as text, never color only.
+- Per-source failure: other sources still render and the missing products are named. All NVD sources failing uses the saved snapshot, labeled.
+- The NVD "WordPress" response is about 4 MB, above the 2 MB Next.js data-cache item limit, so Next logs a cache warning and refetches it on each hourly route regeneration. The route output itself (~25 KB) stays ISR-cached for an hour.
+- Snapshot (`data/security-feed-snapshot.json`, saved 2026-11-21) now holds the selected KEV entries, the full KEV ID list for exploited labels, and trimmed watchlist NVD records. It lives in `lib/security-snapshot.ts`, which the client loads only after a failed refresh.
+- Checks: TypeScript, changed-file ESLint, `git diff --check`, production build (43 routes; `/api/security-feed` 1h revalidate, live sources, no snapshot). Chromium and Firefox at 320/390/768/1024/1440: no page or console overflow, policy link reopen/focus, required items present (nginx, PHP, Apache HTTP Server, Contact Form 7, CVE-2025-42884, CVE-2024-10441, CVE-2026-114432), browser never contacts CISA or NVD, no runtime errors, API-failure snapshot labels, no-JS CISA link. Screenshots: workspace `media/review/btec-cve-coverage/`.
 
 ## Implementation
 

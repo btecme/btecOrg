@@ -262,6 +262,14 @@ body { isolation: isolate; }
 .console-cves details { margin-top: 8px; }
 .console-cves summary { color: var(--text-link, #8ee5fa); cursor: pointer; min-height: 28px; }
 .console-cves details p { margin: 8px 0; }
+.console-kind { color: var(--text-secondary, #9cb1be); font-weight: 400; }
+.console-disclosed > li > ul { list-style: none; padding: 0; margin: 8px 0 10px; }
+.transparency-content .console-disclosed > li > ul > li { margin: 0; padding: 10px 0 10px 12px; border-left: 1px solid var(--line); }
+.console-disclosed > li > ul > li > a, .console-disclosed > li > a { display: block; }
+.console-disclosed > li > a { color: var(--text-link, #8ee5fa); }
+.console-severity { display: inline-block; margin: 6px 6px 0 0; padding: 1px 6px; border: 1px solid var(--line); border-radius: 3px; color: var(--text-secondary, #9cb1be); font-size: 10px; }
+.console-severity[data-severity="critical"], .console-severity[data-severity="exploited"] { border-color: var(--accent); color: var(--text-strong, #c7dde8); }
+.console-severity[data-severity="exploited"] { font-weight: 600; }
 .console-policy-link { display: inline-block; margin-top: 14px; }
 body:has(.transparency-console) .site-main { padding-top: 28px; }
 @media (min-width: 1280px) {

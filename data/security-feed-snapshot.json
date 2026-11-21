@@ -1,64 +1,3529 @@
 {
-  "retrievedAt": "2026-11-09T12:50:16.595968+00:00",
+  "retrievedAt": "2026-11-21T11:56:42.021Z",
   "catalog": {
-    "dateReleased": "2026-11-06T19:44:45.1797Z",
+    "dateReleased": "2026-11-20T17:48:39.1516Z",
     "vulnerabilities": [
+      {
+        "cveID": "CVE-2026-129448",
+        "vendorProject": "Apache",
+        "product": "Roller",
+        "vulnerabilityName": "Apache Roller Deserialization of Untrusted Data Vulnerability",
+        "dateAdded": "2026-11-20",
+        "shortDescription": "Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authentication. This CVE covers the same underlying vulnerability as CVE-2026-82384 but applies to a broader range of affected versions."
+      },
+      {
+        "cveID": "CVE-2026-123890",
+        "vendorProject": "Broadcom",
+        "product": "VMware vCenter",
+        "vulnerabilityName": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "dateAdded": "2026-11-20",
+        "shortDescription": "Broadcom VMware vCenter contains an authentication bypass using an alternate path or channel vulnerability in the VMware Directory Service that allows an unauthenticated attacker with network access to vCenter to bypass authentication and gain unauthorized access to the system."
+      },
+      {
+        "cveID": "CVE-2025-42884",
+        "vendorProject": "SAP",
+        "product": "NetWeaver",
+        "vulnerabilityName": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
+        "dateAdded": "2026-11-20",
+        "shortDescription": "SAP NetWeaver Enterprise Portal contains an improper neutralization of special elements in data query logic vulnerability that allows an unauthenticated attacker to disclose or modify server information via injected JNDI environment properties or a URL used during JNDI lookup operations."
+      },
+      {
+        "cveID": "CVE-2026-76466",
+        "vendorProject": "Cisco",
+        "product": "Expressway Series",
+        "vulnerabilityName": "Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
+        "dateAdded": "2026-11-20",
+        "shortDescription": "Cisco Expressway Series contains a use of hard-coded credentials vulnerability that allows an unauthenticated, remote attacker with persistent cookies and network access to execute commands as root on a clustered device via the database service."
+      },
+      {
+        "cveID": "CVE-2024-10441",
+        "vendorProject": "Synology",
+        "product": "DiskStation Manager (DSM)",
+        "vulnerabilityName": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
+        "dateAdded": "2026-11-18",
+        "shortDescription": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors."
+      },
+      {
+        "cveID": "CVE-2026-40217",
+        "vendorProject": "BerriAI",
+        "product": "LiteLLM",
+        "vulnerabilityName": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
+        "dateAdded": "2026-11-18",
+        "shortDescription": "BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI."
+      },
+      {
+        "cveID": "CVE-2026-90817",
+        "vendorProject": "Vanderbilt University",
+        "product": "Research Electronic Data Capture (REDCap)",
+        "vulnerabilityName": "Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
+        "dateAdded": "2026-11-18",
+        "shortDescription": "Vanderbilt University Research Electronic Data Capture (REDCap) contains a code injection vulnerability which could allow an unauthenticated attacker to execute arbitrary code on the server. An attacker could exploit this via crafted HTTP requests that access an unintended controller route from a public survey context and supply a crafted file-path or stream parameter during data import processing. Exploitation requires knowledge of a valid public survey hash."
+      },
+      {
+        "cveID": "CVE-2026-90436",
+        "vendorProject": "Apache",
+        "product": "Axis",
+        "vulnerabilityName": "Apache Axis Unsafe Reflection Vulnerability",
+        "dateAdded": "2026-11-18",
+        "shortDescription": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when a suitable class is available on the application classpath. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version."
+      },
       {
         "cveID": "CVE-2026-119977",
         "vendorProject": "WordPress",
         "product": "WordPress Core",
         "vulnerabilityName": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
-        "shortDescription": "WordPress WordPress Core contains a time-of-check time-of-use (TOCTOU) race condition vulnerability that could allow unauthenticated attackers to execute code on the server during the upgrade window. This is due to predictable, web-accessible staging paths used during full-package core upgrades.",
-        "dateAdded": "2026-11-03"
+        "dateAdded": "2026-11-03",
+        "shortDescription": "WordPress WordPress Core contains a time-of-check time-of-use (TOCTOU) race condition vulnerability that could allow unauthenticated attackers to execute code on the server during the upgrade window. This is due to predictable, web-accessible staging paths used during full-package core upgrades."
       },
       {
         "cveID": "CVE-2026-87902",
         "vendorProject": "WordPress",
         "product": "Core",
         "vulnerabilityName": "WordPress Core Remote File Inclusion Vulnerability",
-        "shortDescription": "WordPress Core contains a remote file inclusion vulnerability which could allow an unauthenticated attacker to make page-template resolution include a chosen readable local `.php` file outside the active theme directories, leading to remote code execution.",
-        "dateAdded": "2026-09-25"
+        "dateAdded": "2026-09-25",
+        "shortDescription": "WordPress Core contains a remote file inclusion vulnerability which could allow an unauthenticated attacker to make page-template resolution include a chosen readable local `.php` file outside the active theme directories, leading to remote code execution."
       },
       {
         "cveID": "CVE-2026-63030",
         "vendorProject": "WordPress",
         "product": "Core",
         "vulnerabilityName": "WordPress Core Interpretation Conflict Vulnerability",
-        "shortDescription": "WordPress Core contains an interpretation conflict vulnerability that could allow an attacker to perform SQL Injection and achieve Remote Code Execution. This vulnerability can be chained with CVE-2026-60137.",
-        "dateAdded": "2026-07-21"
-      },
-      {
-        "cveID": "CVE-2026-19868",
-        "vendorProject": "SonicWall",
-        "product": "SonicOS SSLVPN",
-        "vulnerabilityName": "SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
-        "shortDescription": "SonicWall SonicOS SSLVPN contains a use of single-factor authentication vulnerability that may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may also bypass SAML-enforced multi-factor authentication (MFA).",
-        "dateAdded": "2026-11-06"
-      },
-      {
-        "cveID": "CVE-2026-118527",
-        "vendorProject": "Ivanti",
-        "product": "Connect Secure",
-        "vulnerabilityName": "Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability",
-        "shortDescription": "Ivanti Connect Secure contains a generation of predictable numbers or identifiers vulnerability that allows a remote authenticated attacker to upload files with attacker-controlled content to a known location on disk. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-111357.",
-        "dateAdded": "2026-10-30"
-      },
-      {
-        "cveID": "CVE-2026-111357",
-        "vendorProject": "Ivanti",
-        "product": "Connect Secure",
-        "vulnerabilityName": "Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
-        "shortDescription": "Ivanti Connect Secure contains a missing authentication for critical function vulnerability that could allow a local authenticated attacker to escalate their privileges. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-118527.",
-        "dateAdded": "2026-10-30"
-      },
-      {
-        "cveID": "CVE-2026-97229",
-        "vendorProject": "GitLab",
-        "product": "Community Edition and Enterprise Edition",
-        "vulnerabilityName": "GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability",
-        "shortDescription": "GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability that could allow an unauthenticated user to execute arbitrary code on the GitLab server via a specially crafted regular expression in a CI/CD configuration, due to insufficient regular expression validation.",
-        "dateAdded": "2026-10-29"
+        "dateAdded": "2026-07-21",
+        "shortDescription": "WordPress Core contains an interpretation conflict vulnerability that could allow an attacker to perform SQL Injection and achieve Remote Code Execution. This vulnerability can be chained with CVE-2026-60137."
       }
     ]
+  },
+  "exploited": [
+    "CVE-2002-0367",
+    "CVE-2004-0210",
+    "CVE-2004-1464",
+    "CVE-2005-2773",
+    "CVE-2006-1547",
+    "CVE-2006-2492",
+    "CVE-2007-0671",
+    "CVE-2007-3010",
+    "CVE-2007-5659",
+    "CVE-2008-0015",
+    "CVE-2008-0655",
+    "CVE-2008-2992",
+    "CVE-2008-3431",
+    "CVE-2008-4128",
+    "CVE-2008-4250",
+    "CVE-2009-0238",
+    "CVE-2009-0556",
+    "CVE-2009-0557",
+    "CVE-2009-0563",
+    "CVE-2009-0927",
+    "CVE-2009-1123",
+    "CVE-2009-1151",
+    "CVE-2009-1537",
+    "CVE-2009-1862",
+    "CVE-2009-2055",
+    "CVE-2009-3129",
+    "CVE-2009-3459",
+    "CVE-2009-3953",
+    "CVE-2009-3960",
+    "CVE-2009-4324",
+    "CVE-2010-0188",
+    "CVE-2010-0232",
+    "CVE-2010-0249",
+    "CVE-2010-0738",
+    "CVE-2010-0806",
+    "CVE-2010-0840",
+    "CVE-2010-1297",
+    "CVE-2010-1428",
+    "CVE-2010-1871",
+    "CVE-2010-2568",
+    "CVE-2010-2572",
+    "CVE-2010-2861",
+    "CVE-2010-2883",
+    "CVE-2010-3035",
+    "CVE-2010-3333",
+    "CVE-2010-3765",
+    "CVE-2010-3904",
+    "CVE-2010-3962",
+    "CVE-2010-4344",
+    "CVE-2010-4345",
+    "CVE-2010-4398",
+    "CVE-2010-5326",
+    "CVE-2010-5330",
+    "CVE-2011-0609",
+    "CVE-2011-0611",
+    "CVE-2011-1823",
+    "CVE-2011-1889",
+    "CVE-2011-2005",
+    "CVE-2011-2462",
+    "CVE-2011-3402",
+    "CVE-2011-3544",
+    "CVE-2011-4723",
+    "CVE-2012-0151",
+    "CVE-2012-0158",
+    "CVE-2012-0391",
+    "CVE-2012-0507",
+    "CVE-2012-0518",
+    "CVE-2012-0754",
+    "CVE-2012-0767",
+    "CVE-2012-1535",
+    "CVE-2012-1710",
+    "CVE-2012-1723",
+    "CVE-2012-1823",
+    "CVE-2012-1854",
+    "CVE-2012-1856",
+    "CVE-2012-1889",
+    "CVE-2012-2034",
+    "CVE-2012-2539",
+    "CVE-2012-3152",
+    "CVE-2012-4681",
+    "CVE-2012-4792",
+    "CVE-2012-4969",
+    "CVE-2012-5054",
+    "CVE-2012-5076",
+    "CVE-2013-0074",
+    "CVE-2013-0422",
+    "CVE-2013-0431",
+    "CVE-2013-0625",
+    "CVE-2013-0629",
+    "CVE-2013-0631",
+    "CVE-2013-0632",
+    "CVE-2013-0640",
+    "CVE-2013-0641",
+    "CVE-2013-0643",
+    "CVE-2013-0648",
+    "CVE-2013-1331",
+    "CVE-2013-1347",
+    "CVE-2013-1675",
+    "CVE-2013-1690",
+    "CVE-2013-2094",
+    "CVE-2013-2251",
+    "CVE-2013-2423",
+    "CVE-2013-2465",
+    "CVE-2013-2551",
+    "CVE-2013-2596",
+    "CVE-2013-2597",
+    "CVE-2013-2729",
+    "CVE-2013-3163",
+    "CVE-2013-3346",
+    "CVE-2013-3660",
+    "CVE-2013-3893",
+    "CVE-2013-3896",
+    "CVE-2013-3897",
+    "CVE-2013-3900",
+    "CVE-2013-3906",
+    "CVE-2013-3918",
+    "CVE-2013-3993",
+    "CVE-2013-4810",
+    "CVE-2013-5065",
+    "CVE-2013-5223",
+    "CVE-2013-6282",
+    "CVE-2013-7331",
+    "CVE-2014-0130",
+    "CVE-2014-0160",
+    "CVE-2014-0196",
+    "CVE-2014-0322",
+    "CVE-2014-0496",
+    "CVE-2014-0497",
+    "CVE-2014-0502",
+    "CVE-2014-0546",
+    "CVE-2014-0780",
+    "CVE-2014-100005",
+    "CVE-2014-1761",
+    "CVE-2014-1776",
+    "CVE-2014-1812",
+    "CVE-2014-2120",
+    "CVE-2014-2817",
+    "CVE-2014-3120",
+    "CVE-2014-3153",
+    "CVE-2014-3931",
+    "CVE-2014-4077",
+    "CVE-2014-4113",
+    "CVE-2014-4114",
+    "CVE-2014-4123",
+    "CVE-2014-4148",
+    "CVE-2014-4404",
+    "CVE-2014-6271",
+    "CVE-2014-6278",
+    "CVE-2014-6287",
+    "CVE-2014-6324",
+    "CVE-2014-6332",
+    "CVE-2014-6352",
+    "CVE-2014-7169",
+    "CVE-2014-8361",
+    "CVE-2014-8439",
+    "CVE-2014-9163",
+    "CVE-2015-0016",
+    "CVE-2015-0071",
+    "CVE-2015-0310",
+    "CVE-2015-0311",
+    "CVE-2015-0313",
+    "CVE-2015-0666",
+    "CVE-2015-1130",
+    "CVE-2015-1187",
+    "CVE-2015-1427",
+    "CVE-2015-1635",
+    "CVE-2015-1641",
+    "CVE-2015-1642",
+    "CVE-2015-1671",
+    "CVE-2015-1701",
+    "CVE-2015-1769",
+    "CVE-2015-1770",
+    "CVE-2015-2051",
+    "CVE-2015-2291",
+    "CVE-2015-2360",
+    "CVE-2015-2387",
+    "CVE-2015-2419",
+    "CVE-2015-2424",
+    "CVE-2015-2425",
+    "CVE-2015-2426",
+    "CVE-2015-2502",
+    "CVE-2015-2545",
+    "CVE-2015-2546",
+    "CVE-2015-2590",
+    "CVE-2015-3035",
+    "CVE-2015-3043",
+    "CVE-2015-3113",
+    "CVE-2015-3246",
+    "CVE-2015-3306",
+    "CVE-2015-4068",
+    "CVE-2015-4495",
+    "CVE-2015-4852",
+    "CVE-2015-4902",
+    "CVE-2015-5119",
+    "CVE-2015-5122",
+    "CVE-2015-5123",
+    "CVE-2015-5287",
+    "CVE-2015-5317",
+    "CVE-2015-5477",
+    "CVE-2015-6175",
+    "CVE-2015-7450",
+    "CVE-2015-7645",
+    "CVE-2015-7755",
+    "CVE-2015-8651",
+    "CVE-2016-0034",
+    "CVE-2016-0040",
+    "CVE-2016-0099",
+    "CVE-2016-0151",
+    "CVE-2016-0162",
+    "CVE-2016-0165",
+    "CVE-2016-0167",
+    "CVE-2016-0185",
+    "CVE-2016-0189",
+    "CVE-2016-0752",
+    "CVE-2016-0984",
+    "CVE-2016-10033",
+    "CVE-2016-1010",
+    "CVE-2016-10174",
+    "CVE-2016-1019",
+    "CVE-2016-11021",
+    "CVE-2016-1555",
+    "CVE-2016-1646",
+    "CVE-2016-20017",
+    "CVE-2016-2386",
+    "CVE-2016-2388",
+    "CVE-2016-3081",
+    "CVE-2016-3088",
+    "CVE-2016-3235",
+    "CVE-2016-3298",
+    "CVE-2016-3309",
+    "CVE-2016-3351",
+    "CVE-2016-3393",
+    "CVE-2016-3427",
+    "CVE-2016-3643",
+    "CVE-2016-3714",
+    "CVE-2016-3715",
+    "CVE-2016-3718",
+    "CVE-2016-3976",
+    "CVE-2016-4117",
+    "CVE-2016-4171",
+    "CVE-2016-4437",
+    "CVE-2016-4523",
+    "CVE-2016-4655",
+    "CVE-2016-4656",
+    "CVE-2016-4657",
+    "CVE-2016-5195",
+    "CVE-2016-5198",
+    "CVE-2016-6277",
+    "CVE-2016-6366",
+    "CVE-2016-6367",
+    "CVE-2016-6415",
+    "CVE-2016-7193",
+    "CVE-2016-7200",
+    "CVE-2016-7201",
+    "CVE-2016-7255",
+    "CVE-2016-7256",
+    "CVE-2016-7262",
+    "CVE-2016-7836",
+    "CVE-2016-7855",
+    "CVE-2016-7892",
+    "CVE-2016-8562",
+    "CVE-2016-8735",
+    "CVE-2016-9079",
+    "CVE-2016-9563",
+    "CVE-2017-0001",
+    "CVE-2017-0005",
+    "CVE-2017-0022",
+    "CVE-2017-0037",
+    "CVE-2017-0059",
+    "CVE-2017-0101",
+    "CVE-2017-0143",
+    "CVE-2017-0144",
+    "CVE-2017-0145",
+    "CVE-2017-0146",
+    "CVE-2017-0147",
+    "CVE-2017-0148",
+    "CVE-2017-0149",
+    "CVE-2017-0199",
+    "CVE-2017-0210",
+    "CVE-2017-0213",
+    "CVE-2017-0222",
+    "CVE-2017-0261",
+    "CVE-2017-0262",
+    "CVE-2017-0263",
+    "CVE-2017-1000253",
+    "CVE-2017-1000353",
+    "CVE-2017-1000486",
+    "CVE-2017-10271",
+    "CVE-2017-11292",
+    "CVE-2017-11317",
+    "CVE-2017-11357",
+    "CVE-2017-11774",
+    "CVE-2017-11826",
+    "CVE-2017-11882",
+    "CVE-2017-12149",
+    "CVE-2017-12231",
+    "CVE-2017-12232",
+    "CVE-2017-12233",
+    "CVE-2017-12234",
+    "CVE-2017-12235",
+    "CVE-2017-12237",
+    "CVE-2017-12238",
+    "CVE-2017-12240",
+    "CVE-2017-12319",
+    "CVE-2017-12615",
+    "CVE-2017-12617",
+    "CVE-2017-12637",
+    "CVE-2017-15944",
+    "CVE-2017-16651",
+    "CVE-2017-17562",
+    "CVE-2017-18362",
+    "CVE-2017-18368",
+    "CVE-2017-3066",
+    "CVE-2017-3506",
+    "CVE-2017-3881",
+    "CVE-2017-5030",
+    "CVE-2017-5070",
+    "CVE-2017-5521",
+    "CVE-2017-5638",
+    "CVE-2017-5689",
+    "CVE-2017-6077",
+    "CVE-2017-6316",
+    "CVE-2017-6327",
+    "CVE-2017-6334",
+    "CVE-2017-6627",
+    "CVE-2017-6663",
+    "CVE-2017-6736",
+    "CVE-2017-6737",
+    "CVE-2017-6738",
+    "CVE-2017-6739",
+    "CVE-2017-6740",
+    "CVE-2017-6742",
+    "CVE-2017-6743",
+    "CVE-2017-6744",
+    "CVE-2017-6862",
+    "CVE-2017-6884",
+    "CVE-2017-7269",
+    "CVE-2017-7494",
+    "CVE-2017-7921",
+    "CVE-2017-8291",
+    "CVE-2017-8464",
+    "CVE-2017-8540",
+    "CVE-2017-8543",
+    "CVE-2017-8570",
+    "CVE-2017-8759",
+    "CVE-2017-9248",
+    "CVE-2017-9791",
+    "CVE-2017-9805",
+    "CVE-2017-9822",
+    "CVE-2017-9841",
+    "CVE-2018-0125",
+    "CVE-2018-0147",
+    "CVE-2018-0151",
+    "CVE-2018-0154",
+    "CVE-2018-0155",
+    "CVE-2018-0156",
+    "CVE-2018-0158",
+    "CVE-2018-0159",
+    "CVE-2018-0161",
+    "CVE-2018-0167",
+    "CVE-2018-0171",
+    "CVE-2018-0172",
+    "CVE-2018-0173",
+    "CVE-2018-0174",
+    "CVE-2018-0175",
+    "CVE-2018-0179",
+    "CVE-2018-0180",
+    "CVE-2018-0296",
+    "CVE-2018-0798",
+    "CVE-2018-0802",
+    "CVE-2018-0824",
+    "CVE-2018-1000861",
+    "CVE-2018-10561",
+    "CVE-2018-10562",
+    "CVE-2018-11138",
+    "CVE-2018-11776",
+    "CVE-2018-1273",
+    "CVE-2018-13374",
+    "CVE-2018-13379",
+    "CVE-2018-13382",
+    "CVE-2018-13383",
+    "CVE-2018-14558",
+    "CVE-2018-14634",
+    "CVE-2018-14667",
+    "CVE-2018-14839",
+    "CVE-2018-14847",
+    "CVE-2018-14933",
+    "CVE-2018-15133",
+    "CVE-2018-15811",
+    "CVE-2018-15961",
+    "CVE-2018-15982",
+    "CVE-2018-17463",
+    "CVE-2018-17480",
+    "CVE-2018-18325",
+    "CVE-2018-18809",
+    "CVE-2018-19320",
+    "CVE-2018-19321",
+    "CVE-2018-19322",
+    "CVE-2018-19323",
+    "CVE-2018-19410",
+    "CVE-2018-19943",
+    "CVE-2018-19949",
+    "CVE-2018-19953",
+    "CVE-2018-20062",
+    "CVE-2018-20250",
+    "CVE-2018-20753",
+    "CVE-2018-2380",
+    "CVE-2018-2628",
+    "CVE-2018-4063",
+    "CVE-2018-4344",
+    "CVE-2018-4878",
+    "CVE-2018-4939",
+    "CVE-2018-4990",
+    "CVE-2018-5002",
+    "CVE-2018-5430",
+    "CVE-2018-6065",
+    "CVE-2018-6530",
+    "CVE-2018-6789",
+    "CVE-2018-6882",
+    "CVE-2018-6961",
+    "CVE-2018-7445",
+    "CVE-2018-7600",
+    "CVE-2018-7602",
+    "CVE-2018-7841",
+    "CVE-2018-8120",
+    "CVE-2018-8174",
+    "CVE-2018-8298",
+    "CVE-2018-8373",
+    "CVE-2018-8405",
+    "CVE-2018-8406",
+    "CVE-2018-8414",
+    "CVE-2018-8440",
+    "CVE-2018-8453",
+    "CVE-2018-8581",
+    "CVE-2018-8589",
+    "CVE-2018-8611",
+    "CVE-2018-8639",
+    "CVE-2018-8653",
+    "CVE-2018-9276",
+    "CVE-2019-0193",
+    "CVE-2019-0211",
+    "CVE-2019-0344",
+    "CVE-2019-0541",
+    "CVE-2019-0543",
+    "CVE-2019-0604",
+    "CVE-2019-0676",
+    "CVE-2019-0703",
+    "CVE-2019-0708",
+    "CVE-2019-0752",
+    "CVE-2019-0797",
+    "CVE-2019-0803",
+    "CVE-2019-0808",
+    "CVE-2019-0841",
+    "CVE-2019-0859",
+    "CVE-2019-0863",
+    "CVE-2019-0880",
+    "CVE-2019-0903",
+    "CVE-2019-1003029",
+    "CVE-2019-1003030",
+    "CVE-2019-10068",
+    "CVE-2019-10149",
+    "CVE-2019-1064",
+    "CVE-2019-1068",
+    "CVE-2019-1069",
+    "CVE-2019-10758",
+    "CVE-2019-11001",
+    "CVE-2019-11043",
+    "CVE-2019-1129",
+    "CVE-2019-1130",
+    "CVE-2019-1132",
+    "CVE-2019-11510",
+    "CVE-2019-11539",
+    "CVE-2019-11580",
+    "CVE-2019-11581",
+    "CVE-2019-11634",
+    "CVE-2019-11707",
+    "CVE-2019-11708",
+    "CVE-2019-1214",
+    "CVE-2019-1215",
+    "CVE-2019-1253",
+    "CVE-2019-1297",
+    "CVE-2019-12989",
+    "CVE-2019-12991",
+    "CVE-2019-1315",
+    "CVE-2019-1322",
+    "CVE-2019-13272",
+    "CVE-2019-13608",
+    "CVE-2019-1367",
+    "CVE-2019-13720",
+    "CVE-2019-1385",
+    "CVE-2019-1388",
+    "CVE-2019-1405",
+    "CVE-2019-1429",
+    "CVE-2019-1458",
+    "CVE-2019-15107",
+    "CVE-2019-15271",
+    "CVE-2019-15752",
+    "CVE-2019-1579",
+    "CVE-2019-15949",
+    "CVE-2019-16057",
+    "CVE-2019-16256",
+    "CVE-2019-16278",
+    "CVE-2019-1652",
+    "CVE-2019-1653",
+    "CVE-2019-16759",
+    "CVE-2019-16920",
+    "CVE-2019-16928",
+    "CVE-2019-17026",
+    "CVE-2019-17558",
+    "CVE-2019-17621",
+    "CVE-2019-18187",
+    "CVE-2019-18426",
+    "CVE-2019-18935",
+    "CVE-2019-18988",
+    "CVE-2019-19006",
+    "CVE-2019-19356",
+    "CVE-2019-19781",
+    "CVE-2019-20085",
+    "CVE-2019-20500",
+    "CVE-2019-2215",
+    "CVE-2019-2616",
+    "CVE-2019-2725",
+    "CVE-2019-3010",
+    "CVE-2019-3396",
+    "CVE-2019-3398",
+    "CVE-2019-3568",
+    "CVE-2019-3929",
+    "CVE-2019-4716",
+    "CVE-2019-5418",
+    "CVE-2019-5544",
+    "CVE-2019-5591",
+    "CVE-2019-5786",
+    "CVE-2019-5825",
+    "CVE-2019-6223",
+    "CVE-2019-6340",
+    "CVE-2019-6693",
+    "CVE-2019-7192",
+    "CVE-2019-7193",
+    "CVE-2019-7194",
+    "CVE-2019-7195",
+    "CVE-2019-7238",
+    "CVE-2019-7256",
+    "CVE-2019-7286",
+    "CVE-2019-7287",
+    "CVE-2019-7481",
+    "CVE-2019-7483",
+    "CVE-2019-7609",
+    "CVE-2019-8394",
+    "CVE-2019-8506",
+    "CVE-2019-8526",
+    "CVE-2019-8605",
+    "CVE-2019-8720",
+    "CVE-2019-9082",
+    "CVE-2019-9621",
+    "CVE-2019-9670",
+    "CVE-2019-9874",
+    "CVE-2019-9875",
+    "CVE-2019-9978",
+    "CVE-2020-0041",
+    "CVE-2020-0069",
+    "CVE-2020-0601",
+    "CVE-2020-0618",
+    "CVE-2020-0638",
+    "CVE-2020-0646",
+    "CVE-2020-0674",
+    "CVE-2020-0683",
+    "CVE-2020-0688",
+    "CVE-2020-0787",
+    "CVE-2020-0796",
+    "CVE-2020-0878",
+    "CVE-2020-0938",
+    "CVE-2020-0968",
+    "CVE-2020-0986",
+    "CVE-2020-10148",
+    "CVE-2020-10181",
+    "CVE-2020-10189",
+    "CVE-2020-10199",
+    "CVE-2020-1020",
+    "CVE-2020-10221",
+    "CVE-2020-1027",
+    "CVE-2020-1040",
+    "CVE-2020-1054",
+    "CVE-2020-10987",
+    "CVE-2020-11023",
+    "CVE-2020-11261",
+    "CVE-2020-1147",
+    "CVE-2020-11651",
+    "CVE-2020-11652",
+    "CVE-2020-11738",
+    "CVE-2020-11899",
+    "CVE-2020-11978",
+    "CVE-2020-12271",
+    "CVE-2020-12641",
+    "CVE-2020-12812",
+    "CVE-2020-1350",
+    "CVE-2020-13671",
+    "CVE-2020-1380",
+    "CVE-2020-13927",
+    "CVE-2020-13965",
+    "CVE-2020-1464",
+    "CVE-2020-14644",
+    "CVE-2020-1472",
+    "CVE-2020-14750",
+    "CVE-2020-14864",
+    "CVE-2020-14871",
+    "CVE-2020-14882",
+    "CVE-2020-14883",
+    "CVE-2020-15069",
+    "CVE-2020-15415",
+    "CVE-2020-15505",
+    "CVE-2020-15999",
+    "CVE-2020-16009",
+    "CVE-2020-16010",
+    "CVE-2020-16013",
+    "CVE-2020-16017",
+    "CVE-2020-1631",
+    "CVE-2020-16846",
+    "CVE-2020-17087",
+    "CVE-2020-17144",
+    "CVE-2020-17463",
+    "CVE-2020-17496",
+    "CVE-2020-17519",
+    "CVE-2020-17530",
+    "CVE-2020-1938",
+    "CVE-2020-1956",
+    "CVE-2020-2021",
+    "CVE-2020-24363",
+    "CVE-2020-24557",
+    "CVE-2020-2506",
+    "CVE-2020-25078",
+    "CVE-2020-25079",
+    "CVE-2020-2509",
+    "CVE-2020-25213",
+    "CVE-2020-25223",
+    "CVE-2020-25506",
+    "CVE-2020-2551",
+    "CVE-2020-2555",
+    "CVE-2020-26919",
+    "CVE-2020-27930",
+    "CVE-2020-27932",
+    "CVE-2020-27950",
+    "CVE-2020-2883",
+    "CVE-2020-28949",
+    "CVE-2020-29557",
+    "CVE-2020-29574",
+    "CVE-2020-29583",
+    "CVE-2020-3118",
+    "CVE-2020-3153",
+    "CVE-2020-3161",
+    "CVE-2020-3259",
+    "CVE-2020-3433",
+    "CVE-2020-3452",
+    "CVE-2020-3566",
+    "CVE-2020-3569",
+    "CVE-2020-35730",
+    "CVE-2020-3580",
+    "CVE-2020-36193",
+    "CVE-2020-3837",
+    "CVE-2020-3950",
+    "CVE-2020-3952",
+    "CVE-2020-3992",
+    "CVE-2020-4006",
+    "CVE-2020-4427",
+    "CVE-2020-4428",
+    "CVE-2020-4430",
+    "CVE-2020-5135",
+    "CVE-2020-5410",
+    "CVE-2020-5722",
+    "CVE-2020-5735",
+    "CVE-2020-5741",
+    "CVE-2020-5847",
+    "CVE-2020-5849",
+    "CVE-2020-5902",
+    "CVE-2020-6207",
+    "CVE-2020-6287",
+    "CVE-2020-6418",
+    "CVE-2020-6572",
+    "CVE-2020-6819",
+    "CVE-2020-6820",
+    "CVE-2020-7247",
+    "CVE-2020-7796",
+    "CVE-2020-7961",
+    "CVE-2020-8193",
+    "CVE-2020-8195",
+    "CVE-2020-8196",
+    "CVE-2020-8218",
+    "CVE-2020-8243",
+    "CVE-2020-8260",
+    "CVE-2020-8467",
+    "CVE-2020-8468",
+    "CVE-2020-8515",
+    "CVE-2020-8599",
+    "CVE-2020-8644",
+    "CVE-2020-8655",
+    "CVE-2020-8657",
+    "CVE-2020-8816",
+    "CVE-2020-9054",
+    "CVE-2020-9377",
+    "CVE-2020-9715",
+    "CVE-2020-9818",
+    "CVE-2020-9819",
+    "CVE-2020-9859",
+    "CVE-2020-9907",
+    "CVE-2020-9934",
+    "CVE-2021-0920",
+    "CVE-2021-1048",
+    "CVE-2021-1497",
+    "CVE-2021-1498",
+    "CVE-2021-1647",
+    "CVE-2021-1675",
+    "CVE-2021-1732",
+    "CVE-2021-1782",
+    "CVE-2021-1789",
+    "CVE-2021-1870",
+    "CVE-2021-1871",
+    "CVE-2021-1879",
+    "CVE-2021-1905",
+    "CVE-2021-1906",
+    "CVE-2021-20016",
+    "CVE-2021-20021",
+    "CVE-2021-20022",
+    "CVE-2021-20023",
+    "CVE-2021-20028",
+    "CVE-2021-20035",
+    "CVE-2021-20038",
+    "CVE-2021-20090",
+    "CVE-2021-20123",
+    "CVE-2021-20124",
+    "CVE-2021-21017",
+    "CVE-2021-21148",
+    "CVE-2021-21166",
+    "CVE-2021-21193",
+    "CVE-2021-21206",
+    "CVE-2021-21220",
+    "CVE-2021-21224",
+    "CVE-2021-21311",
+    "CVE-2021-21315",
+    "CVE-2021-21551",
+    "CVE-2021-21972",
+    "CVE-2021-21973",
+    "CVE-2021-21975",
+    "CVE-2021-21985",
+    "CVE-2021-22005",
+    "CVE-2021-22017",
+    "CVE-2021-22054",
+    "CVE-2021-22175",
+    "CVE-2021-22204",
+    "CVE-2021-22205",
+    "CVE-2021-22502",
+    "CVE-2021-22506",
+    "CVE-2021-22555",
+    "CVE-2021-22600",
+    "CVE-2021-22681",
+    "CVE-2021-22893",
+    "CVE-2021-22894",
+    "CVE-2021-22899",
+    "CVE-2021-22900",
+    "CVE-2021-22941",
+    "CVE-2021-22986",
+    "CVE-2021-22991",
+    "CVE-2021-23758",
+    "CVE-2021-23874",
+    "CVE-2021-25296",
+    "CVE-2021-25297",
+    "CVE-2021-25298",
+    "CVE-2021-25337",
+    "CVE-2021-25369",
+    "CVE-2021-25370",
+    "CVE-2021-25371",
+    "CVE-2021-25372",
+    "CVE-2021-25394",
+    "CVE-2021-25395",
+    "CVE-2021-25487",
+    "CVE-2021-25489",
+    "CVE-2021-26084",
+    "CVE-2021-26085",
+    "CVE-2021-26086",
+    "CVE-2021-26411",
+    "CVE-2021-26828",
+    "CVE-2021-26829",
+    "CVE-2021-26855",
+    "CVE-2021-26857",
+    "CVE-2021-26858",
+    "CVE-2021-27059",
+    "CVE-2021-27065",
+    "CVE-2021-27085",
+    "CVE-2021-27101",
+    "CVE-2021-27102",
+    "CVE-2021-27103",
+    "CVE-2021-27104",
+    "CVE-2021-27137",
+    "CVE-2021-27561",
+    "CVE-2021-27562",
+    "CVE-2021-27852",
+    "CVE-2021-27860",
+    "CVE-2021-27876",
+    "CVE-2021-27877",
+    "CVE-2021-27878",
+    "CVE-2021-28310",
+    "CVE-2021-28550",
+    "CVE-2021-28663",
+    "CVE-2021-28664",
+    "CVE-2021-28799",
+    "CVE-2021-29256",
+    "CVE-2021-30116",
+    "CVE-2021-30533",
+    "CVE-2021-30551",
+    "CVE-2021-30554",
+    "CVE-2021-30563",
+    "CVE-2021-30632",
+    "CVE-2021-30633",
+    "CVE-2021-30657",
+    "CVE-2021-30661",
+    "CVE-2021-30663",
+    "CVE-2021-30665",
+    "CVE-2021-30666",
+    "CVE-2021-30713",
+    "CVE-2021-30761",
+    "CVE-2021-30762",
+    "CVE-2021-30807",
+    "CVE-2021-30858",
+    "CVE-2021-30860",
+    "CVE-2021-30869",
+    "CVE-2021-30883",
+    "CVE-2021-30900",
+    "CVE-2021-30952",
+    "CVE-2021-30983",
+    "CVE-2021-31010",
+    "CVE-2021-31166",
+    "CVE-2021-31196",
+    "CVE-2021-31199",
+    "CVE-2021-31201",
+    "CVE-2021-31207",
+    "CVE-2021-3129",
+    "CVE-2021-3156",
+    "CVE-2021-31755",
+    "CVE-2021-31955",
+    "CVE-2021-31956",
+    "CVE-2021-31979",
+    "CVE-2021-3199",
+    "CVE-2021-32030",
+    "CVE-2021-32648",
+    "CVE-2021-33044",
+    "CVE-2021-33045",
+    "CVE-2021-33739",
+    "CVE-2021-33742",
+    "CVE-2021-33766",
+    "CVE-2021-33771",
+    "CVE-2021-34448",
+    "CVE-2021-34473",
+    "CVE-2021-34484",
+    "CVE-2021-34486",
+    "CVE-2021-34523",
+    "CVE-2021-34527",
+    "CVE-2021-3493",
+    "CVE-2021-35211",
+    "CVE-2021-35247",
+    "CVE-2021-35394",
+    "CVE-2021-35395",
+    "CVE-2021-35464",
+    "CVE-2021-35587",
+    "CVE-2021-3560",
+    "CVE-2021-36260",
+    "CVE-2021-36380",
+    "CVE-2021-36741",
+    "CVE-2021-36742",
+    "CVE-2021-36934",
+    "CVE-2021-36942",
+    "CVE-2021-36948",
+    "CVE-2021-36955",
+    "CVE-2021-37415",
+    "CVE-2021-37973",
+    "CVE-2021-37975",
+    "CVE-2021-37976",
+    "CVE-2021-38000",
+    "CVE-2021-38003",
+    "CVE-2021-38163",
+    "CVE-2021-38406",
+    "CVE-2021-38645",
+    "CVE-2021-38646",
+    "CVE-2021-38647",
+    "CVE-2021-38648",
+    "CVE-2021-38649",
+    "CVE-2021-39144",
+    "CVE-2021-39226",
+    "CVE-2021-39793",
+    "CVE-2021-39935",
+    "CVE-2021-4034",
+    "CVE-2021-40407",
+    "CVE-2021-40438",
+    "CVE-2021-40444",
+    "CVE-2021-40449",
+    "CVE-2021-40450",
+    "CVE-2021-40539",
+    "CVE-2021-40655",
+    "CVE-2021-40870",
+    "CVE-2021-4102",
+    "CVE-2021-41277",
+    "CVE-2021-41357",
+    "CVE-2021-41379",
+    "CVE-2021-41773",
+    "CVE-2021-42013",
+    "CVE-2021-42237",
+    "CVE-2021-42258",
+    "CVE-2021-42278",
+    "CVE-2021-42287",
+    "CVE-2021-42292",
+    "CVE-2021-42321",
+    "CVE-2021-43226",
+    "CVE-2021-43798",
+    "CVE-2021-43890",
+    "CVE-2021-44026",
+    "CVE-2021-44077",
+    "CVE-2021-44168",
+    "CVE-2021-44207",
+    "CVE-2021-44228",
+    "CVE-2021-44515",
+    "CVE-2021-44529",
+    "CVE-2021-45046",
+    "CVE-2021-45382",
+    "CVE-2022-0028",
+    "CVE-2022-0185",
+    "CVE-2022-0492",
+    "CVE-2022-0543",
+    "CVE-2022-0609",
+    "CVE-2022-0847",
+    "CVE-2022-0995",
+    "CVE-2022-1040",
+    "CVE-2022-1096",
+    "CVE-2022-1364",
+    "CVE-2022-1388",
+    "CVE-2022-20699",
+    "CVE-2022-20700",
+    "CVE-2022-20701",
+    "CVE-2022-20703",
+    "CVE-2022-20708",
+    "CVE-2022-20775",
+    "CVE-2022-20821",
+    "CVE-2022-21445",
+    "CVE-2022-21587",
+    "CVE-2022-21882",
+    "CVE-2022-21919",
+    "CVE-2022-21971",
+    "CVE-2022-21999",
+    "CVE-2022-22047",
+    "CVE-2022-22071",
+    "CVE-2022-22265",
+    "CVE-2022-22536",
+    "CVE-2022-22587",
+    "CVE-2022-22620",
+    "CVE-2022-22674",
+    "CVE-2022-22675",
+    "CVE-2022-22706",
+    "CVE-2022-22718",
+    "CVE-2022-2294",
+    "CVE-2022-22947",
+    "CVE-2022-22948",
+    "CVE-2022-22954",
+    "CVE-2022-22960",
+    "CVE-2022-22963",
+    "CVE-2022-22965",
+    "CVE-2022-23131",
+    "CVE-2022-23134",
+    "CVE-2022-23176",
+    "CVE-2022-23227",
+    "CVE-2022-23748",
+    "CVE-2022-24086",
+    "CVE-2022-24112",
+    "CVE-2022-24521",
+    "CVE-2022-24682",
+    "CVE-2022-24706",
+    "CVE-2022-24816",
+    "CVE-2022-24990",
+    "CVE-2022-2586",
+    "CVE-2022-26134",
+    "CVE-2022-26138",
+    "CVE-2022-26143",
+    "CVE-2022-26258",
+    "CVE-2022-26318",
+    "CVE-2022-26352",
+    "CVE-2022-26485",
+    "CVE-2022-26486",
+    "CVE-2022-26500",
+    "CVE-2022-26501",
+    "CVE-2022-26871",
+    "CVE-2022-26904",
+    "CVE-2022-26923",
+    "CVE-2022-26925",
+    "CVE-2022-27518",
+    "CVE-2022-27593",
+    "CVE-2022-27924",
+    "CVE-2022-27925",
+    "CVE-2022-27926",
+    "CVE-2022-2856",
+    "CVE-2022-28810",
+    "CVE-2022-29303",
+    "CVE-2022-29464",
+    "CVE-2022-29499",
+    "CVE-2022-30190",
+    "CVE-2022-30333",
+    "CVE-2022-3038",
+    "CVE-2022-30525",
+    "CVE-2022-3075",
+    "CVE-2022-31199",
+    "CVE-2022-3236",
+    "CVE-2022-32893",
+    "CVE-2022-32894",
+    "CVE-2022-32917",
+    "CVE-2022-33891",
+    "CVE-2022-34713",
+    "CVE-2022-35405",
+    "CVE-2022-35914",
+    "CVE-2022-36537",
+    "CVE-2022-36804",
+    "CVE-2022-37042",
+    "CVE-2022-37055",
+    "CVE-2022-3723",
+    "CVE-2022-37969",
+    "CVE-2022-38028",
+    "CVE-2022-38181",
+    "CVE-2022-39197",
+    "CVE-2022-40139",
+    "CVE-2022-40684",
+    "CVE-2022-40765",
+    "CVE-2022-40799",
+    "CVE-2022-41033",
+    "CVE-2022-41040",
+    "CVE-2022-41049",
+    "CVE-2022-41073",
+    "CVE-2022-41080",
+    "CVE-2022-41082",
+    "CVE-2022-41091",
+    "CVE-2022-41125",
+    "CVE-2022-41128",
+    "CVE-2022-41223",
+    "CVE-2022-41328",
+    "CVE-2022-4135",
+    "CVE-2022-41352",
+    "CVE-2022-42475",
+    "CVE-2022-4262",
+    "CVE-2022-42827",
+    "CVE-2022-42856",
+    "CVE-2022-42948",
+    "CVE-2022-43769",
+    "CVE-2022-43939",
+    "CVE-2022-44698",
+    "CVE-2022-44877",
+    "CVE-2022-46169",
+    "CVE-2022-47966",
+    "CVE-2022-47986",
+    "CVE-2022-48503",
+    "CVE-2022-48618",
+    "CVE-2023-0266",
+    "CVE-2023-0386",
+    "CVE-2023-0669",
+    "CVE-2023-1389",
+    "CVE-2023-1671",
+    "CVE-2023-20109",
+    "CVE-2023-20118",
+    "CVE-2023-20198",
+    "CVE-2023-20269",
+    "CVE-2023-20273",
+    "CVE-2023-2033",
+    "CVE-2023-20867",
+    "CVE-2023-20887",
+    "CVE-2023-20963",
+    "CVE-2023-21237",
+    "CVE-2023-2136",
+    "CVE-2023-21492",
+    "CVE-2023-21529",
+    "CVE-2023-21608",
+    "CVE-2023-21674",
+    "CVE-2023-21715",
+    "CVE-2023-21823",
+    "CVE-2023-21839",
+    "CVE-2023-22515",
+    "CVE-2023-22518",
+    "CVE-2023-22527",
+    "CVE-2023-22894",
+    "CVE-2023-22952",
+    "CVE-2023-23376",
+    "CVE-2023-23397",
+    "CVE-2023-23529",
+    "CVE-2023-23752",
+    "CVE-2023-24489",
+    "CVE-2023-24880",
+    "CVE-2023-24955",
+    "CVE-2023-25280",
+    "CVE-2023-2533",
+    "CVE-2023-25717",
+    "CVE-2023-26083",
+    "CVE-2023-26359",
+    "CVE-2023-26360",
+    "CVE-2023-26369",
+    "CVE-2023-27350",
+    "CVE-2023-27351",
+    "CVE-2023-27524",
+    "CVE-2023-27532",
+    "CVE-2023-27992",
+    "CVE-2023-27997",
+    "CVE-2023-28204",
+    "CVE-2023-28205",
+    "CVE-2023-28206",
+    "CVE-2023-28229",
+    "CVE-2023-28252",
+    "CVE-2023-28432",
+    "CVE-2023-28434",
+    "CVE-2023-28461",
+    "CVE-2023-2868",
+    "CVE-2023-28771",
+    "CVE-2023-29298",
+    "CVE-2023-29300",
+    "CVE-2023-29336",
+    "CVE-2023-29357",
+    "CVE-2023-29360",
+    "CVE-2023-29492",
+    "CVE-2023-29552",
+    "CVE-2023-3079",
+    "CVE-2023-32046",
+    "CVE-2023-32049",
+    "CVE-2023-32315",
+    "CVE-2023-32373",
+    "CVE-2023-32409",
+    "CVE-2023-32434",
+    "CVE-2023-32435",
+    "CVE-2023-32439",
+    "CVE-2023-33009",
+    "CVE-2023-33010",
+    "CVE-2023-33063",
+    "CVE-2023-33106",
+    "CVE-2023-33107",
+    "CVE-2023-33246",
+    "CVE-2023-33538",
+    "CVE-2023-34048",
+    "CVE-2023-34192",
+    "CVE-2023-34362",
+    "CVE-2023-35078",
+    "CVE-2023-35081",
+    "CVE-2023-35082",
+    "CVE-2023-3519",
+    "CVE-2023-35311",
+    "CVE-2023-35674",
+    "CVE-2023-36025",
+    "CVE-2023-36033",
+    "CVE-2023-36036",
+    "CVE-2023-36424",
+    "CVE-2023-36563",
+    "CVE-2023-36584",
+    "CVE-2023-36761",
+    "CVE-2023-36802",
+    "CVE-2023-36844",
+    "CVE-2023-36845",
+    "CVE-2023-36846",
+    "CVE-2023-36847",
+    "CVE-2023-36851",
+    "CVE-2023-36874",
+    "CVE-2023-36884",
+    "CVE-2023-37450",
+    "CVE-2023-37580",
+    "CVE-2023-38035",
+    "CVE-2023-38180",
+    "CVE-2023-38203",
+    "CVE-2023-38205",
+    "CVE-2023-38606",
+    "CVE-2023-38831",
+    "CVE-2023-38950",
+    "CVE-2023-39780",
+    "CVE-2023-40044",
+    "CVE-2023-41061",
+    "CVE-2023-41064",
+    "CVE-2023-41179",
+    "CVE-2023-41265",
+    "CVE-2023-41266",
+    "CVE-2023-41763",
+    "CVE-2023-41974",
+    "CVE-2023-41990",
+    "CVE-2023-41991",
+    "CVE-2023-41992",
+    "CVE-2023-41993",
+    "CVE-2023-4211",
+    "CVE-2023-42793",
+    "CVE-2023-42824",
+    "CVE-2023-42916",
+    "CVE-2023-42917",
+    "CVE-2023-43000",
+    "CVE-2023-43208",
+    "CVE-2023-4346",
+    "CVE-2023-43770",
+    "CVE-2023-44221",
+    "CVE-2023-44487",
+    "CVE-2023-45249",
+    "CVE-2023-45727",
+    "CVE-2023-46604",
+    "CVE-2023-46747",
+    "CVE-2023-46748",
+    "CVE-2023-46805",
+    "CVE-2023-47246",
+    "CVE-2023-47565",
+    "CVE-2023-4762",
+    "CVE-2023-48365",
+    "CVE-2023-4863",
+    "CVE-2023-48788",
+    "CVE-2023-49103",
+    "CVE-2023-49105",
+    "CVE-2023-4911",
+    "CVE-2023-4966",
+    "CVE-2023-49897",
+    "CVE-2023-50224",
+    "CVE-2023-52163",
+    "CVE-2023-5217",
+    "CVE-2023-5631",
+    "CVE-2023-6345",
+    "CVE-2023-6448",
+    "CVE-2023-6548",
+    "CVE-2023-6549",
+    "CVE-2023-7024",
+    "CVE-2023-7028",
+    "CVE-2023-7101",
+    "CVE-2024-0012",
+    "CVE-2024-0519",
+    "CVE-2024-0769",
+    "CVE-2024-10441",
+    "CVE-2024-1086",
+    "CVE-2024-11120",
+    "CVE-2024-11182",
+    "CVE-2024-11667",
+    "CVE-2024-11680",
+    "CVE-2024-1212",
+    "CVE-2024-12356",
+    "CVE-2024-12686",
+    "CVE-2024-12987",
+    "CVE-2024-13159",
+    "CVE-2024-13160",
+    "CVE-2024-13161",
+    "CVE-2024-1708",
+    "CVE-2024-1709",
+    "CVE-2024-20353",
+    "CVE-2024-20359",
+    "CVE-2024-20399",
+    "CVE-2024-20439",
+    "CVE-2024-20481",
+    "CVE-2024-20767",
+    "CVE-2024-20953",
+    "CVE-2024-21182",
+    "CVE-2024-21287",
+    "CVE-2024-21338",
+    "CVE-2024-21351",
+    "CVE-2024-21410",
+    "CVE-2024-21412",
+    "CVE-2024-21413",
+    "CVE-2024-21762",
+    "CVE-2024-21887",
+    "CVE-2024-21893",
+    "CVE-2024-23113",
+    "CVE-2024-23222",
+    "CVE-2024-23225",
+    "CVE-2024-23296",
+    "CVE-2024-23692",
+    "CVE-2024-23897",
+    "CVE-2024-24919",
+    "CVE-2024-26169",
+    "CVE-2024-27198",
+    "CVE-2024-27199",
+    "CVE-2024-27348",
+    "CVE-2024-27443",
+    "CVE-2024-27834",
+    "CVE-2024-28986",
+    "CVE-2024-28987",
+    "CVE-2024-28995",
+    "CVE-2024-29059",
+    "CVE-2024-29745",
+    "CVE-2024-29748",
+    "CVE-2024-29824",
+    "CVE-2024-29988",
+    "CVE-2024-30040",
+    "CVE-2024-30051",
+    "CVE-2024-30088",
+    "CVE-2024-32113",
+    "CVE-2024-3272",
+    "CVE-2024-3273",
+    "CVE-2024-32896",
+    "CVE-2024-3393",
+    "CVE-2024-3400",
+    "CVE-2024-34102",
+    "CVE-2024-35250",
+    "CVE-2024-36401",
+    "CVE-2024-36971",
+    "CVE-2024-37079",
+    "CVE-2024-37085",
+    "CVE-2024-37383",
+    "CVE-2024-38014",
+    "CVE-2024-38080",
+    "CVE-2024-38094",
+    "CVE-2024-38106",
+    "CVE-2024-38107",
+    "CVE-2024-38112",
+    "CVE-2024-38178",
+    "CVE-2024-38189",
+    "CVE-2024-38193",
+    "CVE-2024-38213",
+    "CVE-2024-38217",
+    "CVE-2024-38226",
+    "CVE-2024-38475",
+    "CVE-2024-38812",
+    "CVE-2024-38813",
+    "CVE-2024-38856",
+    "CVE-2024-39717",
+    "CVE-2024-39891",
+    "CVE-2024-4040",
+    "CVE-2024-40711",
+    "CVE-2024-40766",
+    "CVE-2024-40890",
+    "CVE-2024-40891",
+    "CVE-2024-41710",
+    "CVE-2024-41713",
+    "CVE-2024-42009",
+    "CVE-2024-43047",
+    "CVE-2024-43093",
+    "CVE-2024-43451",
+    "CVE-2024-43461",
+    "CVE-2024-43468",
+    "CVE-2024-43572",
+    "CVE-2024-43573",
+    "CVE-2024-4358",
+    "CVE-2024-44308",
+    "CVE-2024-44309",
+    "CVE-2024-45195",
+    "CVE-2024-45519",
+    "CVE-2024-4577",
+    "CVE-2024-4610",
+    "CVE-2024-4671",
+    "CVE-2024-47575",
+    "CVE-2024-4761",
+    "CVE-2024-48248",
+    "CVE-2024-4879",
+    "CVE-2024-4885",
+    "CVE-2024-49035",
+    "CVE-2024-49039",
+    "CVE-2024-49138",
+    "CVE-2024-4947",
+    "CVE-2024-4978",
+    "CVE-2024-50302",
+    "CVE-2024-50603",
+    "CVE-2024-50623",
+    "CVE-2024-51378",
+    "CVE-2024-51567",
+    "CVE-2024-5217",
+    "CVE-2024-5274",
+    "CVE-2024-53104",
+    "CVE-2024-53150",
+    "CVE-2024-53197",
+    "CVE-2024-53704",
+    "CVE-2024-54085",
+    "CVE-2024-55550",
+    "CVE-2024-55591",
+    "CVE-2024-55956",
+    "CVE-2024-56145",
+    "CVE-2024-57726",
+    "CVE-2024-57727",
+    "CVE-2024-57728",
+    "CVE-2024-57968",
+    "CVE-2024-58136",
+    "CVE-2024-5910",
+    "CVE-2024-6047",
+    "CVE-2024-6670",
+    "CVE-2024-7262",
+    "CVE-2024-7399",
+    "CVE-2024-7593",
+    "CVE-2024-7694",
+    "CVE-2024-7965",
+    "CVE-2024-7971",
+    "CVE-2024-8068",
+    "CVE-2024-8069",
+    "CVE-2024-8190",
+    "CVE-2024-8956",
+    "CVE-2024-8957",
+    "CVE-2024-8963",
+    "CVE-2024-9379",
+    "CVE-2024-9380",
+    "CVE-2024-9463",
+    "CVE-2024-9465",
+    "CVE-2024-9474",
+    "CVE-2024-9537",
+    "CVE-2024-9680",
+    "CVE-2025-0108",
+    "CVE-2025-0111",
+    "CVE-2025-0282",
+    "CVE-2025-0411",
+    "CVE-2025-0994",
+    "CVE-2025-10035",
+    "CVE-2025-10585",
+    "CVE-2025-11371",
+    "CVE-2025-11953",
+    "CVE-2025-12480",
+    "CVE-2025-1316",
+    "CVE-2025-13223",
+    "CVE-2025-14174",
+    "CVE-2025-14611",
+    "CVE-2025-14733",
+    "CVE-2025-14847",
+    "CVE-2025-15556",
+    "CVE-2025-1976",
+    "CVE-2025-20281",
+    "CVE-2025-20333",
+    "CVE-2025-20337",
+    "CVE-2025-20352",
+    "CVE-2025-20362",
+    "CVE-2025-20393",
+    "CVE-2025-21042",
+    "CVE-2025-21043",
+    "CVE-2025-21333",
+    "CVE-2025-21334",
+    "CVE-2025-21335",
+    "CVE-2025-21391",
+    "CVE-2025-21418",
+    "CVE-2025-21479",
+    "CVE-2025-21480",
+    "CVE-2025-21590",
+    "CVE-2025-22224",
+    "CVE-2025-22225",
+    "CVE-2025-22226",
+    "CVE-2025-22457",
+    "CVE-2025-23006",
+    "CVE-2025-23209",
+    "CVE-2025-24016",
+    "CVE-2025-24054",
+    "CVE-2025-24085",
+    "CVE-2025-24200",
+    "CVE-2025-24201",
+    "CVE-2025-24472",
+    "CVE-2025-24813",
+    "CVE-2025-24893",
+    "CVE-2025-24983",
+    "CVE-2025-24984",
+    "CVE-2025-24985",
+    "CVE-2025-24989",
+    "CVE-2025-24990",
+    "CVE-2025-24991",
+    "CVE-2025-24993",
+    "CVE-2025-25181",
+    "CVE-2025-25249",
+    "CVE-2025-25257",
+    "CVE-2025-26399",
+    "CVE-2025-26633",
+    "CVE-2025-27038",
+    "CVE-2025-27363",
+    "CVE-2025-2746",
+    "CVE-2025-2747",
+    "CVE-2025-2749",
+    "CVE-2025-2775",
+    "CVE-2025-2776",
+    "CVE-2025-2783",
+    "CVE-2025-27915",
+    "CVE-2025-27920",
+    "CVE-2025-29635",
+    "CVE-2025-29824",
+    "CVE-2025-30066",
+    "CVE-2025-30154",
+    "CVE-2025-30397",
+    "CVE-2025-30400",
+    "CVE-2025-30406",
+    "CVE-2025-31125",
+    "CVE-2025-31161",
+    "CVE-2025-31200",
+    "CVE-2025-31201",
+    "CVE-2025-31277",
+    "CVE-2025-31324",
+    "CVE-2025-32432",
+    "CVE-2025-32433",
+    "CVE-2025-32463",
+    "CVE-2025-3248",
+    "CVE-2025-32701",
+    "CVE-2025-32706",
+    "CVE-2025-32709",
+    "CVE-2025-32756",
+    "CVE-2025-32975",
+    "CVE-2025-33053",
+    "CVE-2025-33073",
+    "CVE-2025-34026",
+    "CVE-2025-34028",
+    "CVE-2025-34291",
+    "CVE-2025-35939",
+    "CVE-2025-37164",
+    "CVE-2025-38352",
+    "CVE-2025-3928",
+    "CVE-2025-3935",
+    "CVE-2025-39682",
+    "CVE-2025-39964",
+    "CVE-2025-4008",
+    "CVE-2025-40536",
+    "CVE-2025-40551",
+    "CVE-2025-40602",
+    "CVE-2025-41244",
+    "CVE-2025-42599",
+    "CVE-2025-42884",
+    "CVE-2025-42999",
+    "CVE-2025-43200",
+    "CVE-2025-43300",
+    "CVE-2025-43510",
+    "CVE-2025-43520",
+    "CVE-2025-43529",
+    "CVE-2025-4427",
+    "CVE-2025-4428",
+    "CVE-2025-4632",
+    "CVE-2025-47729",
+    "CVE-2025-47812",
+    "CVE-2025-47813",
+    "CVE-2025-47827",
+    "CVE-2025-48384",
+    "CVE-2025-48543",
+    "CVE-2025-48572",
+    "CVE-2025-48595",
+    "CVE-2025-48633",
+    "CVE-2025-48700",
+    "CVE-2025-48703",
+    "CVE-2025-48927",
+    "CVE-2025-48928",
+    "CVE-2025-49113",
+    "CVE-2025-49704",
+    "CVE-2025-49706",
+    "CVE-2025-5086",
+    "CVE-2025-52691",
+    "CVE-2025-53521",
+    "CVE-2025-53690",
+    "CVE-2025-53770",
+    "CVE-2025-54068",
+    "CVE-2025-5419",
+    "CVE-2025-54236",
+    "CVE-2025-54253",
+    "CVE-2025-54309",
+    "CVE-2025-54313",
+    "CVE-2025-54948",
+    "CVE-2025-55177",
+    "CVE-2025-55182",
+    "CVE-2025-5777",
+    "CVE-2025-57819",
+    "CVE-2025-58034",
+    "CVE-2025-58360",
+    "CVE-2025-59230",
+    "CVE-2025-59287",
+    "CVE-2025-59374",
+    "CVE-2025-59689",
+    "CVE-2025-59718",
+    "CVE-2025-60710",
+    "CVE-2025-61624",
+    "CVE-2025-61757",
+    "CVE-2025-61882",
+    "CVE-2025-61884",
+    "CVE-2025-61932",
+    "CVE-2025-6204",
+    "CVE-2025-6205",
+    "CVE-2025-6218",
+    "CVE-2025-62215",
+    "CVE-2025-62221",
+    "CVE-2025-62593",
+    "CVE-2025-64328",
+    "CVE-2025-64446",
+    "CVE-2025-6543",
+    "CVE-2025-6554",
+    "CVE-2025-6558",
+    "CVE-2025-66376",
+    "CVE-2025-66644",
+    "CVE-2025-67038",
+    "CVE-2025-68461",
+    "CVE-2025-68613",
+    "CVE-2025-68645",
+    "CVE-2025-68686",
+    "CVE-2025-7775",
+    "CVE-2025-8088",
+    "CVE-2025-8110",
+    "CVE-2025-8875",
+    "CVE-2025-8876",
+    "CVE-2025-9242",
+    "CVE-2025-9377",
+    "CVE-2026-0257",
+    "CVE-2026-0300",
+    "CVE-2026-0322",
+    "CVE-2026-0770",
+    "CVE-2026-102489",
+    "CVE-2026-102490",
+    "CVE-2026-102764",
+    "CVE-2026-102895",
+    "CVE-2026-104286",
+    "CVE-2026-104935",
+    "CVE-2026-105133",
+    "CVE-2026-105134",
+    "CVE-2026-10520",
+    "CVE-2026-106931",
+    "CVE-2026-109618",
+    "CVE-2026-109619",
+    "CVE-2026-110447",
+    "CVE-2026-110936",
+    "CVE-2026-111357",
+    "CVE-2026-111497",
+    "CVE-2026-111560",
+    "CVE-2026-111793",
+    "CVE-2026-114625",
+    "CVE-2026-114713",
+    "CVE-2026-115731",
+    "CVE-2026-11645",
+    "CVE-2026-116606",
+    "CVE-2026-116779",
+    "CVE-2026-118527",
+    "CVE-2026-119977",
+    "CVE-2026-123039",
+    "CVE-2026-123158",
+    "CVE-2026-123218",
+    "CVE-2026-123890",
+    "CVE-2026-124194",
+    "CVE-2026-125350",
+    "CVE-2026-12569",
+    "CVE-2026-1281",
+    "CVE-2026-129448",
+    "CVE-2026-1340",
+    "CVE-2026-15409",
+    "CVE-2026-15410",
+    "CVE-2026-1603",
+    "CVE-2026-16232",
+    "CVE-2026-16812",
+    "CVE-2026-1731",
+    "CVE-2026-18556",
+    "CVE-2026-18577",
+    "CVE-2026-19490",
+    "CVE-2026-19868",
+    "CVE-2026-20045",
+    "CVE-2026-20079",
+    "CVE-2026-20122",
+    "CVE-2026-20127",
+    "CVE-2026-20128",
+    "CVE-2026-20131",
+    "CVE-2026-20133",
+    "CVE-2026-20182",
+    "CVE-2026-20230",
+    "CVE-2026-20245",
+    "CVE-2026-20253",
+    "CVE-2026-20262",
+    "CVE-2026-20316",
+    "CVE-2026-20320",
+    "CVE-2026-20349",
+    "CVE-2026-20700",
+    "CVE-2026-20805",
+    "CVE-2026-20963",
+    "CVE-2026-21385",
+    "CVE-2026-21509",
+    "CVE-2026-21510",
+    "CVE-2026-21513",
+    "CVE-2026-21514",
+    "CVE-2026-21519",
+    "CVE-2026-21525",
+    "CVE-2026-21533",
+    "CVE-2026-21589",
+    "CVE-2026-21643",
+    "CVE-2026-21962",
+    "CVE-2026-22719",
+    "CVE-2026-22769",
+    "CVE-2026-23760",
+    "CVE-2026-24061",
+    "CVE-2026-2441",
+    "CVE-2026-24423",
+    "CVE-2026-24858",
+    "CVE-2026-25089",
+    "CVE-2026-25108",
+    "CVE-2026-28318",
+    "CVE-2026-3055",
+    "CVE-2026-31431",
+    "CVE-2026-32201",
+    "CVE-2026-32202",
+    "CVE-2026-33017",
+    "CVE-2026-33634",
+    "CVE-2026-33824",
+    "CVE-2026-33825",
+    "CVE-2026-34197",
+    "CVE-2026-34486",
+    "CVE-2026-34621",
+    "CVE-2026-34908",
+    "CVE-2026-34909",
+    "CVE-2026-34910",
+    "CVE-2026-34926",
+    "CVE-2026-3502",
+    "CVE-2026-35273",
+    "CVE-2026-35616",
+    "CVE-2026-3909",
+    "CVE-2026-3910",
+    "CVE-2026-39808",
+    "CVE-2026-39987",
+    "CVE-2026-40217",
+    "CVE-2026-41091",
+    "CVE-2026-41709",
+    "CVE-2026-41940",
+    "CVE-2026-42016",
+    "CVE-2026-42018",
+    "CVE-2026-42208",
+    "CVE-2026-42271",
+    "CVE-2026-42897",
+    "CVE-2026-45247",
+    "CVE-2026-45321",
+    "CVE-2026-45498",
+    "CVE-2026-45659",
+    "CVE-2026-46300",
+    "CVE-2026-46817",
+    "CVE-2026-48027",
+    "CVE-2026-48172",
+    "CVE-2026-48282",
+    "CVE-2026-48356",
+    "CVE-2026-48558",
+    "CVE-2026-48710",
+    "CVE-2026-48907",
+    "CVE-2026-48908",
+    "CVE-2026-48939",
+    "CVE-2026-49869",
+    "CVE-2026-50522",
+    "CVE-2026-50751",
+    "CVE-2026-5281",
+    "CVE-2026-53266",
+    "CVE-2026-53362",
+    "CVE-2026-5430",
+    "CVE-2026-54420",
+    "CVE-2026-55040",
+    "CVE-2026-55255",
+    "CVE-2026-56155",
+    "CVE-2026-56164",
+    "CVE-2026-56290",
+    "CVE-2026-56291",
+    "CVE-2026-58644",
+    "CVE-2026-58704",
+    "CVE-2026-59310",
+    "CVE-2026-59822",
+    "CVE-2026-60004",
+    "CVE-2026-60137",
+    "CVE-2026-63030",
+    "CVE-2026-63077",
+    "CVE-2026-64849",
+    "CVE-2026-65400",
+    "CVE-2026-65660",
+    "CVE-2026-66384",
+    "CVE-2026-67277",
+    "CVE-2026-67279",
+    "CVE-2026-68820",
+    "CVE-2026-6973",
+    "CVE-2026-71362",
+    "CVE-2026-72529",
+    "CVE-2026-72530",
+    "CVE-2026-7273",
+    "CVE-2026-72898",
+    "CVE-2026-73570",
+    "CVE-2026-7473",
+    "CVE-2026-75650",
+    "CVE-2026-76418",
+    "CVE-2026-76460",
+    "CVE-2026-76461",
+    "CVE-2026-76466",
+    "CVE-2026-76504",
+    "CVE-2026-76519",
+    "CVE-2026-8037",
+    "CVE-2026-81578",
+    "CVE-2026-81963",
+    "CVE-2026-82078",
+    "CVE-2026-82329",
+    "CVE-2026-83548",
+    "CVE-2026-83549",
+    "CVE-2026-8398",
+    "CVE-2026-8452",
+    "CVE-2026-84869",
+    "CVE-2026-85046",
+    "CVE-2026-85102",
+    "CVE-2026-85706",
+    "CVE-2026-85880",
+    "CVE-2026-86060",
+    "CVE-2026-86218",
+    "CVE-2026-86950",
+    "CVE-2026-87491",
+    "CVE-2026-87886",
+    "CVE-2026-87902",
+    "CVE-2026-88771",
+    "CVE-2026-88772",
+    "CVE-2026-88779",
+    "CVE-2026-90436",
+    "CVE-2026-90817",
+    "CVE-2026-9082",
+    "CVE-2026-9198",
+    "CVE-2026-93616",
+    "CVE-2026-93952",
+    "CVE-2026-94127",
+    "CVE-2026-9586",
+    "CVE-2026-96652",
+    "CVE-2026-96654",
+    "CVE-2026-96655",
+    "CVE-2026-96656",
+    "CVE-2026-96951",
+    "CVE-2026-97229"
+  ],
+  "nvd": {
+    "nginx": {
+      "vulnerabilities": [
+        {
+          "cve": {
+            "id": "CVE-2026-113425",
+            "published": "2026-11-18T16:17:59.493",
+            "vulnStatus": "Modified",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "When NGINX Plus or NGINX Open Source is configured as a mail proxy, undisclosed traffic can cause a use-after-free in an nginx worker process. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR. Impact: A remote unauthenticated attacker may crash an nginx worker process or corrupt its memory, disrupting service. Remote code execution is a potential impact. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS)…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "CRITICAL",
+                    "baseScore": 9.2
+                  }
+                }
+              ],
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 8.1
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-120967",
+            "published": "2026-11-18T16:18:03.300",
+            "vulnStatus": "Received",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "When NGINX Plus or NGINX Open Source is configured to require client certificates (\"ssl_verify_client on\") in a non-default stream virtual server, a remote attacker could bypass verification of client certificates. Impact: An attacker could leverage this vulnerability to bypass verification of client certificates. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated."
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 6.3
+                  }
+                }
+              ],
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 4.8
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-120993",
+            "published": "2026-11-18T16:18:03.453",
+            "vulnStatus": "Received",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "When NGINX Plus or NGINX Open Source is configured to use the ngx_stream_ssl_module module with dynamic certificate loading and the ngx_stream_proxy_module module with the proxy_protocol v2 directive, an abbreviated SSL handshake can cause a worker process to terminate. Impact: This vulnerability may allow remote attackers to cause a denial-of-service (DoS) on the NGINX system. This is a data plane vulnerability only; there is no control plane exposure. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated."
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 6.9
+                  }
+                }
+              ],
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 5.3
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-121810",
+            "published": "2026-11-18T16:18:03.763",
+            "vulnStatus": "Modified",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Description: This issue affects NGINX Plus and NGINX Open Source configurations that use HTTP/3. A remote, unauthenticated attacker can cause a use-after-free condition in the NGINX worker process, leading to a restart. Exploitation also depends on conditions beyond the attacker’s control. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR. Impact: This vulnerability may allow remote attackers to cause a denial-of-service (DoS) on the NGINX system or to possibly trigger a code execution. There is n…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "CRITICAL",
+                    "baseScore": 9.2
+                  }
+                }
+              ],
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 8.1
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-123007",
+            "published": "2026-11-18T16:18:04.047",
+            "vulnStatus": "Modified",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "This issue affects NGINX Plus or NGINX Open Source configurations that use HTTP/2. When NGINX processes undisclosed traffic, the flow control window can exceed the allowed threshold, potentially resulting in a heap buffer overflow typically followed by an NGINX worker segmentation fault. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR. Impact: An attacker could leverage this vulnerability to crash the NGINX worker process, corrupt its memory, or potentially execute code remotely. There is no con…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "CRITICAL",
+                    "baseScore": 9.2
+                  }
+                }
+              ],
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 8.1
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-123633",
+            "published": "2026-11-18T16:18:04.207",
+            "vulnStatus": "Modified",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "When NGINX Plus or NGINX Open Source is configured to use HTTP/2 for client connections and proxy client requests to a backend, a specially crafted request can result in use-after-free in the worker process, if this process is running low on worker_connections. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR. Impact: This vulnerability may allow remote attackers to cause a denial-of-service (DoS) on the NGINX system or may allow a code execution. There is no control plane exposure; this is a dat…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "CRITICAL",
+                    "baseScore": 9.2
+                  }
+                }
+              ],
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 8.1
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-123634",
+            "published": "2026-11-18T16:18:04.353",
+            "vulnStatus": "Modified",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "This issue occurs when NGINX Plus or NGINX Open Source is configured as a proxy, the proxied server name includes variables, and a Server Side Includes (SSI) or mirror directive sends a subrequest to a location that resolves the same server name. Under these conditions, a specially crafted HTTP request may cause a use-after-free condition in a worker process. An attacker may also be able to execute code if Address Space Layout Randomization (ASLR) is disabled or the attacker can bypass ASLR. Impact: An attacker could leverage this vulnerability to crash the NGINX worker process, corrupt its…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "CRITICAL",
+                    "baseScore": 9.2
+                  }
+                }
+              ],
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 8.1
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-123640",
+            "published": "2026-11-18T16:18:04.677",
+            "vulnStatus": "Analyzed",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Description When NGINX Plus or NGINX Open Source is configured with the ngx_stream_ssl_preread_module module, a specially crafted ClientHello message from an unauthenticated attacker causes forged values of the ngx_stream_ssl_preread_module variables, affecting virtual server selection. In addition, it may also cause a disagreement with a proxied server terminating the SSL/TLS connection without Transport Layer Security (TLS) 1.3 support. Impact This vulnerability may allow an attacker to forge values of the ngx_stream_ssl_preread_module variables and bypass the NGINX systems stream routing…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 6.9
+                  }
+                }
+              ],
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 5.3
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-125283",
+            "published": "2026-11-18T16:18:05.967",
+            "vulnStatus": "Analyzed",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "When NGINX Plus or NGINX Open Source is configured to use the try_files and alias directives with a map variable, certain combinations of regular expression captures in map and try_files can cause a segmentation fault in an NGINX worker process. Impact: An attacker could leverage this vulnerability to cause an NGINX worker process to terminate unexpectedly. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated."
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 6.9
+                  }
+                }
+              ],
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 5.3
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "httpd": {
+      "vulnerabilities": [
+        {
+          "cve": {
+            "id": "CVE-2026-106023",
+            "published": "2026-11-11T15:17:13.460",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "NULL pointer dereference vulnerability in Apache HTTP Server's mod_md during HTTP request processing. This issue affects Apache HTTP Server: from 2.4.30 through 2.4.69."
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 7.5
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-109163",
+            "published": "2026-11-11T15:17:14.097",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Stack-based buffer overflow vulnerability in Apache HTTP Server's mod_vhost_alias (after CVE-2026-63292) This issue affects Apache HTTP Server: 2.4.69."
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 5.9
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-119618",
+            "published": "2026-11-11T15:17:15.900",
+            "vulnStatus": "Modified",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Concurrent Execution using Shared Resource with Improper Synchronization vulnerability in Apache HTTP Server's mod_http2 in assign_headers() can lead to RCE. This issue affects Apache HTTP Server: from 2.4.55 through 2.4.70. Affected releases of mod_h2 from GitHub: from 2.0.8 through 2.0.42."
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 8.1
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "php": {
+      "vulnerabilities": [
+        {
+          "cve": {
+            "id": "CVE-2026-115560",
+            "published": "2026-11-19T15:17:24.610",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Session serializer mismatch can lead to remote code execution. Session upload progress, when enabled, can store attacker-controlled data in a session key using the php_binary or php_serialize session serializer. If the same session is later read with the php serializer, because session.serialize_handler is changed at runtime or differs between applications sharing a session store, bytes inside the key can be passed to the unserializer. A remote attacker able to submit a multipart upload can inject objects, which may lead to code execution when the reading application contains a suitable gad…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "CRITICAL",
+                    "baseScore": 9.2
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-126714",
+            "published": "2026-11-19T15:17:26.167",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Partially overwritten session files can lead to remote code execution. The files session save handler, which is the default, writes updated session data into the existing session file without first clearing it. If a write is interrupted, the file can contain the beginning of the new session followed by the end of the old one, and bytes of an ordinary string can later be unserialized as objects. An attacker who can influence the session data, for example through session upload progress, and interrupt a write at a suitable point may inject objects, which can lead to code execution when the ap…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "CRITICAL",
+                    "baseScore": 9.2
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-127960",
+            "published": "2026-11-19T15:17:26.990",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Denial of service through folded HTTP response headers. The HTTP stream wrapper joins each continuation line of a folded response header to the accumulated value by allocating a new string and copying the whole value, so a response with many short continuation lines takes disproportionate CPU time to parse. An attacker who controls an HTTP or HTTPS response fetched through file_get_contents(), fopen() or other stream functions, by making the application request a chosen URL or by influencing a server it already contacts, can keep PHP workers busy. Repeated or concurrent requests can cause a…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 8.7
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-128064",
+            "published": "2026-11-19T15:17:27.120",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Mixed-case HTTPS and FTPS URLs can expose data in plaintext. The HTTP and FTP stream wrappers recognise URL schemes case-insensitively, but enable TLS only when the scheme contains a lowercase \"s\" at a fixed position. A URL such as HTTPS:// or FTPS:// passed to file_get_contents(), fopen() or other stream functions, or received as an HTTP redirect target, is therefore handled over unencrypted HTTP or FTP. An attacker able to observe the network traffic can read data the application expected TLS to protect, including credentials, request bodies and transferred files. This issue affects PHP v…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 8.2
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-128090",
+            "published": "2026-11-19T15:17:27.257",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "PHAR OpenSSL signature bypass via algorithm downgrade. The Phar extension selects the signature verification method from the signature type stored in the archive, and only the OpenSSL types consult the separate .pubkey file holding the trusted public key. An attacker who can modify an OpenSSL-signed Phar archive, but not its public key file, can switch the signature type to a keyless hash such as SHA-256 with a recomputed digest, so the altered archive passes verification even with phar.require_hash enabled. An application that loads the archive may then execute attacker-controlled PHP code…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 7.7
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-129182",
+            "published": "2026-11-19T15:17:27.390",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Use-after-free via repopulation of last_fatal_error_backtrace global after shutdown. A fatal error raised while modified INI settings are restored during request shutdown can repopulate the stored fatal error backtrace after the executor has been cleaned up. The request memory is then freed, and a diagnostic emitted before executor initialization in a later request handled by the same PHP-FPM or mod_php worker can access the stale backtrace. The shutdown error requires per-path configuration of max_memory_limit, or of zlib.output_compression together with output_handler (which .user.ini can…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "CRITICAL",
+                    "baseScore": 9.2
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-129289",
+            "published": "2026-11-19T15:17:27.523",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "PHP-FPM request smuggling through an unread HTTP request body. PHP does not discard the unread part of an HTTP request body at request shutdown when the application has opened php://input without reading it to the end. When the front end reuses backend connections, which is not the default in nginx or Apache (for example nginx with fastcgi_keep_conn on, or Apache mod_proxy_fcgi with enablereuse=on), PHP-FPM can parse the leftover bytes as a new FastCGI request. An unauthenticated remote attacker can use a single crafted multipart/form-data request to forge a backend request with chosen para…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "CRITICAL",
+                    "baseScore": 9.2
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-129291",
+            "published": "2026-11-19T15:17:27.663",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "PHP-FPM epoll use-after-free can lead to local privilege escalation. When catch_workers_output is enabled and the epoll event backend is used, the PHP-FPM master can close a worker's output pipe in fpm_child_close() without removing the associated event, and the delayed cleanup can free the worker record while its epoll registration is still active. A later event is then dispatched through a pointer into freed memory. A local attacker who can execute PHP code in an FPM worker can crash the master or execute code with its privileges, commonly root. catch_workers_output is disabled by default…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 8.8
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-129292",
+            "published": "2026-11-19T15:17:27.807",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "PHP-FPM status endpoint XSS via unescaped user and script fields. The PHP-FPM full status output includes the request method, authentication user and script filename of each worker without escaping them for the HTML, XML or JSON format. When the status endpoint is enabled, an unauthenticated remote attacker can store markup in a worker's scoreboard entry with an ordinary request, for example through the username of an HTTP Basic authentication header that the web server forwards to PHP-FPM, or through the script filename where the attacker can influence it. When a user views the full status…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 5.3
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-129438",
+            "published": "2026-11-19T15:17:27.973",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Incorrect RFC 3986 URI serialization for oversized input. The Uri\\Rfc3986\\Uri class does not correctly handle the output-size limit and errors of the uriparser library when converting a URI back to a string. For a URI whose string representation reaches approximately 2 GiB, toString(), toRawString() and other serializing operations can return a truncated or invalid string instead of an error. An application that accepts attacker-controlled URI data of that size, has enough memory to process it and trusts the result may make incorrect validation or routing decisions, and the large allocation…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 6.3
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-129474",
+            "published": "2026-11-19T15:17:28.110",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Use-after-free in magic method backtraces can lead to remote code execution. When collecting the arguments of a method call handled by __call() or __callStatic() for a backtrace, PHP can read stale values that may refer to freed memory. If a fatal error such as exceeding memory_limit occurs while an application enters such a call, with fatal_error_backtraces enabled (the default) and zend.exception_ignore_args disabled, a remote attacker who controls enough request data to influence memory allocation may cause memory corruption, crash the PHP worker or, with knowledge of memory addresses, e…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "CRITICAL",
+                    "baseScore": 9.2
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-129481",
+            "published": "2026-11-19T15:17:28.240",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Use-after-free after interrupted session shutdown. The session extension records the filename of the executing script when a session starts. If a fatal error occurs in an application callback while the session variables are destroyed at shutdown, such as stream_close() of a user-defined stream wrapper, the pointer is retained after the request memory is freed, and a later request handled by the same worker can free the stale string. An attacker who can trigger such a failing cleanup may crash the worker or corrupt memory; code execution has not been demonstrated. This requires the filename…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "CRITICAL",
+                    "baseScore": 9.2
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-129496",
+            "published": "2026-11-19T15:17:28.373",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Timezone cache use-after-free can lead to remote code execution. In non-thread-safe builds, a diagnostic written to a file-based error_log during module startup, for example for an invalid date.timezone value or a session configuration warning, causes the timezone cache to be allocated in startup memory that is freed while a reference to it is kept. A diagnostic raised early in the first request of a worker, such as the max_input_vars warning, then accesses the freed cache. On such a deployment an unauthenticated remote attacker can crash PHP-FPM, Apache mod_php or CGI workers with a crafte…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "CRITICAL",
+                    "baseScore": 9.2
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-129501",
+            "published": "2026-11-19T15:17:28.507",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Double free during DOM XML serialization. The XML serializer of Dom\\XMLDocument and Dom\\HTMLDocument can share ownership of a generated namespace prefix between the namespace-prefix maps of an element and a descendant, so the prefix is used after being freed and then freed a second time. The document does not need to be malformed. An application that parses attacker-controlled XML or HTML with these classes and serializes it with saveXml() can be crashed, and repeated requests can cause denial of service. Code execution has not been demonstrated. This issue affects PHP versions 8.4.* before…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 6.3
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-129506",
+            "published": "2026-11-19T15:17:28.643",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "SOAP use-after-free when processing DTD entity references. The SOAP extension frees the document type definition (DTD) of a parsed XML document while attribute values can still refer to entities it owns, and can then read freed memory. Removing the DTD also bypasses the SOAP server's rejection of documents that contain one. An unauthenticated remote attacker who can send a crafted request to a SOAP endpoint, or who controls a WSDL or schema document loaded by the application, can crash the PHP process and cause denial of service. Memory disclosure and code execution have not been confirmed.…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 6.3
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-129538",
+            "published": "2026-11-19T15:17:28.773",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "PHP-CGI out-of-bounds read and write during PATH_INFO correction. The PHP CGI binary (php-cgi), in CGI and FastCGI mode with cgi.fix_pathinfo enabled (the default), can perform an out-of-bounds read and write when the path removed from SCRIPT_FILENAME or PATH_TRANSLATED is longer than the supplied PATH_INFO, or when PATH_INFO is empty. This requires a web server mapping that passes such inconsistent values, or a FastCGI listener reachable by untrusted clients. An unauthenticated remote attacker can crash the process, may obtain process memory if the application exposes PATH_INFO or PATH_TRA…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 6.9
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-15353",
+            "published": "2026-11-19T15:17:41.070",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "SOAP information disclosure through malformed array dimensions. The SOAP extension reads an uninitialized array position when decoding an encoded array whose arraySize attribute is empty, whitespace-only or non-numeric, or when such dimensions come from a WSDL definition. Four bytes of unrelated heap data can then be used as an integer key in the decoded array. An unauthenticated remote client can trigger this with a crafted request to a SoapServer endpoint, and a malicious SOAP server with a response to SoapClient. Heap memory is disclosed only if the application returns or otherwise expos…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV40": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 6.3
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "openssl": {
+      "vulnerabilities": [
+        {
+          "cve": {
+            "id": "CVE-2026-107496",
+            "published": "2026-11-10T19:18:02.583",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Issue summary: Encrypting a CMS message to an EC certificate whose group order is 1 may cause CMS_encrypt() or CMS_encrypt_ex() to loop indefinitely. Impact summary: An attacker able to supply the recipient certificate to an application performing CMS encryption can cause that application to loop indefinitely, consuming CPU and resulting in Denial of Service. CWE: CWE-835: Loop with Unreachable Exit Condition ('Infinite Loop') Description: CMS_encrypt() and CMS_encrypt_ex() encrypt a message to one or more recipient certificates and, for an EC recipient, generate an ephemeral key in the rec…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 7.5
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-88822",
+            "published": "2026-11-10T19:21:34.623",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Issue summary: QUIC, when performing automated peer detection, may allow uninitialized stack data to leak into the received address which is then used as the destination for outgoing packets. Impact summary: Applications using QUIC's automated peer detection mechanism may receive an invalid address, leading to connection loss and disclosure of uninitialized stack data to an attacker observing the outgoing network traffic. CWE: CWE-457 (Use of Uninitialized Variable) Description: The OpenSSL QUIC stack contains a feature in which, when using an already connected socket, it will auto-detect t…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 6.5
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-88823",
+            "published": "2026-11-10T19:21:34.847",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Issue summary: The AES-GCM-SIV implementation treats a zero-length Additional Authenticated Data (AAD) update as a reset of all the AAD supplied so far, instead of leaving the AAD unchanged. An application that supplies its AAD in several fragments, one of which is empty, therefore produces or verifies messages whose authentication tag does not cover the AAD supplied before the empty fragment. Impact summary: Data an application intended to authenticate alongside a message is silently left unauthenticated. An attacker can forge the AAD of such a message. CWE: CWE-325: Missing Cryptographic…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 7.5
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-95691",
+            "published": "2026-11-10T19:21:39.377",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Issue summary: A retransmitted QUIC CRYPTO frame can release packet storage while the TLS record layer retains a direct pointer into that storage causing use after free. Impact summary: A malicious QUIC server can cause a heap-use-after-free read in the OpenSSL QUIC client. The server can also identify one allocator-adjacent byte through the client's protected Handshake response. CWE: CWE-416: Use After Free Description: During CRYPTO stream processing, a pointer into the first frame's memory on the stream is lent to the TLS handshake processing. The memory must remain stable until it is pr…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 8.1
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-95692",
+            "published": "2026-11-10T19:21:39.530",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Issue summary: Setting an AES-GCM-SIV IV shorter than the expected nonce length via EVP_CipherInit_ex() may trigger a heap out-of-bounds read. Supplying a longer IV is silently truncated instead of rejected. Impact summary: An application passing a caller-supplied IV of the wrong length may crash or read beyond its buffer. Because trailing IV bytes are ignored, an attacker who knows one message and tag may forge messages under a different IV. CWE: CWE-125: Out-of-bounds Read Description: AES-GCM-SIV copies the caller-supplied IV or nonce into its internal state using a copy whose length is…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 7.5
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-107493",
+            "published": "2026-11-17T09:17:25.870",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Issue summary: When an application passes a stack to PEM_X509_INFO_read_bio_ex() to add entries to, and reading fails, OpenSSL frees every entry in the stack, both the old ones and any new ones, but leaves them in the stack. Impact summary: An application that passes an existing stack to PEM_X509_INFO_read_bio_ex() and keeps using it after a failed read may use memory that was already freed. This can cause a crash or, in principle, memory corruption. Malformed PEM data can make the read fail, but only applications that pass an existing stack are affected, and OpenSSL itself does not do this…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 7.7
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-124709",
+            "published": "2026-11-17T09:17:27.227",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Issue summary: A QUIC server that rejects a stream opened by the peer may retain that stream's state for the lifetime of the connection if the peer resets the stream before the rejection is signalled, even though the peer's stream credit is returned. Impact summary: A remote client that completes a QUIC handshake can repeatedly open and reset streams, causing server memory to grow without bound until the process runs out of memory and every connection on it is lost. This is a Denial of Service. CWE: CWE-401: Missing Release of Memory after Effective Lifetime Description: QUIC servers track…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 7.5
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-35190",
+            "published": "2026-11-17T09:17:27.560",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Issue summary: A server configured with the Suite B certificate flag through SSL_CTX_set_cert_flags() and with TLS 1.3 enabled may read past the end of a fixed group list when it processes a ClientHello whose supported_groups and key_share contain no Suite B group. Impact summary: A remote client can send a ClientHello that makes the server read past the end of a static array. The values read are never returned to the client, so no memory is disclosed; on builds with sanitizers or hardened allocators the read may crash the process, causing Denial of Service. CWE: CWE-125: Out-of-bounds Read…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 5.3
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-107494",
+            "published": "2026-11-18T12:17:01.347",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Issue summary: The QUIC stack queues a RETIRE_CONNECTION_ID frame also for retransmitted NEW_CONNECTION_ID frames. This allows a remote malicious QUIC stack to queue an unlimited number of RETIRE_CONNECTION_ID frames. Impact summary: A malicious remote QUIC peer can trigger an out-of-memory condition causing a Denial of Service. CWE: CWE-770: Allocation of Resources Without Limits or Throttling Description: The earlier fix for CVE-2026-84784 was not complete. It failed to ignore retransmissions of the NEW_CONNECTION_ID frame. The QUIC implementation created and inserted a RETIRE_CONNECTION_…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 7.5
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-121481",
+            "published": "2026-11-18T12:17:04.313",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Issue summary: Calling EVP_EncodeBlock() with an input length close to INT_MAX may overflow the calculation of the encoded output size and write past the end of the caller-supplied output buffer. Impact summary: No path by which an attacker can trigger this has been identified. An application that passes an input length near INT_MAX to EVP_EncodeBlock() could suffer a heap buffer overflow, crashing or corrupting its own memory, but it must itself supply such a length. CWE: CWE-190: Integer Overflow or Wraparound Description: EVP_EncodeBlock() base64-encodes a buffer of a caller-supplied len…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 5.9
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-121482",
+            "published": "2026-11-18T12:17:04.423",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Verifying a maliciously crafted CMS or PKCS#7 SignedData message with CRL checking enabled may consume excessive CPU time, growing with the square of the message size."
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 7.5
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-84786",
+            "published": "2026-11-18T12:17:23.473",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Issue summary: A DANE-enabled TLS client may crash by dereferencing a NULL pointer when processing an unusual combination of certificate and TLSA records. Impact summary: The impact is limited to a client crash (potential Denial of Service). CWE: CWE-476: NULL Pointer Dereference Description: A DANE-enabled TLS client that supports TLSA records with at least one of the PKIX-TA(0) or PKIX-EE(1) usages alongside the DANE-TA(2) usage may crash by dereferencing a NULL pointer if the server claims a trusted CA's certificate to be its end-entity certificate and has an unusual mix of associated TL…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 7.5
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-95690",
+            "published": "2026-11-18T12:17:24.037",
+            "vulnStatus": "Awaiting Analysis",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Issue summary: Receiving crafted out-of-sequence DTLS handshake fragments may cause OpenSSL to allocate a full message-length reassembly buffer for each buffered message, so a small amount of wire data consumes a large amount of memory. Impact summary: A remote attacker can send a few small crafted DTLS handshake fragments to make a DTLS server or client allocate well over a megabyte of memory per connection, which may lead to memory exhaustion and Denial of Service if many connections are made. CWE: CWE-770: Allocation of Resources Without Limits or Throttling Description: DTLS handshake m…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 5.3
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "wordpress": {
+      "vulnerabilities": [
+        {
+          "cve": {
+            "id": "CVE-2026-113499",
+            "published": "2026-10-23T06:17:06.490",
+            "vulnStatus": "Deferred",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The LiteSpeed Cache WordPress plugin before 7.9.2 does not restrict one of its HTML rewriting routines to stylesheet content, so it removes a quote that terminates an attribute in the rendered page, and combined with unescaped comment author output this allows unauthenticated users whose comment is published to inject attributes that execute JavaScript in the browser of any visitor, including a logged-in administrator, who views front-end pages while the affected option is enabled."
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 7.5
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-113500",
+            "published": "2026-10-23T06:17:06.587",
+            "vulnStatus": "Deferred",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The LiteSpeed Cache WordPress plugin before 7.9.2 does not limit one of its HTML optimization routines to stylesheet content, so it can delete the markup that closes an attribute in the rendered page, and combined with unescaped comment author output this allows unauthenticated users whose comments are published to inject event-handler attributes that run JavaScript in the browser of any visitor, including a logged-in administrator, viewing front-end pages while the optimization is enabled."
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 7.5
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-113501",
+            "published": "2026-10-23T06:17:06.683",
+            "vulnStatus": "Deferred",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The LiteSpeed Cache WordPress plugin before 7.9.2 does not perform a capability check on its admin-notice dismissal handler, and the nonce it relies on is not bound to the specific notice being dismissed, so on sites in certain configurations a low-privileged authenticated user (Subscriber) can dismiss administrative notices the LiteSpeed Cache WordPress plugin before 7.9.2 marks as non-dismissible, including a warning that sensitive files may be publicly accessible."
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "LOW",
+                    "baseScore": 3.1
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-109215",
+            "published": "2026-10-29T10:17:02.727",
+            "vulnStatus": "Deferred",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The LiteSpeed Cache plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'bbp_reply_content' parameter in all versions up to, and including, 7.9.1 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires that an administrator has enabled Viewport Images (VPI) and configured a VPI filename that matches an image the attacker can embed in user-generated cont…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 6.4
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-116763",
+            "published": "2026-10-29T10:17:03.590",
+            "vulnStatus": "Deferred",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The LiteSpeed Cache plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 7.9.1 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This vulnerability is only exploitable when the HTML Minify option (O_OPTM_HTML_MIN) is enabled and a companion plugin renders stored comment content into a raw-text context such as a JSON-LD script block on the same page."
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 5.4
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-103039",
+            "published": "2026-10-30T07:16:30.733",
+            "vulnStatus": "Deferred",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The Gravity Forms plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 3.1.2 via a Post Custom Field whose input type is List. This is due to GFFormsModel::create_post() passing the submitted value to WordPress' unrestricted global maybe_unserialize() rather than the plugin's own hardened GFCommon::maybe_unserialize(), which was added in 3.1.1 and passes allowed_classes => false precisely to prevent object instantiation. Where the field has a content template enabled, the submitted row reaches that call verbatim. This makes it possible for unauthe…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "CRITICAL",
+                    "baseScore": 9.8
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-90437",
+            "published": "2026-10-30T07:16:34.600",
+            "vulnStatus": "Deferred",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The Gravity Forms plugin for WordPress is vulnerable to Stored Cross-Site Scripting via Post Excerpt / Post Custom Field / Rich-Text Paragraph Field Values in all versions up to, and including, 3.1.1 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This is possible because Post Excerpt, Post Custom Field, and Rich-Text-Editor-enabled Paragraph Text fields allow raw HTML submissions via allow_html(), and an entity-encoded payloa…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 7.2
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-97645",
+            "published": "2026-10-30T07:16:35.393",
+            "vulnStatus": "Deferred",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The Gravity Forms plugin for WordPress is vulnerable to Stored Cross-Site Scripting via List Field in all versions up to, and including, 3.1.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation requires the administrator to click the injected link in the entry detail view and confirm a dialog, which triggers the admin JavaScript bundle's delegated data-dialog-callback handler to invoke the attacker-supplie…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 7.2
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-119977",
+            "published": "2026-10-31T06:16:34.550",
+            "vulnStatus": "Analyzed",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "WordPress Core is vulnerable to Remote Code Execution in versions 4.7 through 7.1.3. This is due to predictable, web-accessible staging paths used during full-package core upgrades. This makes it possible for unauthenticated attackers to execute code on the server during the upgrade window."
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 8.1
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-109367",
+            "published": "2026-10-31T09:16:32.793",
+            "vulnStatus": "Deferred",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The All in One SEO – AI SEO Plugin to Boost SEO Rankings & Traffic (Schema, Local SEO, Sitemap & SEO Insights) plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 5.0.3 via the 's' parameter. This makes it possible for unauthenticated attackers to extract arbitrary non-public post meta values, including sensitive custom fields such as API keys and internal notes, emitted verbatim into the HTML title element and JSON-LD SearchResultsPage schema."
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 5.3
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-93389",
+            "published": "2026-11-05T05:18:40.127",
+            "vulnStatus": "Deferred",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The LiteSpeed Cache plugin for WordPress is vulnerable to unauthenticated disclosure of sensitive WooCommerce customer data in all versions up to, and including, 7.9.1 With Cache REST enabled (the shipped default cache-rest=1), LiteSpeed stores WooCommerce Store API GET responses (/wc/store/v1/cart and /wc/store/v1/checkout) as PUBLIC cache objects and does not vary the cache on the Cart-Token or WooCommerce session. A shopper's personalized cart/checkout response is therefore served to any later, cookie-less and token-less client as an LSCache HIT. This makes it possible for unauthenticate…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "HIGH",
+                    "baseScore": 8.2
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-114432",
+            "published": "2026-11-08T06:17:04.807",
+            "vulnStatus": "Deferred",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The Contact Form 7 WordPress plugin before 6.2.4 does not validate the type or extension of files uploaded through a form file field, and a flaw in its temporary-file cleanup leaves the uploaded file on disk, allowing unauthenticated users to upload arbitrary files to the site. On a stock Debian or Ubuntu Apache configuration, which lists directory contents and maps .phar to the PHP handler, the stored file can be located and executed, leading to Remote Code Execution. On other configurations, including nginx and Apache with .htaccess overrides enabled, the issue is limited to an arbitrary…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "CRITICAL",
+                    "baseScore": 9.8
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-104718",
+            "published": "2026-11-11T06:17:10.440",
+            "vulnStatus": "Deferred",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The Elementor Website Builder WordPress plugin before 4.3.6 does not validate or escape an element identifier before rendering it into a client-side framework attribute that is evaluated as JavaScript, allowing users with the Contributor role to store scripts that execute in the browser of anyone viewing the affected content, including an administrator reviewing the submission for publication."
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 6.8
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-119529",
+            "published": "2026-11-11T06:17:16.207",
+            "vulnStatus": "Deferred",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The Gravity Forms WordPress plugin before 3.2.2 does not properly restrict the file types that unauthenticated users can upload through its chunked file upload feature, allowing them to read server environment variables and the contents of files within the web root on servers configured to parse Server-Side Include documents, such as Apache with SSI enabled."
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 5.9
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-120407",
+            "published": "2026-11-13T06:16:53.093",
+            "vulnStatus": "Deferred",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The Contact Form 7 WordPress plugin before 6.2.5 does not restrict which user properties a form field's default value can be populated from, allowing users with the Editor role and above to obtain the password hash and sensitive user meta (such as two-factor secrets) of higher-privileged users, including administrators, who view and submit the form."
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 4.5
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-128038",
+            "published": "2026-11-17T07:17:24.743",
+            "vulnStatus": "Deferred",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The All in One SEO – AI SEO Plugin to Boost SEO Rankings & Traffic (Schema, Local SEO, Sitemap & SEO Insights) plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'name' parameter in all versions up to, and including, 5.0.5 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation requires that an administrator has placed the AIOSEO breadcrumb on the au…"
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 6.4
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-120406",
+            "published": "2026-11-18T06:17:29.070",
+            "vulnStatus": "Deferred",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The Contact Form 7 WordPress plugin before 6.2.5 does not check that the post a form submission says it was sent from is publicly viewable before resolving post-related mail-tags, allowing unauthenticated users to obtain the title, URL, author name and author email of private, draft and trashed posts where such tags are used in an email or message returned to the submitter."
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "LOW",
+                    "baseScore": 3.7
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-2307",
+            "published": "2026-11-19T03:17:22.523",
+            "vulnStatus": "Deferred",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The Elementor Website Builder – More Than Just a Page Builder plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 4.0.5 via `/wp-json/elementor/v1/user` REST endpoint. This makes it possible for authenticated attackers, with Contributor-level access and above, to extract sensitive data including emails, password hashes and usernames for all WordPress users."
+              }
+            ],
+            "metrics": {
+              "cvssMetricV31": [
+                {
+                  "type": "Secondary",
+                  "cvssData": {
+                    "baseSeverity": "MEDIUM",
+                    "baseScore": 6.5
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-111067",
+            "published": "2026-11-21T06:16:31.253",
+            "vulnStatus": "Received",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The UpdraftPlus: WP Backup & Migration Plugin WordPress plugin before 1.26.10, UpdraftPlus: WP Backup & Migration Plugin WordPress plugin before 2.26.10.26 does not guard all execution paths of its database restore process against second-order SQL injection, allowing a Subscriber-level user who has stored crafted content in their own account to escalate to administrator when an administrator later restores a backup. This is due to an incomplete fix of CVE-2026-108761 in 1.26.9: the fix guards only one of the restore routine's execution paths, and a second path remains exploitable."
+              }
+            ],
+            "metrics": {}
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-121150",
+            "published": "2026-11-21T06:16:33.373",
+            "vulnStatus": "Received",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The UpdraftPlus: WP Backup & Migration Plugin WordPress plugin before 2.26.16.26, UpdraftPlus: WP Backup & Migration Plugin WordPress plugin before 1.26.16 do not correctly handle comment-like content found in the middle of a long SQL statement when restoring a database backup, allowing users with a role as low as Subscriber who have stored crafted content in their own profile to have SQL executed when an administrator later restores a backup, and so escalate their account to administrator. This is a different code path from the backup restore issue fixed in 1.26.10, and it does not depend…"
+              }
+            ],
+            "metrics": {}
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-121151",
+            "published": "2026-11-21T06:16:33.480",
+            "vulnStatus": "Received",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The UpdraftPlus: WP Backup & Migration Plugin WordPress plugin before 2.26.16.26, UpdraftPlus: WP Backup & Migration Plugin WordPress plugin before 1.26.16 do not preserve long database values byte-for-byte when restoring a database backup, allowing users with a role as low as Subscriber to plant a serialized value that becomes a PHP Object Injection once an administrator backs up and restores the database. No gadget chain is known in the UpdraftPlus: WP Backup & Migration Plugin WordPress plugin before 2.26.16.26, UpdraftPlus: WP Backup & Migration Plugin WordPress plugin before 1.26.16 or…"
+              }
+            ],
+            "metrics": {}
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-121152",
+            "published": "2026-11-21T06:16:33.587",
+            "vulnStatus": "Received",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The UpdraftPlus: WP Backup & Migration Plugin WordPress plugin before 2.26.16.26, UpdraftPlus: WP Backup & Migration Plugin WordPress plugin before 1.26.16 do not safely process the output of the external database dump tool when backing up large tables, allowing users with a role as low as Subscriber to store profile data that turns into SQL executed when an administrator later restores the backup, for example to grant themselves the administrator role."
+              }
+            ],
+            "metrics": {}
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-121153",
+            "published": "2026-11-21T06:16:33.690",
+            "vulnStatus": "Received",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The UpdraftPlus: WP Backup & Migration Plugin WordPress plugin before 2.26.16.26, UpdraftPlus: WP Backup & Migration Plugin WordPress plugin before 1.26.16 do not keep a serialized value inert when their database search and replace reaches its recursion limit, allowing users with a role as low as Subscriber to plant data in their own user meta that is rewritten into a live PHP object when an administrator later runs a search and replace or a migration restore, and is then instantiated by WordPress on a later read. This is distinct from CVE-2024-10957, whose fix restricted the unserialize ca…"
+              }
+            ],
+            "metrics": {}
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-121154",
+            "published": "2026-11-21T06:16:33.793",
+            "vulnStatus": "Received",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The UpdraftPlus: WP Backup & Migration Plugin WordPress plugin before 2.26.16.26, UpdraftPlus: WP Backup & Migration Plugin WordPress plugin before 1.26.16 do not keep serialized string lengths consistent when their database search and replace processes certain serialized values, allowing users with a role as low as Subscriber to plant data that becomes an attacker-chosen PHP object after an administrator runs a URL-lengthening search and replace or a migration restore. When the replacement changes the length of the text, the declared string lengths inside the stored value no longer match a…"
+              }
+            ],
+            "metrics": {}
+          }
+        },
+        {
+          "cve": {
+            "id": "CVE-2026-121155",
+            "published": "2026-11-21T06:16:33.900",
+            "vulnStatus": "Received",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "The UpdraftPlus: WP Backup & Migration Plugin WordPress plugin before 2.26.16.26, UpdraftPlus: WP Backup & Migration Plugin WordPress plugin before 1.26.16 do not preserve the escaping of JSON-formatted database values when they rewrite the database during a restore to a new address or server, which could allow unauthenticated attackers to plant harmless-looking escaped markup, for example in a comment author name, that becomes Stored Cross-Site Scripting once an administrator performs such a restore."
+              }
+            ],
+            "metrics": {}
+          }
+        }
+      ]
+    }
   }
 }
