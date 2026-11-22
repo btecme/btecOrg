@@ -38,7 +38,7 @@ export default function SecurityFeed() {
     const controller = new AbortController();
     const update = async () => {
       try {
-        const response = await fetch('/api/security-feed', { signal: AbortSignal.any([controller.signal, AbortSignal.timeout(10000)]), cache: 'no-store' });
+        const response = await fetch('/api/security-feed', { signal: AbortSignal.any([controller.signal, AbortSignal.timeout(30000)]), cache: 'no-store' });
         if (!response.ok) throw new Error('Feed unavailable');
         const next: Feed = await response.json();
         if (!Array.isArray(next.wordpress) || !Array.isArray(next.latest) || !Array.isArray(next.disclosed?.products)) throw new Error('Feed format unavailable');

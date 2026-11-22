@@ -6,7 +6,7 @@ Updated 2026-11-21. Requested by Brian in the btec-web thread.
 
 Owner request: the console missed major relevant CVEs (Contact Form 7 6.2.5, Apache 2.4.71, nginx, PHP) and must refresh at least twice daily.
 
-- Refresh: unchanged and already above requirement. `/api/security-feed` revalidates hourly; mounted browsers refresh hourly.
+- Refresh: hourly on-demand revalidation plus a deterministic external warm/check every six hours (00:00, 06:00, 12:00, 18:00 UTC). The checker requests again after background regeneration, validates each source timestamp, and records unavailable/stale data rather than claiming a successful refresh. `/api/security-feed` revalidates hourly; mounted browsers refresh hourly.
 - CISA KEV selection now uses KEV `dateAdded`, not the CVE identifier year. Older identifiers newly confirmed as exploited (for example CVE-2025-42884 SAP NetWeaver, CVE-2024-10441 Synology DSM) now appear. WordPress group: up to 3 entries added in the past 365 days. Other platforms: up to 8 entries added in the past 90 days (was 4).
 - New "Newly disclosed · web software watchlist" section from the NIST NVD CVE API 2.0, published in the past 30 days. Five requests per refresh, inside the public no-key rate limit (5 requests per rolling 30 seconds): F5 CNA (nginx), exact keyword "Apache HTTP Server", PHP CNA, OpenSSL CNA, keyword "WordPress". `WATCHLIST` in `lib/security-feed.ts` matches each product's own NVD description styles, so add-ons named after a plugin (for example "Ultra Addons for Contact Form 7") are excluded. Plugins: Contact Form 7, WooCommerce, Elementor, Yoast SEO, Gravity Forms, WPForms, Wordfence, Jetpack, Akismet, All in One SEO, LiteSpeed Cache, UpdraftPlus, Really Simple Security.
 - Each product shows its total count, critical/high counts, and the top 3 CVEs (KEV-listed first, then severity, then date), each linked to NVD, plus a vendor advisory link. CVEs also in CISA KEV carry an "Exploited · CISA KEV" label. Severity is shown as text, never color only.
@@ -19,10 +19,10 @@ Owner request: the console missed major relevant CVEs (Contact Form 7 6.2.5, Apa
 
 - Shared right-side `TransparencyConsole` now starts with public security context, separate from local browser readings.
 - `/api/security-feed` fetches the fixed CISA KEV JSON URL, with an 8-second source timeout and hourly Next.js revalidation. Browser requests stay same-origin and contain no console readings.
-- `lib/security-feed.ts` validates catalog structure and individual entries, filters by current UTC CVE identifier year, and sorts by date added to KEV (then numeric ID). Shows three WordPress-ecosystem items and four other recent entries, without duplicate IDs across groups.
+- `lib/security-feed.ts` validates catalog structure and individual entries, selects by date added to KEV (not identifier year), and sorts by date added (then numeric ID). Shows three WordPress-ecosystem items and eight other recent entries, without duplicate IDs across groups.
 - CISA KEV inclusion is the evidence for confirmed exploitation. There is no invented severity score, claim of an unpatched current exploit, or claim that this site/device runs affected software. Entry details link to CISA and NVD for affected versions and mitigations.
-- A small official catalog snapshot saved November 9 is used if the upstream request fails. Its original dates are displayed and it is labeled as saved data. A client network failure uses the same fallback; a later refresh failure retains the last retrieved data with an explicit failure label. A new calendar year does not relabel previous-year identifiers as current.
-- Browser refreshes hourly while mounted. It has a 10-second timeout, aborts on unmount, and uses no third-party embed or runtime dependency.
+- A dated public CISA and NVD snapshot saved November 21 is used if the upstream request fails. Its original dates are displayed and it is labeled as saved data. A client network failure uses the same fallback; a later refresh failure retains the last retrieved data with an explicit failure label. Snapshot dates remain unchanged when sources are unavailable.
+- Browser refreshes hourly while mounted. It has a 30-second timeout (longer than the 20-second upstream NVD deadline), aborts on unmount, and uses no third-party embed or runtime dependency.
 - Policy link opens a collapsed console, scrolls to the CVE heading and moves keyboard focus. Repeated same-fragment clicks work too. On smaller viewports the existing console stays inline and scrollable.
 
 ## Policy and factual timeline
@@ -41,7 +41,7 @@ Sources checked November 9:
 - https://cveawg.mitre.org/api/cve/CVE-2026-87902
 - https://wordpress.org/news/2026/10/wordpress-7-1-4/
 
-## Observed checks
+## Original November 9 checks (historical, superseded by coverage update above)
 
 - Webpack production build passed, with TypeScript and all 38 generated routes. `/api/security-feed` recorded a 3600-second revalidation interval and returned the live catalog, not fallback.
 - Changed-file ESLint and `git diff --check` passed.
