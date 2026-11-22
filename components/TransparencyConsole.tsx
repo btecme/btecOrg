@@ -116,12 +116,12 @@ export default function TransparencyConsole() {
         <h2><span aria-hidden="true">04 / </span>What leaves this device</h2>
         <p>Page and asset requests reach the site host (Vercel). Servers can receive your IP address, browser headers and requested URL. Their logs and retention are not visible here.</p>
         <p>No analytics SDK or advertising pixel is installed in the site code. This is not a guarantee about browser extensions, hosting infrastructure or third-party services.</p>
-        <p>The security feed requests <code>/api/security-feed</code> from this site. The server retrieves public CISA and NIST NVD data; your browser does not contact either unless you follow a source link. No browser readings are included in the feed request.</p>
+        <p>Security feeds request <code>/api/security-feed</code> and <code>/api/platform-advisories</code> from this site. The server retrieves public CISA, NIST NVD, vendor and security-news feeds. Your browser does not contact those sources for these feeds; following an external link does. No browser readings are included in feed requests.</p>
         <p>Submitting Contact sends your name, email, message and any company or service selection to <strong>Formspree</strong>. This console never reads those values. Formspree stores submission history; recipient, routing and retention settings remain unverified. The retired <code>/api/contact</code> endpoint rejects submissions without reading or logging their bodies. This does not establish that historical logs were deleted.</p>
         <p>BASE loads a texture from <code>raw.githubusercontent.com</code>; OSP video loads from <code>media.b-tec.org</code>. Those servers receive the corresponding requests. Following external links shares a request with that destination.</p>
       </section>
       <p><a href="/privacy">Privacy &amp; Site Preferences</a> · storage, requests and resetting choices.</p>
-      <p className="console-footnote">Public CVE reports are shared information. Browser readings are your session only. No identity lookup, IP lookup, location permission or added tracking.</p>
+      <p className="console-footnote">Public security reports are shared information. Browser readings are your session only. No identity lookup, IP lookup, location permission or added tracking.</p>
     </div>
   </aside>;
 }

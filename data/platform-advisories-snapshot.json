@@ -1,0 +1,137 @@
+{
+  "checkedAt": "2026-11-22T11:32:34.724Z",
+  "snapshot": true,
+  "days": 30,
+  "entries": [
+    {
+      "id": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
+      "title": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
+      "url": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
+      "published": "2026-11-21T22:59:58.000Z",
+      "platform": "Other infrastructure",
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer security reporting",
+      "kind": "Security reporting",
+      "summary": "Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing them to deploy unauthorized workloads and access Kubernetes secrets in customer clusters. [...]",
+      "guidance": null
+    },
+    {
+      "id": "entra-connect-health-20261121",
+      "title": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
+      "published": "2026-11-21T18:01:58.000Z",
+      "platform": "Microsoft",
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "kind": "Security reporting",
+      "summary": "Microsoft confirmed unauthorized access to tenant contact and configuration metadata. The report quotes Microsoft’s response; no CVE is identified.",
+      "guidance": "Vendor-fixed November 19; no customer patch required. Recommended follow-up: phishing vigilance, phishing-resistant MFA, and audit/sign-in log review."
+    },
+    {
+      "id": "https://aws.amazon.com/security/security-bulletins/2026-195-aws/",
+      "title": "CVE-2026-130901 - Improper limitation of a pathname to a restricted directory in Amazon awslabs.document-loader-mcp-server",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-195-aws/",
+      "published": "2026-11-20T18:45:40.000Z",
+      "platform": "AWS",
+      "sourceId": "aws",
+      "sourceName": "AWS security bulletins",
+      "kind": "Vendor advisory",
+      "summary": "Bulletin ID: 2026-195-AWS Publication Date: 11/20/2026 10:30 AM PST Description: Improper limitation of a pathname to a restricted directory in the file access checks in Amazon awslabs.document-loader-mcp-server 1.0.10 through 1.0.20 might allow a context-dependent actor, via crafted document content processed by an MCP client, to read files outside the intended base directory and, in 1.0.12 through 1.0.20, to write PNG slide images outside it. This occurs when DOCUMENT_BASE_DIR is not set or is empty and the CI, G",
+      "guidance": null
+    },
+    {
+      "id": "https://aws.amazon.com/security/security-bulletins/2026-194-aws/",
+      "title": "CVE-2026-133199 - Incorrect privilege assignment on reused e-mail addresses or group names in AWS ssosync",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-194-aws/",
+      "published": "2026-11-20T16:41:29.000Z",
+      "platform": "AWS",
+      "sourceId": "aws",
+      "sourceName": "AWS security bulletins",
+      "kind": "Vendor advisory",
+      "summary": "Bulletin ID: 2026-194-AWS Publication Date: 11/20/2026 08:30 AM PST Description: Incorrect privilege assignment in the user and group reconciliation logic in AWS ssosync before 2.9.5 might allow an authenticated remote user who is assigned a reused Google Workspace e-mail address or group name to inherit the IAM Identity Center group memberships and permission set assignments of a previously synchronized, unrelated identity, via automatic synchronization of that Google Workspace account or group. Impacted versions:",
+      "guidance": null
+    },
+    {
+      "id": "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/",
+      "title": "VMware patches vCenter zero-day exploited in attacks since September",
+      "url": "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/",
+      "published": "2026-11-20T00:26:25.000Z",
+      "platform": "Other infrastructure",
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer security reporting",
+      "kind": "Security reporting",
+      "summary": "Broadcom has released security updates to fix a critical VMware vCenter Server authentication bypass vulnerability that Chinese-linked hackers have exploited in zero-day attacks since September 2026. [...]",
+      "guidance": null
+    },
+    {
+      "id": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-089",
+      "title": "Google Cloud · GCP-2026-089",
+      "url": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-089",
+      "published": "2026-11-20T00:00:00.000Z",
+      "platform": "Google",
+      "sourceId": "google",
+      "sourceName": "Google Cloud security bulletins",
+      "kind": "Vendor advisory",
+      "summary": "Published: 2026-11-20 Description Description Severity Notes On November 18, 2026, F5 disclosed HTTP/2 vulnerabilities CVE-2026-123633 and CVE-2026-123007 in NGINX Open Source (1.19.7-1.31.8 for CVE-2026-123633; 1.9.5-1.31.8 for CVE-2026-123007) and NGINX Plus, alongside eight additional NGINX CVEs in F5's master advisory ( K000164058 ). Under specific configuration and traffic conditions, an unauthenticated remote attacker can crash an NGINX worker process (DoS) or potentially achieve remote code execution (RCE). ",
+      "guidance": null
+    },
+    {
+      "id": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-090",
+      "title": "Google Cloud · GCP-2026-090",
+      "url": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-090",
+      "published": "2026-11-20T00:00:00.000Z",
+      "platform": "Google",
+      "sourceId": "google",
+      "sourceName": "Google Cloud security bulletins",
+      "kind": "Vendor advisory",
+      "summary": "Published: 2026-11-20 Description Description Severity Notes A critical vulnerability was discovered in PHP's default file-based session handler. This impacts the following PHP versions: PHP 8.5 < 8.5.13 PHP 8.4 < 8.4.28 PHP 8.3 < 8.3.37 PHP 8.2 < 8.2.36 PHP 8.1, PHP 7.2 (end of life, no fix available) The following Google Cloud products are impacted: App Engine Standard (second-generation PHP 7.2–8.5 runtimes) App Engine Flexible Cloud Run Cloud Run functions What should I do? Immediate mitigation, all PHP applica",
+      "guidance": null
+    },
+    {
+      "id": "https://aws.amazon.com/security/security-bulletins/2026-193-aws/",
+      "title": "CVE-2026-132825 and related issues – Ruby regular expression engine and string case conversion",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-193-aws/",
+      "published": "2026-11-19T23:06:34.000Z",
+      "platform": "AWS",
+      "sourceId": "aws",
+      "sourceName": "AWS security bulletins",
+      "kind": "Vendor advisory",
+      "summary": "Bulletin ID: 2026-193-AWS Publication Date: 11/19/2026 15:05 PM PST Description: On November 18, 2026, the Ruby maintainers published fixes for seven issues in CRuby's regular expression engine and string case conversion, including CVE-2026-132825. These issues affect Ruby versions before 4.0.10, 3.4.13, and 3.3.14 and could allow remote code execution in some configurations. These issues are memory-safety issues in Ruby's regular expression engine and in string case conversion on certain non-UTF-8 encodings. When ",
+      "guidance": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "microsoft",
+      "name": "Microsoft Security Blog",
+      "url": "https://www.microsoft.com/en-us/security/blog/",
+      "checkedAt": "2026-11-22T11:32:37.897Z",
+      "status": "saved",
+      "latestPublished": "2026-11-20T17:00:00.000Z"
+    },
+    {
+      "id": "google",
+      "name": "Google Cloud security bulletins",
+      "url": "https://docs.cloud.google.com/support/bulletins",
+      "checkedAt": "2026-11-22T11:32:34.931Z",
+      "status": "saved",
+      "latestPublished": "2026-11-20T00:00:00.000Z"
+    },
+    {
+      "id": "aws",
+      "name": "AWS security bulletins",
+      "url": "https://aws.amazon.com/security/security-bulletins/",
+      "checkedAt": "2026-11-22T11:32:34.812Z",
+      "status": "saved",
+      "latestPublished": "2026-11-20T18:45:40.000Z"
+    },
+    {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer security reporting",
+      "url": "https://www.bleepingcomputer.com/news/security/",
+      "checkedAt": "2026-11-22T11:32:34.940Z",
+      "status": "saved",
+      "latestPublished": "2026-11-21T22:59:58.000Z"
+    }
+  ]
+}

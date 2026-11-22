@@ -289,3 +289,9 @@ body:has(.transparency-console) .site-main { padding-top: 28px; }
   body:has(.transparency-console[data-open="true"]) .system-map { max-width: 440px; }
 }
 @media (max-width: 900px) { .transparency-console { margin-top: 96px; } }
+
+.console-platform-sources { margin: 12px 0 20px; }
+.console-platform-sources summary { cursor: pointer; color: var(--text-link, #8ee5fa); min-height: 28px; }
+.console-platform-sources ul { list-style: none; margin: 8px 0; padding: 0; }
+.console-platform-sources small { display: block; color: var(--text-secondary, #9cb1be); font-size: 10px; }
+.console-platform-sources li { padding: 6px 0; }

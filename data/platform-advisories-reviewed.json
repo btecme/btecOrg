@@ -1,0 +1,17 @@
+{
+  "reviewedAt": "2026-11-22T11:19:27.401Z",
+  "entries": [
+    {
+      "id": "entra-connect-health-20261121",
+      "title": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
+      "published": "2026-11-21T18:01:58.000Z",
+      "platform": "Microsoft",
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "kind": "Security reporting",
+      "summary": "Microsoft confirmed unauthorized access to tenant contact and configuration metadata. The report quotes Microsoft’s response; no CVE is identified.",
+      "guidance": "Vendor-fixed November 19; no customer patch required. Recommended follow-up: phishing vigilance, phishing-resistant MFA, and audit/sign-in log review."
+    }
+  ]
+}

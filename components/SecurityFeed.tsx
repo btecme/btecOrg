@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import PlatformAdvisories from './PlatformAdvisories';
 import { CISA_CATALOG_URL, CVE_RECORD_URL, type DisclosedEntry, type DisclosedFeed, type SecurityEntry, type SecurityFeed as Feed } from '@/lib/security-feed';
 
 const date = (value: string) => new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' }).format(new Date(value));
@@ -58,12 +59,13 @@ export default function SecurityFeed() {
 
   const disclosed = feed?.disclosed;
   return <section className="console-security" aria-labelledby="console-security">
-    <h2 id="console-security" tabIndex={-1}><span aria-hidden="true">01 / </span>Current CVEs</h2>
-    <p>Vulnerabilities with confirmed exploitation from <a href={CISA_CATALOG_URL} target="_blank" rel="noopener noreferrer">CISA’s Known Exploited Vulnerabilities catalog ↗</a>, plus newly disclosed issues in common web software.</p>
+    <h2 id="console-security" tabIndex={-1}><span aria-hidden="true">01 / </span>Security advisories &amp; CVEs</h2>
+    <p>Vulnerabilities with confirmed exploitation from <a href={CISA_CATALOG_URL} target="_blank" rel="noopener noreferrer">CISA’s Known Exploited Vulnerabilities catalog ↗</a>, plus newly disclosed issues in common web software and major-platform security incidents.</p>
     <p className="console-feed-note">Public security context, not a scan of this site or your device. A CVE is a tracked vulnerability; CISA lists one once it has been exploited in the wild.</p>
     <div aria-live="polite" className="console-feed-status">
       {!feed ? <p>{unavailable ? 'Current CVEs are unavailable right now. ' : 'Loading current CVEs…'}{unavailable && <a href={CISA_CATALOG_URL}>Read the CISA catalog directly.</a>}</p> : <p>{feed.snapshot ? 'Saved snapshot; CISA feed unavailable. ' : unavailable ? 'Refresh failed; showing last retrieved data. ' : 'Refreshes hourly. '}CISA catalog updated <time dateTime={feed.catalogUpdated}>{date(feed.catalogUpdated)}</time>. NVD checked <time dateTime={feed.disclosed.retrievedAt}>{date(feed.disclosed.retrievedAt)}</time>{feed.disclosed.snapshot ? ' (saved snapshot)' : ''}.{(feed.snapshot || unavailable) && <> Data saved <time dateTime={feed.retrievedAt}>{date(feed.retrievedAt)}</time>.</>}</p>}
     </div>
+    <PlatformAdvisories />
     {feed && disclosed && <>
       <h3>WordPress ecosystem · exploited</h3>
       {feed.wordpress.length ? <Entries entries={feed.wordpress} /> : <p>No WordPress entries added to CISA KEV in the past year. That does not mean there are no vulnerabilities.</p>}
