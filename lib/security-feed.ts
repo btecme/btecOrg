@@ -1,7 +1,7 @@
 export const CISA_FEED_URL = 'https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json';
 export const CISA_CATALOG_URL = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog';
 export const NVD_API_URL = 'https://services.nvd.nist.gov/rest/json/cves/2.0';
-export const NVD_DETAIL_URL = 'https://nvd.nist.gov/vuln/detail/';
+export const CVE_RECORD_URL = 'https://www.cve.org/CVERecord?id=';
 
 const DAY = 24 * 60 * 60 * 1000;
 export const KEV_WORDPRESS_DAYS = 365;

@@ -15,6 +15,10 @@ Owner request: the console missed major relevant CVEs (Contact Form 7 6.2.5, Apa
 - Snapshot (`data/security-feed-snapshot.json`, saved 2026-11-21) now holds the selected KEV entries, the full KEV ID list for exploited labels, and trimmed watchlist NVD records. It lives in `lib/security-snapshot.ts`, which the client loads only after a failed refresh.
 - Checks: TypeScript, changed-file ESLint, `git diff --check`, production build (43 routes; `/api/security-feed` 1h revalidate, live sources, no snapshot). Chromium and Firefox at 320/390/768/1024/1440: no page or console overflow, policy link reopen/focus, required items present (nginx, PHP, Apache HTTP Server, Contact Form 7, CVE-2025-42884, CVE-2024-10441, CVE-2026-114432), browser never contacts CISA or NVD, no runtime errors, API-failure snapshot labels, no-JS CISA link. Screenshots: workspace `media/review/btec-cve-coverage/`.
 
+## Public record links
+
+Public NVD destinations were removed at the owner’s request on 2026-11-22. The console links individual vulnerabilities to CVE Program records on cve.org and retains CISA catalog and vendor advisory destinations. NVD remains the server-side aggregation source; its source names, checked timestamps, availability and privacy disclosures remain accurate. This is a link-destination change, not a data-source migration.
+
 ## Implementation
 
 - Shared right-side `TransparencyConsole` now starts with public security context, separate from local browser readings.

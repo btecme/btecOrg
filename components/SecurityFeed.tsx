@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { CISA_CATALOG_URL, NVD_DETAIL_URL, type DisclosedEntry, type DisclosedFeed, type SecurityEntry, type SecurityFeed as Feed } from '@/lib/security-feed';
+import { CISA_CATALOG_URL, CVE_RECORD_URL, type DisclosedEntry, type DisclosedFeed, type SecurityEntry, type SecurityFeed as Feed } from '@/lib/security-feed';
 
 const date = (value: string) => new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' }).format(new Date(value));
 const severity = (entry: DisclosedEntry) => entry.severity ? `${entry.severity[0]}${entry.severity.slice(1).toLowerCase()} ${entry.score?.toFixed(1) ?? ''}`.trim() : 'Not yet scored';
@@ -12,7 +12,7 @@ function Entries({ entries }: { entries: SecurityEntry[] }) {
     <strong>{entry.vendor} · {entry.product}</strong>
     <span>{entry.title}</span>
     <small>Added to CISA KEV <time dateTime={entry.added}>{date(entry.added)}</time></small>
-    <details><summary>What it means</summary><p>{entry.summary}</p><a href={`${NVD_DETAIL_URL}${entry.id}`} target="_blank" rel="noopener noreferrer">NVD record and advisories ↗</a></details>
+    <details><summary>What it means</summary><p>{entry.summary}</p><a href={`${CVE_RECORD_URL}${entry.id}`} target="_blank" rel="noopener noreferrer">CVE record and references ↗</a></details>
   </li>)}</ul>;
 }
 
@@ -21,7 +21,7 @@ function Disclosed({ disclosed }: { disclosed: DisclosedFeed }) {
     <strong>{product.name} <span className="console-kind">· {product.kind}</span></strong>
     <small>{product.total} disclosed in {disclosed.days} days{product.critical ? ` · ${product.critical} critical` : ''}{product.high ? ` · ${product.high} high` : ''}</small>
     <ul>{product.entries.map(entry => <li key={entry.id}>
-      <a href={`${NVD_DETAIL_URL}${entry.id}`} target="_blank" rel="noopener noreferrer">{entry.id} <span aria-hidden="true">↗</span></a>
+      <a href={`${CVE_RECORD_URL}${entry.id}`} target="_blank" rel="noopener noreferrer">{entry.id} <span aria-hidden="true">↗</span></a>
       <span className="console-severity" data-severity={entry.severity?.toLowerCase() ?? 'unscored'}>{severity(entry)}</span>
       {entry.exploited && <span className="console-severity" data-severity="exploited">Exploited · CISA KEV</span>}
       <small>Published <time dateTime={entry.published}>{date(entry.published)}</time></small>
@@ -59,7 +59,7 @@ export default function SecurityFeed() {
   const disclosed = feed?.disclosed;
   return <section className="console-security" aria-labelledby="console-security">
     <h2 id="console-security" tabIndex={-1}><span aria-hidden="true">01 / </span>Current CVEs</h2>
-    <p>Vulnerabilities with confirmed exploitation from <a href={CISA_CATALOG_URL} target="_blank" rel="noopener noreferrer">CISA’s Known Exploited Vulnerabilities catalog ↗</a>, plus newly disclosed issues in common web software from the <a href="https://nvd.nist.gov/general/nvd-dashboard" target="_blank" rel="noopener noreferrer">NIST NVD dashboard ↗</a>.</p>
+    <p>Vulnerabilities with confirmed exploitation from <a href={CISA_CATALOG_URL} target="_blank" rel="noopener noreferrer">CISA’s Known Exploited Vulnerabilities catalog ↗</a>, plus newly disclosed issues in common web software.</p>
     <p className="console-feed-note">Public security context, not a scan of this site or your device. A CVE is a tracked vulnerability; CISA lists one once it has been exploited in the wild.</p>
     <div aria-live="polite" className="console-feed-status">
       {!feed ? <p>{unavailable ? 'Current CVEs are unavailable right now. ' : 'Loading current CVEs…'}{unavailable && <a href={CISA_CATALOG_URL}>Read the CISA catalog directly.</a>}</p> : <p>{feed.snapshot ? 'Saved snapshot; CISA feed unavailable. ' : unavailable ? 'Refresh failed; showing last retrieved data. ' : 'Refreshes hourly. '}CISA catalog updated <time dateTime={feed.catalogUpdated}>{date(feed.catalogUpdated)}</time>. NVD checked <time dateTime={feed.disclosed.retrievedAt}>{date(feed.disclosed.retrievedAt)}</time>{feed.disclosed.snapshot ? ' (saved snapshot)' : ''}.{(feed.snapshot || unavailable) && <> Data saved <time dateTime={feed.retrievedAt}>{date(feed.retrievedAt)}</time>.</>}</p>}
