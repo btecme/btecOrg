@@ -4,7 +4,7 @@
 .homepage-candidate .hp-topline { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding-top: 16px; border-top: 1px solid var(--line); }
 .homepage-candidate h1 { max-width: 20ch; margin-top: 34px; font-size: clamp(42px, 4.6vw, 70px); font-weight: 450; line-height: 1.06; letter-spacing: -.05em; }
 .homepage-candidate h1 span { color: var(--accent); }
-.homepage-candidate .hp-intro { max-width: 640px; margin: 24px 0 28px; font-size: 17px; line-height: 1.7; color: var(--text-secondary, #c2cdd5); }
+.homepage-candidate .hp-hero .action-row { margin-top: 28px; }
 .homepage-candidate .hp-starting-points { display: flex; flex-wrap: wrap; gap: 8px 32px; margin-top: 36px; padding-block: 16px; border-block: 1px solid var(--line); }
 .homepage-candidate .hp-starting-points a { display: inline-flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 44px; font-size: 13px; color: var(--text-secondary, #c2cdd5); }
 .homepage-candidate .hp-starting-points a span { color: var(--accent); }
@@ -52,7 +52,6 @@
 @container (max-width: 600px) {
   .homepage-candidate .hp-topline .technical-note { font-size: 9px; }
   .homepage-candidate h1 { margin-top: 28px; font-size: clamp(36px, 10.4cqi, 52px); }
-  .homepage-candidate .hp-intro { font-size: 15px; line-height: 1.65; margin-top: 22px; }
   .homepage-candidate .hp-section { padding-block: 52px; }
   .homepage-candidate .hp-starting-points { display: grid; gap: 0; margin-top: 28px; padding-block: 8px; }
   .homepage-candidate .hp-starting-points a { font-size: 13px; }

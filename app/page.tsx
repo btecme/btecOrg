@@ -52,7 +52,6 @@ export default function Home() {
       <section className="site-shell hp-hero" aria-labelledby="home-title">
         <div className="hp-topline"><p className="eyebrow">Adding Value. Building Trust.</p><p className="technical-note">30+ years of hands-on experience</p></div>
         <h1 id="home-title">IT that works.<br /><span>Projects that move forward.</span></h1>
-        <p className="hp-intro">b-tec helps businesses and property owners solve practical problems: reliable IT, better systems and workflows, and hands-on support for construction and property claims.</p>
         <div className="action-row"><Link href="/contact" className="button-primary">Tell us what you need <Arrow /></Link><Link href="#services" className="button-text">Explore services <span aria-hidden="true">↓</span></Link></div>
         <nav className="hp-starting-points" aria-label="Find your service"><a href="#business-it">Business IT &amp; Support <Arrow /></a><a href="#modernization">Modernization &amp; Advisory <Arrow /></a><a href="#property-owners">Property &amp; Owner Services <Arrow /></a></nav>
       </section>
