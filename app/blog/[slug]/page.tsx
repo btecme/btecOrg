@@ -5,6 +5,9 @@ import Markdown from '@/components/Markdown';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 
+// Unknown article URLs must remain real 404s, not filesystem errors.
+export const dynamicParams = false;
+
 // 1. Helper to find the file
 function getPost(slug: string) {
     const markdownFile = fs.readFileSync(path.join('posts', slug + '.mdx'), 'utf-8');
@@ -18,7 +21,7 @@ function getPost(slug: string) {
 
 // 2. Generate Static Params
 export async function generateStaticParams() {
-    const files = fs.readdirSync(path.join('posts'));
+    const files = fs.readdirSync(path.join('posts')).filter(filename => filename.endsWith('.mdx'));
     return files.map((filename) => ({
         slug: filename.replace('.mdx', ''),
     }));
@@ -32,6 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     return {
         title: `${frontMatter.title} | b-tec Signal Log`,
         description: frontMatter.description,
+        alternates: { canonical: `https://www.b-tec.org/blog/${slug}` },
         openGraph: {
             title: frontMatter.title,
             description: frontMatter.description,
