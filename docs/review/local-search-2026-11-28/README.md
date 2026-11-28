@@ -1,3 +1,11 @@
+## Release approval — 2026-11-28
+
+Brian approved this review package. The canonical fixes, business schema and exact reviewed v3 `public/llms.txt` are approved for release. Brian explicitly confirmed the reviewed name, address and email; these are included in schema. Telephone remains omitted because none was supplied. The four local-service documents remain drafts outside site routes and sitemap.
+
+The audit and verification records below describe the pre-release review snapshot; statements about an unchanged production file refer to that snapshot. The approved v3 source SHA-256 is `223db3c54c1365594651df3d4c1f766a9e13393463fcf1aa4e86e404d954134f`.
+
+---
+
 # Local search and structured-data review
 
 Status: review branch pushed; draft pull-request creation is pending GitHub Pull requests write access. No main-branch deployment is authorized by this review request. The prepared PR description is in [pull-request.md](pull-request.md).
