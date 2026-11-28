@@ -1,6 +1,6 @@
 # Local search and structured-data review
 
-Status: draft PR only. No main-branch deployment is authorized by this review request.
+Status: review branch pushed; draft pull-request creation is pending GitHub Pull requests write access. No main-branch deployment is authorized by this review request. The prepared PR description is in [pull-request.md](pull-request.md).
 
 ## Live audit
 
