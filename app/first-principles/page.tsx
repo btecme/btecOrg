@@ -2,6 +2,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
+  alternates: { canonical: 'https://www.b-tec.org/first-principles' },
   title: 'First Principles | b-tec',
   description:
     'The principles behind how b-tec designs systems: balance, transparency, simplicity, resilience, independence, and technology that stays out of the way.',

@@ -1,0 +1,1690 @@
+{
+  "startedAt": "2026-11-28T16:05:52.478405+00:00",
+  "completedAt": "2026-11-28T16:05:54.053606+00:00",
+  "method": {
+    "requests": "GET, redirects followed and recorded",
+    "maxConcurrency": 4,
+    "parser": "BeautifulSoup html.parser; title, meta and canonical strictly within complete HTML head",
+    "duplicateNormalization": "Unicode casefold and whitespace collapse; full values must match",
+    "canonicalRule": "exactly one canonical whose raw href equals the exact sitemap URL",
+    "limits": "10MB response body; connect timeout 10s; read timeout 35s",
+    "indexingGuarantee": "None. HTTP/meta readiness does not guarantee crawling, indexing or ranking. No Search Console inspection performed.",
+    "scopeNote": "Uniqueness requirement evaluated across all 26 sitemap URLs. Draft-linked pages outside sitemap are separately fetched and not silently included in that uniqueness pass.",
+    "sharedMetadataOnDraftLinks": {
+      "note": "Outside sitemap-only scope, /research, /about and /contact share the generic title b-tec | Future Systems. /research is the only one of these in the sitemap.",
+      "urls": [
+        "https://www.b-tec.org/research",
+        "https://www.b-tec.org/about",
+        "https://www.b-tec.org/contact"
+      ]
+    }
+  },
+  "sitemaps": [
+    {
+      "url": "https://www.b-tec.org/sitemap.xml",
+      "fetchedAt": "2026-11-28T16:05:52.478405+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/sitemap.xml",
+      "redirects": [],
+      "contentType": "application/xml",
+      "xRobotsTag": null,
+      "bytes": 4444,
+      "sha256": "f389d14e4b797a96404f81d223af553d84a1498bf718926fd567eae407c585ca",
+      "type": "urlset",
+      "locCount": 26
+    }
+  ],
+  "sitemapUrlCount": 26,
+  "uniqueSitemapUrlCount": 26,
+  "duplicateSitemapEntries": [],
+  "rows": [
+    {
+      "url": "https://www.b-tec.org",
+      "fetchedAt": "2026-11-28T16:05:52.750726+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 49802,
+      "sha256": "320bc732c8768a618e9d30ed11681e808d456dd1e8dfd647cd7aafa9c8fc775f",
+      "headPresent": true,
+      "titles": [
+        "IT Support, Technology Advisory & Property Services | b-tec"
+      ],
+      "descriptions": [
+        "Practical IT support, cloud and security, technology modernization, and property-owner services. More than 30 years of hands-on experience. Tell b-tec what you need."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "IT Support, Technology Advisory & Property Services | b-tec",
+      "description": "Practical IT support, cloud and security, technology modernization, and property-owner services. More than 30 years of hands-on experience. Tell b-tec what you need.",
+      "h1": [
+        "IT that works. Projects that move forward."
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/services/websites-domains",
+      "fetchedAt": "2026-11-28T16:05:52.751884+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/services/websites-domains",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 68292,
+      "sha256": "98470e669370dd6c15d8110c56a25dd8549ef4032dcb311200aeb22e8edf7a4d",
+      "headPresent": true,
+      "titles": [
+        "Websites & Domains | Professional websites from $400 | b-tec"
+      ],
+      "descriptions": [
+        "Your website. Your domain. Handled. Professional informational websites from $400, including CMS editing. One-time builds, with ongoing services quoted separately."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/services/websites-domains"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "Websites & Domains | Professional websites from $400 | b-tec",
+      "description": "Your website. Your domain. Handled. Professional informational websites from $400, including CMS editing. One-time builds, with ongoing services quoted separately.",
+      "h1": [
+        "Your website. Your domain. Handled."
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog",
+      "fetchedAt": "2026-11-28T16:05:52.752760+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 38352,
+      "sha256": "bcf6acffc5221bb082b4a1af0348cc57be86971930a3b2906df5bb41b44ab19f",
+      "headPresent": true,
+      "titles": [
+        "Signal Log | b-tec"
+      ],
+      "descriptions": [
+        "Essays and field notes on technology, digital intelligence, and the systems and ideas shaping how we live and work."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "Signal Log | b-tec",
+      "description": "Essays and field notes on technology, digital intelligence, and the systems and ideas shaping how we live and work.",
+      "h1": [
+        "Signal Log"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/research",
+      "fetchedAt": "2026-11-28T16:05:52.755484+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/research",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 93990,
+      "sha256": "a671174cc633ece3c0c761fdf4a3f7e615ac50dee319d094f5eadfe50c0b4f5b",
+      "headPresent": true,
+      "titles": [
+        "b-tec | Future Systems"
+      ],
+      "descriptions": [
+        "b-tec is a boutique technology practice focused on public-good civil defense and professional alignment services."
+      ],
+      "canonicals": [],
+      "robots": [],
+      "noindex": false,
+      "title": "b-tec | Future Systems",
+      "description": "b-tec is a boutique technology practice focused on public-good civil defense and professional alignment services.",
+      "h1": [
+        "Research & Experimental Systems"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/osp",
+      "fetchedAt": "2026-11-28T16:05:52.951997+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/osp",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 73625,
+      "sha256": "c35a9355975543acae53603e9df59fd63ceefff420072b50894a2bbf75bfd64d",
+      "headPresent": true,
+      "titles": [
+        "OSP \u2014 Open Storage Platform | b-tec Research"
+      ],
+      "descriptions": [
+        "OSP is modern storage management software a business can own instead of rent. Isolated instances, portable data, and an agent-native service layer. Self-storage first, not self-storage only."
+      ],
+      "canonicals": [],
+      "robots": [],
+      "noindex": false,
+      "title": "OSP \u2014 Open Storage Platform | b-tec Research",
+      "description": "OSP is modern storage management software a business can own instead of rent. Isolated instances, portable data, and an agent-native service layer. Self-storage first, not self-storage only.",
+      "h1": [
+        "Stop being a tenant of your own software."
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/first-principles",
+      "fetchedAt": "2026-11-28T16:05:52.965595+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/first-principles",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 50679,
+      "sha256": "6e5cb46069542c1bb5e370bd62d73bcbfa436aac2f796f9a52273032cb04e130",
+      "headPresent": true,
+      "titles": [
+        "First Principles | b-tec"
+      ],
+      "descriptions": [
+        "The principles behind how b-tec designs systems: balance, transparency, simplicity, resilience, independence, and technology that stays out of the way."
+      ],
+      "canonicals": [],
+      "robots": [],
+      "noindex": false,
+      "title": "First Principles | b-tec",
+      "description": "The principles behind how b-tec designs systems: balance, transparency, simplicity, resilience, independence, and technology that stays out of the way.",
+      "h1": [
+        "First Principles"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/standards",
+      "fetchedAt": "2026-11-28T16:05:52.982871+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/standards",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 30939,
+      "sha256": "8228be479df7ae20ca5ddede665c1f6d00939740eb491c2b288cf9e9b880ea04",
+      "headPresent": true,
+      "titles": [
+        "Digital Product Standards | b-tec"
+      ],
+      "descriptions": [
+        "A living view of how b-tec designs and builds digital products: practical principles, honest interactions and measured architecture."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/standards"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "Digital Product Standards | b-tec",
+      "description": "A living view of how b-tec designs and builds digital products: practical principles, honest interactions and measured architecture.",
+      "h1": [
+        "Standards, in the open."
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/standards/digital-design",
+      "fetchedAt": "2026-11-28T16:05:53.027463+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/standards/digital-design",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 41705,
+      "sha256": "394274663f847eff4d57476ca839741f9281a16845911a0a1a797514970154ec",
+      "headPresent": true,
+      "titles": [
+        "Digital Design Standards | b-tec"
+      ],
+      "descriptions": [
+        "Practical principles for clear, responsive, accessible and reliable digital products."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/standards/digital-design"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "Digital Design Standards | b-tec",
+      "description": "Practical principles for clear, responsive, accessible and reliable digital products.",
+      "h1": [
+        "Digital Design Standards"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/standards/ui-responsiveness",
+      "fetchedAt": "2026-11-28T16:05:53.120509+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/standards/ui-responsiveness",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 55635,
+      "sha256": "adededb25cb20c2590c4cc7621f9d83607ebef63c3adc15685a4f7718cb95f7d",
+      "headPresent": true,
+      "titles": [
+        "UI Responsiveness Standard | b-tec"
+      ],
+      "descriptions": [
+        "Honest interaction states, preserved work, accessible feedback and purposeful motion."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/standards/ui-responsiveness"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "UI Responsiveness Standard | b-tec",
+      "description": "Honest interaction states, preserved work, accessible feedback and purposeful motion.",
+      "h1": [
+        "UI Responsiveness Standard"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/standards/api-architecture-scalability",
+      "fetchedAt": "2026-11-28T16:05:53.135212+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/standards/api-architecture-scalability",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 49983,
+      "sha256": "507b474d93e2ffc4d5825abc23d108d7cc091c6785552aeafcc5c236cd666b43",
+      "headPresent": true,
+      "titles": [
+        "API Architecture and Scalability Standard | b-tec"
+      ],
+      "descriptions": [
+        "Simple API choices, measured performance, bounded work and reliable recovery."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/standards/api-architecture-scalability"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "API Architecture and Scalability Standard | b-tec",
+      "description": "Simple API choices, measured performance, bounded work and reliable recovery.",
+      "h1": [
+        "API Architecture and Scalability Standard"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/AiAgentAmnesia-Part1",
+      "fetchedAt": "2026-11-28T16:05:53.149484+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog/AiAgentAmnesia-Part1",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 39466,
+      "sha256": "ded280a1327a1dd41334b1f27cb2d38f651b8f12f9c6ab92249f8f95391bc717",
+      "headPresent": true,
+      "titles": [
+        "Your AI Agent Forgets Everything. Here's Why That's Killing Its Potential. | b-tec Signal Log"
+      ],
+      "descriptions": [
+        "The default OpenClaw memory setup falls apart fast. Here's why some sessions feel like meeting a stranger, and why fixing it is the foundation everything else depends on. Part 1 of 2."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog/AiAgentAmnesia-Part1"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "Your AI Agent Forgets Everything. Here's Why That's Killing Its Potential. | b-tec Signal Log",
+      "description": "The default OpenClaw memory setup falls apart fast. Here's why some sessions feel like meeting a stranger, and why fixing it is the foundation everything else depends on. Part 1 of 2.",
+      "h1": [
+        "Your AI Agent Forgets Everything. Here's Why That's Killing Its Potential."
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/AiAgentAmnesia-Part2",
+      "fetchedAt": "2026-11-28T16:05:53.162523+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog/AiAgentAmnesia-Part2",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 49825,
+      "sha256": "37eb01a991ba94d8cda941e2b97b22f2a233005b625b9449f54230eb046ebef0",
+      "headPresent": true,
+      "titles": [
+        "The 3-Layer Memory System That Turns Your AI Agent Into a Digital Twin | b-tec Signal Log"
+      ],
+      "descriptions": [
+        "How a structured 3-layer memory architecture (daily notes, knowledge graph, and tacit knowledge) transforms your AI agent from a forgetful tool into a true digital twin. Part 2 of 2"
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog/AiAgentAmnesia-Part2"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "The 3-Layer Memory System That Turns Your AI Agent Into a Digital Twin | b-tec Signal Log",
+      "description": "How a structured 3-layer memory architecture (daily notes, knowledge graph, and tacit knowledge) transforms your AI agent from a forgetful tool into a true digital twin. Part 2 of 2",
+      "h1": [
+        "The 3-Layer Memory System That Turns Your AI Agent Into a Digital Twin"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/CheckYourIllusions",
+      "fetchedAt": "2026-11-28T16:05:53.263754+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog/CheckYourIllusions",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 41908,
+      "sha256": "ad5c9419e05c5410c7bc52fda3eb28b591a3106ae4d54d4c859db1c124b2eeb4",
+      "headPresent": true,
+      "titles": [
+        "Check Your Illusions | b-tec Signal Log"
+      ],
+      "descriptions": [
+        "The AI backlash isn't really about AI."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog/CheckYourIllusions"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "Check Your Illusions | b-tec Signal Log",
+      "description": "The AI backlash isn't really about AI.",
+      "h1": [
+        "Check Your Illusions"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/ClawPilled",
+      "fetchedAt": "2026-11-28T16:05:53.282583+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog/ClawPilled",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 81331,
+      "sha256": "b18c56b1e94f6e1be72e51222fe56fcebea26aedeaae619d181df65d697ea682",
+      "headPresent": true,
+      "titles": [
+        "Claw Pilled: How I Built a Personal Digital Twin in 10 Days (and It Only Tried to Kill Itself Three Times) | b-tec Signal Log"
+      ],
+      "descriptions": [
+        "Ten days, five crashes, one $133 token bomb, and a system that now runs a growing amount of my digital operations autonomously. Here is what building a real personal digital twin actually looks like."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog/ClawPilled"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "Claw Pilled: How I Built a Personal Digital Twin in 10 Days (and It Only Tried to Kill Itself Three Times) | b-tec Signal Log",
+      "description": "Ten days, five crashes, one $133 token bomb, and a system that now runs a growing amount of my digital operations autonomously. Here is what building a real personal digital twin actually looks like.",
+      "h1": [
+        "Claw Pilled: How I Built a Personal Digital Twin in 10 Days (and It Only Tried to Kill Itself Three Times)"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/CostOfChaos",
+      "fetchedAt": "2026-11-28T16:05:53.284655+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog/CostOfChaos",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 27776,
+      "sha256": "0a9654b470b03790cad3a5b6f0ce1cecd0d54c4cc4f147c049f839e6185cce5d",
+      "headPresent": true,
+      "titles": [
+        "The Cost of Chaos: Why Systems Fail | b-tec Signal Log"
+      ],
+      "descriptions": [
+        "Unstructured data is a liability. How to align your organization for the future."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog/CostOfChaos"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "The Cost of Chaos: Why Systems Fail | b-tec Signal Log",
+      "description": "Unstructured data is a liability. How to align your organization for the future.",
+      "h1": [
+        "The Cost of Chaos: Why Systems Fail"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/DigitalCivilDefense",
+      "fetchedAt": "2026-11-28T16:05:53.306308+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog/DigitalCivilDefense",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 27479,
+      "sha256": "24a74d599a044989360275d4a320769ff0db8f9faffca8d5cd4578fbb13207d9",
+      "headPresent": true,
+      "titles": [
+        "Digital Civil Defense | b-tec Signal Log"
+      ],
+      "descriptions": [
+        "Practical steps for protecting your information infrastructure."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog/DigitalCivilDefense"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "Digital Civil Defense | b-tec Signal Log",
+      "description": "Practical steps for protecting your information infrastructure.",
+      "h1": [
+        "Digital Civil Defense"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/IntroducingBASE",
+      "fetchedAt": "2026-11-28T16:05:53.439264+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog/IntroducingBASE",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 27657,
+      "sha256": "48f684aac2f55deca604f2d64ce27b02f28404c6d7689a8352c6edfbbcf4524e",
+      "headPresent": true,
+      "titles": [
+        "Introducing BASE: The Git for Human Cognition | b-tec Signal Log"
+      ],
+      "descriptions": [
+        "Why we need a sovereign archive for our digital history in the age of generative AI."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog/IntroducingBASE"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "Introducing BASE: The Git for Human Cognition | b-tec Signal Log",
+      "description": "Why we need a sovereign archive for our digital history in the age of generative AI.",
+      "h1": [
+        "Introducing BASE: The Git for Human Cognition"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/NoEdge",
+      "fetchedAt": "2026-11-28T16:05:53.451782+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog/NoEdge",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 43861,
+      "sha256": "24cdcb207555012a652d1465daca79802fb58ec400c8fc254b8fd82095f5e595",
+      "headPresent": true,
+      "titles": [
+        "No Edge | b-tec Signal Log"
+      ],
+      "descriptions": [
+        "When digital intelligence unsettles human identity, non-dual inquiry offers another way to understand awareness, worth, and belonging."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog/NoEdge"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "No Edge | b-tec Signal Log",
+      "description": "When digital intelligence unsettles human identity, non-dual inquiry offers another way to understand awareness, worth, and belonging.",
+      "h1": [
+        "No Edge",
+        "No Edge"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/ProjectGenesis",
+      "fetchedAt": "2026-11-28T16:05:53.455774+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog/ProjectGenesis",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 30039,
+      "sha256": "83e2f46ee6d5cd34886a667487c5e8340c833fbc0df65666ce523340bd75e55c",
+      "headPresent": true,
+      "titles": [
+        "Project Genesis: The Git for Cognition | b-tec Signal Log"
+      ],
+      "descriptions": [
+        "It started as a simple migration tool for Gemini 3. It became a sovereign architecture."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog/ProjectGenesis"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "Project Genesis: The Git for Cognition | b-tec Signal Log",
+      "description": "It started as a simple migration tool for Gemini 3. It became a sovereign architecture.",
+      "h1": [
+        "Project Genesis: The Git for Cognition"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/TheGateIsOpenAgain",
+      "fetchedAt": "2026-11-28T16:05:53.472317+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog/TheGateIsOpenAgain",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 54935,
+      "sha256": "153d0dee406994592af6048f6f6dd837a3901c777dbc20bfb463af3713330ef9",
+      "headPresent": true,
+      "titles": [
+        "The Gate Is Open Again | b-tec Signal Log"
+      ],
+      "descriptions": [
+        "Software vendors spent over fifteen years tightening the screws on customers who couldn't afford to leave. Now digital agents make building your own alternative faster than switching."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog/TheGateIsOpenAgain"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "The Gate Is Open Again | b-tec Signal Log",
+      "description": "Software vendors spent over fifteen years tightening the screws on customers who couldn't afford to leave. Now digital agents make building your own alternative faster than switching.",
+      "h1": [
+        "The Gate Is Open Again",
+        "The Gate Is Open Again"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/TheLlamaWhipsBack",
+      "fetchedAt": "2026-11-28T16:05:53.590124+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog/TheLlamaWhipsBack",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 31444,
+      "sha256": "80145459e09b3e7568114e0273977e90865874482e2eaec4e24f54ef3a4abfff",
+      "headPresent": true,
+      "titles": [
+        "The Llama Whips Back: Enshittification & Entropy | b-tec Signal Log"
+      ],
+      "descriptions": [
+        "Remember when software lived in a folder? A rant on the corruption of the internet."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog/TheLlamaWhipsBack"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "The Llama Whips Back: Enshittification & Entropy | b-tec Signal Log",
+      "description": "Remember when software lived in a folder? A rant on the corruption of the internet.",
+      "h1": [
+        "The Llama Whips Back: Enshittification & Entropy"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/TheRunway",
+      "fetchedAt": "2026-11-28T16:05:53.600607+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog/TheRunway",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 59701,
+      "sha256": "360e1a310924bc3f9622fba36532487644499e1877f46bdc77a560f13513503b",
+      "headPresent": true,
+      "titles": [
+        "The Runway | b-tec Signal Log"
+      ],
+      "descriptions": [
+        "Over thirty years in tech, and for the first time something doesn't feel like a faster car. It feels like an airplane. And we're at December 1903."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog/TheRunway"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "The Runway | b-tec Signal Log",
+      "description": "Over thirty years in tech, and for the first time something doesn't feel like a faster car. It feels like an airplane. And we're at December 1903.",
+      "h1": [
+        "The Runway",
+        "The Runway"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/TwoCups",
+      "fetchedAt": "2026-11-28T16:05:53.611273+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog/TwoCups",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 48404,
+      "sha256": "86a14af5fd66ee448572df0882293950b16f8df38efa5510f75405472ca83f9a",
+      "headPresent": true,
+      "titles": [
+        "Two Cups of Coffee | b-tec Signal Log"
+      ],
+      "descriptions": [
+        "Two tweets became two working prototypes before my first cup of coffee. What happens when trying an idea takes minutes instead of weekends."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog/TwoCups"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "Two Cups of Coffee | b-tec Signal Log",
+      "description": "Two tweets became two working prototypes before my first cup of coffee. What happens when trying an idea takes minutes instead of weekends.",
+      "h1": [
+        "Two Cups of Coffee",
+        "Two Cups of Coffee"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/WhySovereignDesign",
+      "fetchedAt": "2026-11-28T16:05:53.613457+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog/WhySovereignDesign",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 38798,
+      "sha256": "043f91ede270b05064bccfd801df443787ce309043073c90ccd656b582c6e055",
+      "headPresent": true,
+      "titles": [
+        "The Sovereign Design Approach: Reclaiming What We Lost | b-tec Signal Log"
+      ],
+      "descriptions": [
+        "The tools we build must amplify human capability, not extract value from human attention."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog/WhySovereignDesign"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "The Sovereign Design Approach: Reclaiming What We Lost | b-tec Signal Log",
+      "description": "The tools we build must amplify human capability, not extract value from human attention.",
+      "h1": [
+        "The Sovereign Design Approach: Reclaiming What We Lost"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/YesIUsedIt",
+      "fetchedAt": "2026-11-28T16:05:53.708298+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog/YesIUsedIt",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 46097,
+      "sha256": "2f92b212e7e800570aa1383a24b34e7abdbdf6b3d7c90a1967e2c55c24895f4d",
+      "headPresent": true,
+      "titles": [
+        "Yes, I Used It. Now What. | b-tec Signal Log"
+      ],
+      "descriptions": [
+        "The 'did you write that yourself?' question is exhausting. Let's actually talk about it."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog/YesIUsedIt"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "Yes, I Used It. Now What. | b-tec Signal Log",
+      "description": "The 'did you write that yourself?' question is exhausting. Let's actually talk about it.",
+      "h1": [
+        "Yes, I Used It. Now What.",
+        "Yes, I Used It. Now What."
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/YouDontHaveToLoveAI",
+      "fetchedAt": "2026-11-28T16:05:53.717116+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog/YouDontHaveToLoveAI",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 64584,
+      "sha256": "6901ebc78ca9c254cbf825e18564a6c47b1127dc4498540a0b7907a1efdd33fe",
+      "headPresent": true,
+      "titles": [
+        "You Don't Have to Love AI. But You Can't Afford to Ignore It. | b-tec Signal Log"
+      ],
+      "descriptions": [
+        "You don't have to trust AI, but ignoring it leaves you defenseless."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog/YouDontHaveToLoveAI"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "You Don't Have to Love AI. But You Can't Afford to Ignore It. | b-tec Signal Log",
+      "description": "You don't have to trust AI, but ignoring it leaves you defenseless.",
+      "h1": [
+        "You Don't Have to Love AI. But You Can't Afford to Ignore It.",
+        "You Don't Have to Love AI. But You Can't Afford to Ignore It."
+      ]
+    }
+  ],
+  "issues": {
+    "statusFailures": [],
+    "redirects": [],
+    "missingTitles": [],
+    "multipleTitles": [],
+    "duplicateTitles": [],
+    "missingDescriptions": [],
+    "multipleDescriptions": [],
+    "duplicateDescriptions": [],
+    "missingCanonicals": [
+      "https://www.b-tec.org/research",
+      "https://www.b-tec.org/osp",
+      "https://www.b-tec.org/first-principles"
+    ],
+    "multipleCanonicals": [],
+    "canonicalMismatches": [
+      {
+        "url": "https://www.b-tec.org",
+        "actual": [
+          "https://www.b-tec.org/"
+        ]
+      }
+    ],
+    "noindex": [],
+    "canonicalExactFailures": [
+      {
+        "url": "https://www.b-tec.org",
+        "actual": [
+          "https://www.b-tec.org/"
+        ]
+      },
+      {
+        "url": "https://www.b-tec.org/research",
+        "actual": []
+      },
+      {
+        "url": "https://www.b-tec.org/osp",
+        "actual": []
+      },
+      {
+        "url": "https://www.b-tec.org/first-principles",
+        "actual": []
+      }
+    ]
+  },
+  "draftSource": "docs/drafts/llms-v3.txt",
+  "draftSourceSha256": "223db3c54c1365594651df3d4c1f766a9e13393463fcf1aa4e86e404d954134f",
+  "draftLinks": [
+    {
+      "url": "https://www.b-tec.org/services/websites-domains",
+      "fetchedAt": "2026-11-28T16:12:20.178077+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/services/websites-domains",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 68292,
+      "sha256": "98470e669370dd6c15d8110c56a25dd8549ef4032dcb311200aeb22e8edf7a4d",
+      "headPresent": true,
+      "titles": [
+        "Websites & Domains | Professional websites from $400 | b-tec"
+      ],
+      "descriptions": [
+        "Your website. Your domain. Handled. Professional informational websites from $400, including CMS editing. One-time builds, with ongoing services quoted separately."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/services/websites-domains"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "Websites & Domains | Professional websites from $400 | b-tec",
+      "description": "Your website. Your domain. Handled. Professional informational websites from $400, including CMS editing. One-time builds, with ongoing services quoted separately.",
+      "h1": [
+        "Your website. Your domain. Handled."
+      ],
+      "label": "Websites and domains",
+      "sourceLine": 6,
+      "sourceText": "- [Websites and domains](https://www.b-tec.org/services/websites-domains): custom informational websites from $400 for the build. Hosting, domain registration, and renewals are quoted separately."
+    },
+    {
+      "url": "https://www.b-tec.org/blog/CostOfChaos",
+      "fetchedAt": "2026-11-28T16:12:20.179679+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog/CostOfChaos",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 27776,
+      "sha256": "0a9654b470b03790cad3a5b6f0ce1cecd0d54c4cc4f147c049f839e6185cce5d",
+      "headPresent": true,
+      "titles": [
+        "The Cost of Chaos: Why Systems Fail | b-tec Signal Log"
+      ],
+      "descriptions": [
+        "Unstructured data is a liability. How to align your organization for the future."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog/CostOfChaos"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "The Cost of Chaos: Why Systems Fail | b-tec Signal Log",
+      "description": "Unstructured data is a liability. How to align your organization for the future.",
+      "h1": [
+        "The Cost of Chaos: Why Systems Fail"
+      ],
+      "label": "The Cost of Chaos: Why Systems Fail",
+      "sourceLine": 39,
+      "sourceText": "- [The Cost of Chaos: Why Systems Fail](https://www.b-tec.org/blog/CostOfChaos): why unstructured data and ad hoc processes become a liability."
+    },
+    {
+      "url": "https://www.b-tec.org/blog/TheGateIsOpenAgain",
+      "fetchedAt": "2026-11-28T16:12:20.180619+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog/TheGateIsOpenAgain",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 54935,
+      "sha256": "153d0dee406994592af6048f6f6dd837a3901c777dbc20bfb463af3713330ef9",
+      "headPresent": true,
+      "titles": [
+        "The Gate Is Open Again | b-tec Signal Log"
+      ],
+      "descriptions": [
+        "Software vendors spent over fifteen years tightening the screws on customers who couldn't afford to leave. Now digital agents make building your own alternative faster than switching."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog/TheGateIsOpenAgain"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "The Gate Is Open Again | b-tec Signal Log",
+      "description": "Software vendors spent over fifteen years tightening the screws on customers who couldn't afford to leave. Now digital agents make building your own alternative faster than switching.",
+      "h1": [
+        "The Gate Is Open Again",
+        "The Gate Is Open Again"
+      ],
+      "label": "The Gate Is Open Again",
+      "sourceLine": 40,
+      "sourceText": "- [The Gate Is Open Again](https://www.b-tec.org/blog/TheGateIsOpenAgain): how software vendors' lock-in is changing and what customers can do."
+    },
+    {
+      "url": "https://www.b-tec.org/blog/DigitalCivilDefense",
+      "fetchedAt": "2026-11-28T16:12:20.181514+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog/DigitalCivilDefense",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 27479,
+      "sha256": "24a74d599a044989360275d4a320769ff0db8f9faffca8d5cd4578fbb13207d9",
+      "headPresent": true,
+      "titles": [
+        "Digital Civil Defense | b-tec Signal Log"
+      ],
+      "descriptions": [
+        "Practical steps for protecting your information infrastructure."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog/DigitalCivilDefense"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "Digital Civil Defense | b-tec Signal Log",
+      "description": "Practical steps for protecting your information infrastructure.",
+      "h1": [
+        "Digital Civil Defense"
+      ],
+      "label": "Digital Civil Defense",
+      "sourceLine": 41,
+      "sourceText": "- [Digital Civil Defense](https://www.b-tec.org/blog/DigitalCivilDefense): practical steps for protecting your information systems."
+    },
+    {
+      "url": "https://www.b-tec.org/blog/WhySovereignDesign",
+      "fetchedAt": "2026-11-28T16:12:20.386880+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog/WhySovereignDesign",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 38798,
+      "sha256": "043f91ede270b05064bccfd801df443787ce309043073c90ccd656b582c6e055",
+      "headPresent": true,
+      "titles": [
+        "The Sovereign Design Approach: Reclaiming What We Lost | b-tec Signal Log"
+      ],
+      "descriptions": [
+        "The tools we build must amplify human capability, not extract value from human attention."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog/WhySovereignDesign"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "The Sovereign Design Approach: Reclaiming What We Lost | b-tec Signal Log",
+      "description": "The tools we build must amplify human capability, not extract value from human attention.",
+      "h1": [
+        "The Sovereign Design Approach: Reclaiming What We Lost"
+      ],
+      "label": "The Sovereign Design Approach",
+      "sourceLine": 42,
+      "sourceText": "- [The Sovereign Design Approach](https://www.b-tec.org/blog/WhySovereignDesign): why tools should amplify people and keep their data under their control."
+    },
+    {
+      "url": "https://www.b-tec.org/blog/AiAgentAmnesia-Part1",
+      "fetchedAt": "2026-11-28T16:12:20.389187+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog/AiAgentAmnesia-Part1",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 39466,
+      "sha256": "ded280a1327a1dd41334b1f27cb2d38f651b8f12f9c6ab92249f8f95391bc717",
+      "headPresent": true,
+      "titles": [
+        "Your AI Agent Forgets Everything. Here's Why That's Killing Its Potential. | b-tec Signal Log"
+      ],
+      "descriptions": [
+        "The default OpenClaw memory setup falls apart fast. Here's why some sessions feel like meeting a stranger, and why fixing it is the foundation everything else depends on. Part 1 of 2."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog/AiAgentAmnesia-Part1"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "Your AI Agent Forgets Everything. Here's Why That's Killing Its Potential. | b-tec Signal Log",
+      "description": "The default OpenClaw memory setup falls apart fast. Here's why some sessions feel like meeting a stranger, and why fixing it is the foundation everything else depends on. Part 1 of 2.",
+      "h1": [
+        "Your AI Agent Forgets Everything. Here's Why That's Killing Its Potential."
+      ],
+      "label": "Your AI Agent Forgets Everything",
+      "sourceLine": 43,
+      "sourceText": "- [Your AI Agent Forgets Everything](https://www.b-tec.org/blog/AiAgentAmnesia-Part1): why agent memory fails by default, and how to fix it (part 1 of 2)."
+    },
+    {
+      "url": "https://www.b-tec.org/blog/AiAgentAmnesia-Part2",
+      "fetchedAt": "2026-11-28T16:12:20.391213+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog/AiAgentAmnesia-Part2",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 49825,
+      "sha256": "37eb01a991ba94d8cda941e2b97b22f2a233005b625b9449f54230eb046ebef0",
+      "headPresent": true,
+      "titles": [
+        "The 3-Layer Memory System That Turns Your AI Agent Into a Digital Twin | b-tec Signal Log"
+      ],
+      "descriptions": [
+        "How a structured 3-layer memory architecture (daily notes, knowledge graph, and tacit knowledge) transforms your AI agent from a forgetful tool into a true digital twin. Part 2 of 2"
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog/AiAgentAmnesia-Part2"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "The 3-Layer Memory System That Turns Your AI Agent Into a Digital Twin | b-tec Signal Log",
+      "description": "How a structured 3-layer memory architecture (daily notes, knowledge graph, and tacit knowledge) transforms your AI agent from a forgetful tool into a true digital twin. Part 2 of 2",
+      "h1": [
+        "The 3-Layer Memory System That Turns Your AI Agent Into a Digital Twin"
+      ],
+      "label": "The 3-Layer Memory System",
+      "sourceLine": 44,
+      "sourceText": "- [The 3-Layer Memory System](https://www.b-tec.org/blog/AiAgentAmnesia-Part2): a memory architecture for AI agents (part 2 of 2)."
+    },
+    {
+      "url": "https://www.b-tec.org/blog",
+      "fetchedAt": "2026-11-28T16:12:20.440555+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/blog",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 38352,
+      "sha256": "bcf6acffc5221bb082b4a1af0348cc57be86971930a3b2906df5bb41b44ab19f",
+      "headPresent": true,
+      "titles": [
+        "Signal Log | b-tec"
+      ],
+      "descriptions": [
+        "Essays and field notes on technology, digital intelligence, and the systems and ideas shaping how we live and work."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/blog"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "Signal Log | b-tec",
+      "description": "Essays and field notes on technology, digital intelligence, and the systems and ideas shaping how we live and work.",
+      "h1": [
+        "Signal Log"
+      ],
+      "label": "Blog index",
+      "sourceLine": 45,
+      "sourceText": "- [Blog index](https://www.b-tec.org/blog)"
+    },
+    {
+      "url": "https://www.b-tec.org/standards",
+      "fetchedAt": "2026-11-28T16:12:20.508107+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/standards",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 30939,
+      "sha256": "8228be479df7ae20ca5ddede665c1f6d00939740eb491c2b288cf9e9b880ea04",
+      "headPresent": true,
+      "titles": [
+        "Digital Product Standards | b-tec"
+      ],
+      "descriptions": [
+        "A living view of how b-tec designs and builds digital products: practical principles, honest interactions and measured architecture."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/standards"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "Digital Product Standards | b-tec",
+      "description": "A living view of how b-tec designs and builds digital products: practical principles, honest interactions and measured architecture.",
+      "h1": [
+        "Standards, in the open."
+      ],
+      "label": "Digital product standards",
+      "sourceLine": 48,
+      "sourceText": "- [Digital product standards](https://www.b-tec.org/standards)"
+    },
+    {
+      "url": "https://www.b-tec.org/standards/digital-design",
+      "fetchedAt": "2026-11-28T16:12:20.527613+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/standards/digital-design",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 41705,
+      "sha256": "394274663f847eff4d57476ca839741f9281a16845911a0a1a797514970154ec",
+      "headPresent": true,
+      "titles": [
+        "Digital Design Standards | b-tec"
+      ],
+      "descriptions": [
+        "Practical principles for clear, responsive, accessible and reliable digital products."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/standards/digital-design"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "Digital Design Standards | b-tec",
+      "description": "Practical principles for clear, responsive, accessible and reliable digital products.",
+      "h1": [
+        "Digital Design Standards"
+      ],
+      "label": "Digital design",
+      "sourceLine": 49,
+      "sourceText": "- [Digital design](https://www.b-tec.org/standards/digital-design)"
+    },
+    {
+      "url": "https://www.b-tec.org/standards/ui-responsiveness",
+      "fetchedAt": "2026-11-28T16:12:20.551397+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/standards/ui-responsiveness",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 55635,
+      "sha256": "adededb25cb20c2590c4cc7621f9d83607ebef63c3adc15685a4f7718cb95f7d",
+      "headPresent": true,
+      "titles": [
+        "UI Responsiveness Standard | b-tec"
+      ],
+      "descriptions": [
+        "Honest interaction states, preserved work, accessible feedback and purposeful motion."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/standards/ui-responsiveness"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "UI Responsiveness Standard | b-tec",
+      "description": "Honest interaction states, preserved work, accessible feedback and purposeful motion.",
+      "h1": [
+        "UI Responsiveness Standard"
+      ],
+      "label": "UI responsiveness",
+      "sourceLine": 50,
+      "sourceText": "- [UI responsiveness](https://www.b-tec.org/standards/ui-responsiveness)"
+    },
+    {
+      "url": "https://www.b-tec.org/standards/api-architecture-scalability",
+      "fetchedAt": "2026-11-28T16:12:20.558623+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/standards/api-architecture-scalability",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 49983,
+      "sha256": "507b474d93e2ffc4d5825abc23d108d7cc091c6785552aeafcc5c236cd666b43",
+      "headPresent": true,
+      "titles": [
+        "API Architecture and Scalability Standard | b-tec"
+      ],
+      "descriptions": [
+        "Simple API choices, measured performance, bounded work and reliable recovery."
+      ],
+      "canonicals": [
+        "https://www.b-tec.org/standards/api-architecture-scalability"
+      ],
+      "robots": [],
+      "noindex": false,
+      "title": "API Architecture and Scalability Standard | b-tec",
+      "description": "Simple API choices, measured performance, bounded work and reliable recovery.",
+      "h1": [
+        "API Architecture and Scalability Standard"
+      ],
+      "label": "API architecture and scalability",
+      "sourceLine": 51,
+      "sourceText": "- [API architecture and scalability](https://www.b-tec.org/standards/api-architecture-scalability)"
+    },
+    {
+      "url": "https://www.b-tec.org/first-principles",
+      "fetchedAt": "2026-11-28T16:12:20.607093+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/first-principles",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 50679,
+      "sha256": "6e5cb46069542c1bb5e370bd62d73bcbfa436aac2f796f9a52273032cb04e130",
+      "headPresent": true,
+      "titles": [
+        "First Principles | b-tec"
+      ],
+      "descriptions": [
+        "The principles behind how b-tec designs systems: balance, transparency, simplicity, resilience, independence, and technology that stays out of the way."
+      ],
+      "canonicals": [],
+      "robots": [],
+      "noindex": false,
+      "title": "First Principles | b-tec",
+      "description": "The principles behind how b-tec designs systems: balance, transparency, simplicity, resilience, independence, and technology that stays out of the way.",
+      "h1": [
+        "First Principles"
+      ],
+      "label": "First principles",
+      "sourceLine": 54,
+      "sourceText": "- [First principles](https://www.b-tec.org/first-principles): how we approach building systems."
+    },
+    {
+      "url": "https://www.b-tec.org/research",
+      "fetchedAt": "2026-11-28T16:12:20.677561+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/research",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 93990,
+      "sha256": "a671174cc633ece3c0c761fdf4a3f7e615ac50dee319d094f5eadfe50c0b4f5b",
+      "headPresent": true,
+      "titles": [
+        "b-tec | Future Systems"
+      ],
+      "descriptions": [
+        "b-tec is a boutique technology practice focused on public-good civil defense and professional alignment services."
+      ],
+      "canonicals": [],
+      "robots": [],
+      "noindex": false,
+      "title": "b-tec | Future Systems",
+      "description": "b-tec is a boutique technology practice focused on public-good civil defense and professional alignment services.",
+      "h1": [
+        "Research & Experimental Systems"
+      ],
+      "label": "Research lab",
+      "sourceLine": 55,
+      "sourceText": "- [Research lab](https://www.b-tec.org/research): experimental systems and field notes."
+    },
+    {
+      "url": "https://www.b-tec.org/bdf",
+      "fetchedAt": "2026-11-28T16:12:20.709395+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/bdf",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 40758,
+      "sha256": "197dffe1c8f2df3695317ef4ea02bfc87add249a63c6edc2374e0b2802442c94",
+      "headPresent": true,
+      "titles": [
+        "BDF \u2014 A PDF utility for people and agents"
+      ],
+      "descriptions": [
+        "BDF is a free Windows PDF utility built on one consistent service behind its desktop app, command line, and agent access. Local-first, and built by b-tec."
+      ],
+      "canonicals": [],
+      "robots": [],
+      "noindex": false,
+      "title": "BDF \u2014 A PDF utility for people and agents",
+      "description": "BDF is a free Windows PDF utility built on one consistent service behind its desktop app, command line, and agent access. Local-first, and built by b-tec.",
+      "h1": [
+        "BDF"
+      ],
+      "label": "BDF",
+      "sourceLine": 56,
+      "sourceText": "- [BDF](https://www.b-tec.org/bdf): Windows PDF utility (beta), local-first, with opt-in agent access."
+    },
+    {
+      "url": "https://www.b-tec.org/show",
+      "fetchedAt": "2026-11-28T16:12:20.719773+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/show",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 29747,
+      "sha256": "bebebf48abdd9b6581bd6eb53b3f9c22cfdfb31ab03dd753e774cd7f2a3accf1",
+      "headPresent": true,
+      "titles": [
+        "SHOW: Know which shows pay."
+      ],
+      "descriptions": [
+        "A 15-second look at SHOW. Log a market in three taps and see which shows actually pay. Free, private, no spreadsheets."
+      ],
+      "canonicals": [],
+      "robots": [],
+      "noindex": false,
+      "title": "SHOW: Know which shows pay.",
+      "description": "A 15-second look at SHOW. Log a market in three taps and see which shows actually pay. Free, private, no spreadsheets.",
+      "h1": [
+        "SHOW : Market Vendor Platform"
+      ],
+      "label": "SHOW",
+      "sourceLine": 57,
+      "sourceText": "- [SHOW](https://www.b-tec.org/show): vendor market tracker (beta), local-first and encrypted on the device."
+    },
+    {
+      "url": "https://www.b-tec.org/osp",
+      "fetchedAt": "2026-11-28T16:12:20.746469+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/osp",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 73625,
+      "sha256": "c35a9355975543acae53603e9df59fd63ceefff420072b50894a2bbf75bfd64d",
+      "headPresent": true,
+      "titles": [
+        "OSP \u2014 Open Storage Platform | b-tec Research"
+      ],
+      "descriptions": [
+        "OSP is modern storage management software a business can own instead of rent. Isolated instances, portable data, and an agent-native service layer. Self-storage first, not self-storage only."
+      ],
+      "canonicals": [],
+      "robots": [],
+      "noindex": false,
+      "title": "OSP \u2014 Open Storage Platform | b-tec Research",
+      "description": "OSP is modern storage management software a business can own instead of rent. Isolated instances, portable data, and an agent-native service layer. Self-storage first, not self-storage only.",
+      "h1": [
+        "Stop being a tenant of your own software."
+      ],
+      "label": "OSP",
+      "sourceLine": 58,
+      "sourceText": "- [OSP](https://www.b-tec.org/osp): Open Storage Platform (private beta)."
+    },
+    {
+      "url": "https://www.b-tec.org/base",
+      "fetchedAt": "2026-11-28T16:12:20.845908+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/base",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 33607,
+      "sha256": "0e55e408395c1640f5eff0e044df1b4c3b105801f2e5cf3dfc12ecb208836af5",
+      "headPresent": true,
+      "titles": [
+        "b-tec | Future Systems"
+      ],
+      "descriptions": [
+        "b-tec is a boutique technology practice focused on public-good civil defense and professional alignment services."
+      ],
+      "canonicals": [],
+      "robots": [],
+      "noindex": false,
+      "title": "b-tec | Future Systems",
+      "description": "b-tec is a boutique technology practice focused on public-good civil defense and professional alignment services.",
+      "h1": [
+        "BASE"
+      ],
+      "label": "BASE",
+      "sourceLine": 59,
+      "sourceText": "- [BASE](https://www.b-tec.org/base): local-first sovereign archive for digital history and agent conversations."
+    },
+    {
+      "url": "https://www.b-tec.org/about",
+      "fetchedAt": "2026-11-28T16:12:20.922966+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/about",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 24881,
+      "sha256": "cba50c9ec1069d997dad944408560bae372343cc6a688736413dc585dfd5bba6",
+      "headPresent": true,
+      "titles": [
+        "b-tec | Future Systems"
+      ],
+      "descriptions": [
+        "b-tec is a boutique technology practice focused on public-good civil defense and professional alignment services."
+      ],
+      "canonicals": [],
+      "robots": [],
+      "noindex": false,
+      "title": "b-tec | Future Systems",
+      "description": "b-tec is a boutique technology practice focused on public-good civil defense and professional alignment services.",
+      "h1": [
+        "Vision & Philosophy"
+      ],
+      "label": "Security advisories and public data",
+      "sourceLine": 62,
+      "sourceText": "- [Security advisories and public data](https://www.b-tec.org/about): public vulnerability reports from CISA, NVD, and vendor feeds."
+    },
+    {
+      "url": "https://www.b-tec.org/privacy",
+      "fetchedAt": "2026-11-28T16:12:20.926647+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/privacy",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 33948,
+      "sha256": "3e64e3e0d37e7d79a0e394ba0a5658c648ef49b52bb9da0b0f54800e5a2ea11a",
+      "headPresent": true,
+      "titles": [
+        "Privacy & Site Preferences | b-tec"
+      ],
+      "descriptions": [
+        "How b-tec.org uses browser preferences, handles inquiries and loads site resources."
+      ],
+      "canonicals": [],
+      "robots": [],
+      "noindex": false,
+      "title": "Privacy & Site Preferences | b-tec",
+      "description": "How b-tec.org uses browser preferences, handles inquiries and loads site resources.",
+      "h1": [
+        "Privacy & Site Preferences"
+      ],
+      "label": "Privacy and site preferences",
+      "sourceLine": 63,
+      "sourceText": "- [Privacy and site preferences](https://www.b-tec.org/privacy): what this site stores, and where requests go."
+    },
+    {
+      "url": "https://www.b-tec.org/contact",
+      "fetchedAt": "2026-11-28T16:12:20.949435+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/contact",
+      "redirects": [],
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "bytes": 19050,
+      "sha256": "54f814b4a25f8b39ad788c69a5aef5928654da297afee74fc26868c01b465f83",
+      "headPresent": true,
+      "titles": [
+        "b-tec | Future Systems"
+      ],
+      "descriptions": [
+        "b-tec is a boutique technology practice focused on public-good civil defense and professional alignment services."
+      ],
+      "canonicals": [],
+      "robots": [],
+      "noindex": false,
+      "title": "b-tec | Future Systems",
+      "description": "b-tec is a boutique technology practice focused on public-good civil defense and professional alignment services.",
+      "h1": [
+        "Tell us what you need"
+      ],
+      "label": "Contact form",
+      "sourceLine": 66,
+      "sourceText": "- [Contact form](https://www.b-tec.org/contact)"
+    }
+  ],
+  "draftUniqueUrlCount": 21,
+  "supplementalProductTargets": [
+    {
+      "url": "https://www.b-tec.org/bdf",
+      "fetchedAt": "2026-11-28T16:06:55.828988+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/bdf",
+      "title": "BDF \u2014 A PDF utility for people and agents",
+      "h1": [
+        "BDF"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/show",
+      "fetchedAt": "2026-11-28T16:06:55.829771+00:00",
+      "status": 200,
+      "finalUrl": "https://www.b-tec.org/show",
+      "title": "SHOW: Know which shows pay.",
+      "h1": [
+        "SHOW : Market Vendor Platform"
+      ]
+    }
+  ],
+  "draftRelevance": [
+    {
+      "label": "Websites and domains",
+      "url": "https://www.b-tec.org/services/websites-domains",
+      "sourceLine": 6,
+      "publishedTitle": "Websites & Domains | Professional websites from $400 | b-tec",
+      "result": "match",
+      "note": "Destination topic matches the label."
+    },
+    {
+      "label": "The Cost of Chaos: Why Systems Fail",
+      "url": "https://www.b-tec.org/blog/CostOfChaos",
+      "sourceLine": 39,
+      "publishedTitle": "The Cost of Chaos: Why Systems Fail | b-tec Signal Log",
+      "result": "exact_article_title",
+      "note": "Label equals published article title."
+    },
+    {
+      "label": "The Gate Is Open Again",
+      "url": "https://www.b-tec.org/blog/TheGateIsOpenAgain",
+      "sourceLine": 40,
+      "publishedTitle": "The Gate Is Open Again | b-tec Signal Log",
+      "result": "exact_article_title",
+      "note": "Label equals published article title."
+    },
+    {
+      "label": "Digital Civil Defense",
+      "url": "https://www.b-tec.org/blog/DigitalCivilDefense",
+      "sourceLine": 41,
+      "publishedTitle": "Digital Civil Defense | b-tec Signal Log",
+      "result": "exact_article_title",
+      "note": "Label equals published article title."
+    },
+    {
+      "label": "The Sovereign Design Approach",
+      "url": "https://www.b-tec.org/blog/WhySovereignDesign",
+      "sourceLine": 42,
+      "publishedTitle": "The Sovereign Design Approach: Reclaiming What We Lost | b-tec Signal Log",
+      "result": "accurate_shortened_article_title",
+      "note": "Label is a faithful prefix/short form of the published article title."
+    },
+    {
+      "label": "Your AI Agent Forgets Everything",
+      "url": "https://www.b-tec.org/blog/AiAgentAmnesia-Part1",
+      "sourceLine": 43,
+      "publishedTitle": "Your AI Agent Forgets Everything. Here's Why That's Killing Its Potential. | b-tec Signal Log",
+      "result": "accurate_shortened_article_title",
+      "note": "Label is a faithful prefix/short form of the published article title."
+    },
+    {
+      "label": "The 3-Layer Memory System",
+      "url": "https://www.b-tec.org/blog/AiAgentAmnesia-Part2",
+      "sourceLine": 44,
+      "publishedTitle": "The 3-Layer Memory System That Turns Your AI Agent Into a Digital Twin | b-tec Signal Log",
+      "result": "accurate_shortened_article_title",
+      "note": "Label is a faithful prefix/short form of the published article title."
+    },
+    {
+      "label": "Blog index",
+      "url": "https://www.b-tec.org/blog",
+      "sourceLine": 45,
+      "publishedTitle": "Signal Log | b-tec",
+      "result": "match",
+      "note": "Destination topic matches the label."
+    },
+    {
+      "label": "Digital product standards",
+      "url": "https://www.b-tec.org/standards",
+      "sourceLine": 48,
+      "publishedTitle": "Digital Product Standards | b-tec",
+      "result": "match",
+      "note": "Destination topic matches the label."
+    },
+    {
+      "label": "Digital design",
+      "url": "https://www.b-tec.org/standards/digital-design",
+      "sourceLine": 49,
+      "publishedTitle": "Digital Design Standards | b-tec",
+      "result": "match",
+      "note": "Destination topic matches the label."
+    },
+    {
+      "label": "UI responsiveness",
+      "url": "https://www.b-tec.org/standards/ui-responsiveness",
+      "sourceLine": 50,
+      "publishedTitle": "UI Responsiveness Standard | b-tec",
+      "result": "match",
+      "note": "Destination topic matches the label."
+    },
+    {
+      "label": "API architecture and scalability",
+      "url": "https://www.b-tec.org/standards/api-architecture-scalability",
+      "sourceLine": 51,
+      "publishedTitle": "API Architecture and Scalability Standard | b-tec",
+      "result": "match",
+      "note": "Destination topic matches the label."
+    },
+    {
+      "label": "First principles",
+      "url": "https://www.b-tec.org/first-principles",
+      "sourceLine": 54,
+      "publishedTitle": "First Principles | b-tec",
+      "result": "match",
+      "note": "Destination topic matches the label."
+    },
+    {
+      "label": "Research lab",
+      "url": "https://www.b-tec.org/research",
+      "sourceLine": 55,
+      "publishedTitle": "b-tec | Future Systems",
+      "result": "match",
+      "note": "Destination topic matches the label."
+    },
+    {
+      "label": "BDF",
+      "url": "https://www.b-tec.org/bdf",
+      "sourceLine": 56,
+      "publishedTitle": "BDF \u2014 A PDF utility for people and agents",
+      "result": "product_specific",
+      "note": "Dedicated product destination; main content identifies the named product.",
+      "claimChecks": [
+        {
+          "claim": "Windows PDF utility (beta), local-first, opt-in agent access",
+          "result": "supported",
+          "evidence": "Main content: BETA // WINDOWS PDF UTILITY; Local by Default; Access is opt-in."
+        }
+      ]
+    },
+    {
+      "label": "SHOW",
+      "url": "https://www.b-tec.org/show",
+      "sourceLine": 57,
+      "publishedTitle": "SHOW: Know which shows pay.",
+      "result": "product_specific",
+      "note": "Dedicated product destination; main content identifies the named product.",
+      "claimChecks": [
+        {
+          "claim": "vendor market tracker",
+          "result": "supported",
+          "evidence": "NEW PROJECT // LOCAL-FIRST VENDOR TOOL SHOW : Market Vendor Platform Share Download 16:9 Download 9:16 A 15-second look at SHOW. Log a market in three taps and see which shows actually pay. Free, private, no spreadsheets. Log your first show Read the research note"
+        },
+        {
+          "claim": "beta",
+          "result": "not_corroborated",
+          "evidence": "Dedicated /show main content says NEW PROJECT // LOCAL-FIRST VENDOR TOOL, not beta. No beta release stage established by this destination."
+        },
+        {
+          "claim": "local-first and encrypted on the device",
+          "result": "partially_supported",
+          "evidence": "/show main content explicitly says local-first and private, but does not independently establish device encryption. The linked /research page describes SHOW privacy-first as encrypted on-device; this is a published claim, not implementation verification."
+        }
+      ]
+    },
+    {
+      "label": "OSP",
+      "url": "https://www.b-tec.org/osp",
+      "sourceLine": 58,
+      "publishedTitle": "OSP \u2014 Open Storage Platform | b-tec Research",
+      "result": "product_specific",
+      "note": "Dedicated product destination; main content identifies the named product."
+    },
+    {
+      "label": "BASE",
+      "url": "https://www.b-tec.org/base",
+      "sourceLine": 59,
+      "publishedTitle": "b-tec | Future Systems",
+      "result": "product_specific",
+      "note": "Dedicated product destination; main content identifies the named product.",
+      "claimChecks": [
+        {
+          "claim": "local-first sovereign archive for digital history and agent conversations",
+          "result": "review_main_text",
+          "evidence": "BASE Your intelligence. Your infrastructure. A local-first, sovereign archive for your conversations with digital agents, and your digital history. The Git for human and digital agent cognition. SCROLL TO DECRYPT 01 / THE WAVES The Internet is Darkening. The waves started in 2022 and have been increasing in size. Digital-agent-powered cyber threats, disinformation, scams, social attacks. Now the wind is picking up. A growing share of the internet is now digital-agent-generated noise, persuasion, and predation. 02 / THE BUNKER A Sovereign Vault. Local First BASE pulls your history out of cloud digital-agent tools and stores it locally on your own hardware. You own the bits. Sovereign Search Search across all your conversations and documents with a local engine that respects your privacy. 03 / THE FUTURE What Comes Next. Proof of Humanity We are building a secure ID system that proves you are a real person\u2014without giving away your private data. Private Sync & Backup Sync your phone and computer directly. Optional encrypted cloud backups on your terms. Your Digital Bodyguard Future versions will actively scan the web for you, blocking scams and predatory digital agents. Become a Founding Member. $100 / One-Time. We don't want investors controlling this. We want you. A one-time payment of $100 helps us build this infrastructure. In return, you get lifetime access to BASE and all future updates. No monthly fees, ever. Join as Founding Member Current Status Core Engine: Stable UI/UX: Alpha BASE is currently in active development. Founding Membership helps fund the infrastructure build-out. Features subject to change based on security audits."
+        }
+      ]
+    },
+    {
+      "label": "Security advisories and public data",
+      "url": "https://www.b-tec.org/about",
+      "sourceLine": 62,
+      "publishedTitle": "b-tec | Future Systems",
+      "result": "weak_topic_destination",
+      "note": "The /about main content is Vision & Philosophy, not a dedicated advisory page. Security/advisory content appears in shared global Data console chrome with loading placeholders, not in the /about main content. Dynamic feed data not verified."
+    },
+    {
+      "label": "Privacy and site preferences",
+      "url": "https://www.b-tec.org/privacy",
+      "sourceLine": 63,
+      "publishedTitle": "Privacy & Site Preferences | b-tec",
+      "result": "match",
+      "note": "Destination topic matches the label."
+    },
+    {
+      "label": "Contact form",
+      "url": "https://www.b-tec.org/contact",
+      "sourceLine": 66,
+      "publishedTitle": "b-tec | Future Systems",
+      "result": "match",
+      "note": "Destination topic matches the label."
+    }
+  ],
+  "finalizedAt": "2026-11-28T16:12:21.148345+00:00",
+  "draftLinkAudit": {
+    "startedAt": "2026-11-28T16:12:20.178077+00:00",
+    "completedAt": "2026-11-28T16:12:21.148281+00:00",
+    "linkOccurrenceCount": 21,
+    "uniqueUrlCount": 21,
+    "maxConcurrency": 4,
+    "sourceSha256": "223db3c54c1365594651df3d4c1f766a9e13393463fcf1aa4e86e404d954134f",
+    "statusFailures": [],
+    "redirects": [],
+    "scopeNote": "Only latest draft links were re-fetched. Original sitemap crawl, metadata findings and timestamps are preserved unchanged."
+  },
+  "draftRevisionNote": "Latest source replaces the initial v3 link assessment. Initial BDF/SHOW /research destination findings are superseded: BDF now links /bdf, SHOW /show; BASE /base was added. No sitemap recrawl."
+}

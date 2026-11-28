@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import LocalBusinessJsonLd from '@/components/LocalBusinessJsonLd';
 import './homepage.css';
 
 const title = 'IT Support, Technology Advisory & Property Services | b-tec';
@@ -49,6 +50,7 @@ function Arrow() { return <span aria-hidden="true">↗</span>; }
 export default function Home() {
   return (
     <div className="homepage-candidate">
+      <LocalBusinessJsonLd />
       <section className="site-shell hp-hero" aria-labelledby="home-title">
         <div className="hp-topline"><p className="eyebrow">Adding Value. Building Trust.</p><p className="technical-note">30+ years of hands-on experience</p></div>
         <h1 id="home-title">IT that works.<br /><span>Projects that move forward.</span></h1>

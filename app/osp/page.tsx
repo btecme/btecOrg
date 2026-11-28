@@ -3,6 +3,7 @@ import Image from 'next/image';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
+  alternates: { canonical: 'https://www.b-tec.org/osp' },
   title: 'OSP — Open Storage Platform | b-tec Research',
   description:
     'OSP is modern storage management software a business can own instead of rent. Isolated instances, portable data, and an agent-native service layer. Self-storage first, not self-storage only.',
@@ -206,7 +207,7 @@ export default function OSPPage() {
             fully separate, exportable system of their own. This changes what the ownership model can look like rather than just a UI refresh with a chatbot bolted on.
             </p>
             <p className="text-foreground font-medium">
-            For most operators, OSP will cost a company less than most traditional storage SaaS implementation fees. That's it.
+            For most operators, OSP will cost a company less than most traditional storage SaaS implementation fees. That&apos;s it.
           </p>
         </section>
 

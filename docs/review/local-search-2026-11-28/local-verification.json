@@ -1,0 +1,31 @@
+{
+  "rows": [
+    {
+      "route": "/",
+      "status": 200,
+      "expectedSchemaCount": 1
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "expectedSchemaCount": 1
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "expectedSchemaCount": 0
+    }
+  ],
+  "jsonLdParseable": true,
+  "contactFieldsAwaitConfirmation": true,
+  "visibleCopyUnchanged": true,
+  "noJs": true,
+  "widths": [
+    390,
+    1440
+  ],
+  "productionUnchanged": true,
+  "publicLlmsUnchanged": true,
+  "draftRoutes404": true,
+  "draftsAbsentSitemap": true
+}

@@ -1,0 +1,244 @@
+{
+  "count": 26,
+  "all200": true,
+  "uniqueTitles": true,
+  "uniqueDescriptions": true,
+  "selfCanonicals": true,
+  "rootSlashEquivalent": true,
+  "rows": [
+    {
+      "url": "https://www.b-tec.org",
+      "status": 200,
+      "title": "IT Support, Technology Advisory & Property Services | b-tec",
+      "description": "Practical IT support, cloud and security, technology modernization, and property-owner services. More than 30 years of hands-on experience. Tell b-tec what you need.",
+      "canonical": [
+        "https://www.b-tec.org/"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/services/websites-domains",
+      "status": 200,
+      "title": "Websites & Domains | Professional websites from $400 | b-tec",
+      "description": "Your website. Your domain. Handled. Professional informational websites from $400, including CMS editing. One-time builds, with ongoing services quoted separately.",
+      "canonical": [
+        "https://www.b-tec.org/services/websites-domains"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog",
+      "status": 200,
+      "title": "Signal Log | b-tec",
+      "description": "Essays and field notes on technology, digital intelligence, and the systems and ideas shaping how we live and work.",
+      "canonical": [
+        "https://www.b-tec.org/blog"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/research",
+      "status": 200,
+      "title": "Research Lab | b-tec",
+      "description": "Working experiments in digital agents, memory systems, and local-first products. Explore b-tec research, demonstrations, and project field notes.",
+      "canonical": [
+        "https://www.b-tec.org/research"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/osp",
+      "status": 200,
+      "title": "OSP \u2014 Open Storage Platform | b-tec Research",
+      "description": "OSP is modern storage management software a business can own instead of rent. Isolated instances, portable data, and an agent-native service layer. Self-storage first, not self-storage only.",
+      "canonical": [
+        "https://www.b-tec.org/osp"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/first-principles",
+      "status": 200,
+      "title": "First Principles | b-tec",
+      "description": "The principles behind how b-tec designs systems: balance, transparency, simplicity, resilience, independence, and technology that stays out of the way.",
+      "canonical": [
+        "https://www.b-tec.org/first-principles"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/standards",
+      "status": 200,
+      "title": "Digital Product Standards | b-tec",
+      "description": "A living view of how b-tec designs and builds digital products: practical principles, honest interactions and measured architecture.",
+      "canonical": [
+        "https://www.b-tec.org/standards"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/standards/digital-design",
+      "status": 200,
+      "title": "Digital Design Standards | b-tec",
+      "description": "Practical principles for clear, responsive, accessible and reliable digital products.",
+      "canonical": [
+        "https://www.b-tec.org/standards/digital-design"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/standards/ui-responsiveness",
+      "status": 200,
+      "title": "UI Responsiveness Standard | b-tec",
+      "description": "Honest interaction states, preserved work, accessible feedback and purposeful motion.",
+      "canonical": [
+        "https://www.b-tec.org/standards/ui-responsiveness"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/standards/api-architecture-scalability",
+      "status": 200,
+      "title": "API Architecture and Scalability Standard | b-tec",
+      "description": "Simple API choices, measured performance, bounded work and reliable recovery.",
+      "canonical": [
+        "https://www.b-tec.org/standards/api-architecture-scalability"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/AiAgentAmnesia-Part1",
+      "status": 200,
+      "title": "Your AI Agent Forgets Everything. Here's Why That's Killing Its Potential. | b-tec Signal Log",
+      "description": "The default OpenClaw memory setup falls apart fast. Here's why some sessions feel like meeting a stranger, and why fixing it is the foundation everything else depends on. Part 1 of 2.",
+      "canonical": [
+        "https://www.b-tec.org/blog/AiAgentAmnesia-Part1"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/AiAgentAmnesia-Part2",
+      "status": 200,
+      "title": "The 3-Layer Memory System That Turns Your AI Agent Into a Digital Twin | b-tec Signal Log",
+      "description": "How a structured 3-layer memory architecture (daily notes, knowledge graph, and tacit knowledge) transforms your AI agent from a forgetful tool into a true digital twin. Part 2 of 2",
+      "canonical": [
+        "https://www.b-tec.org/blog/AiAgentAmnesia-Part2"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/CheckYourIllusions",
+      "status": 200,
+      "title": "Check Your Illusions | b-tec Signal Log",
+      "description": "The AI backlash isn't really about AI.",
+      "canonical": [
+        "https://www.b-tec.org/blog/CheckYourIllusions"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/ClawPilled",
+      "status": 200,
+      "title": "Claw Pilled: How I Built a Personal Digital Twin in 10 Days (and It Only Tried to Kill Itself Three Times) | b-tec Signal Log",
+      "description": "Ten days, five crashes, one $133 token bomb, and a system that now runs a growing amount of my digital operations autonomously. Here is what building a real personal digital twin actually looks like.",
+      "canonical": [
+        "https://www.b-tec.org/blog/ClawPilled"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/CostOfChaos",
+      "status": 200,
+      "title": "The Cost of Chaos: Why Systems Fail | b-tec Signal Log",
+      "description": "Unstructured data is a liability. How to align your organization for the future.",
+      "canonical": [
+        "https://www.b-tec.org/blog/CostOfChaos"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/DigitalCivilDefense",
+      "status": 200,
+      "title": "Digital Civil Defense | b-tec Signal Log",
+      "description": "Practical steps for protecting your information infrastructure.",
+      "canonical": [
+        "https://www.b-tec.org/blog/DigitalCivilDefense"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/IntroducingBASE",
+      "status": 200,
+      "title": "Introducing BASE: The Git for Human Cognition | b-tec Signal Log",
+      "description": "Why we need a sovereign archive for our digital history in the age of generative AI.",
+      "canonical": [
+        "https://www.b-tec.org/blog/IntroducingBASE"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/NoEdge",
+      "status": 200,
+      "title": "No Edge | b-tec Signal Log",
+      "description": "When digital intelligence unsettles human identity, non-dual inquiry offers another way to understand awareness, worth, and belonging.",
+      "canonical": [
+        "https://www.b-tec.org/blog/NoEdge"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/ProjectGenesis",
+      "status": 200,
+      "title": "Project Genesis: The Git for Cognition | b-tec Signal Log",
+      "description": "It started as a simple migration tool for Gemini 3. It became a sovereign architecture.",
+      "canonical": [
+        "https://www.b-tec.org/blog/ProjectGenesis"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/TheGateIsOpenAgain",
+      "status": 200,
+      "title": "The Gate Is Open Again | b-tec Signal Log",
+      "description": "Software vendors spent over fifteen years tightening the screws on customers who couldn't afford to leave. Now digital agents make building your own alternative faster than switching.",
+      "canonical": [
+        "https://www.b-tec.org/blog/TheGateIsOpenAgain"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/TheLlamaWhipsBack",
+      "status": 200,
+      "title": "The Llama Whips Back: Enshittification & Entropy | b-tec Signal Log",
+      "description": "Remember when software lived in a folder? A rant on the corruption of the internet.",
+      "canonical": [
+        "https://www.b-tec.org/blog/TheLlamaWhipsBack"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/TheRunway",
+      "status": 200,
+      "title": "The Runway | b-tec Signal Log",
+      "description": "Over thirty years in tech, and for the first time something doesn't feel like a faster car. It feels like an airplane. And we're at December 1903.",
+      "canonical": [
+        "https://www.b-tec.org/blog/TheRunway"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/TwoCups",
+      "status": 200,
+      "title": "Two Cups of Coffee | b-tec Signal Log",
+      "description": "Two tweets became two working prototypes before my first cup of coffee. What happens when trying an idea takes minutes instead of weekends.",
+      "canonical": [
+        "https://www.b-tec.org/blog/TwoCups"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/WhySovereignDesign",
+      "status": 200,
+      "title": "The Sovereign Design Approach: Reclaiming What We Lost | b-tec Signal Log",
+      "description": "The tools we build must amplify human capability, not extract value from human attention.",
+      "canonical": [
+        "https://www.b-tec.org/blog/WhySovereignDesign"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/YesIUsedIt",
+      "status": 200,
+      "title": "Yes, I Used It. Now What. | b-tec Signal Log",
+      "description": "The 'did you write that yourself?' question is exhausting. Let's actually talk about it.",
+      "canonical": [
+        "https://www.b-tec.org/blog/YesIUsedIt"
+      ]
+    },
+    {
+      "url": "https://www.b-tec.org/blog/YouDontHaveToLoveAI",
+      "status": 200,
+      "title": "You Don't Have to Love AI. But You Can't Afford to Ignore It. | b-tec Signal Log",
+      "description": "You don't have to trust AI, but ignoring it leaves you defenseless.",
+      "canonical": [
+        "https://www.b-tec.org/blog/YouDontHaveToLoveAI"
+      ]
+    }
+  ]
+}

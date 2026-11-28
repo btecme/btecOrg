@@ -1,0 +1,68 @@
+# b-tec
+
+> b-tec is a Bourbonnais, Illinois company. We provide IT support, technology advisory, websites, and property and construction management. Our founder has 25 years of experience in architecture, engineering, construction, and owner representation (AECO) and has trained hundreds of licensed professionals. We work on-site across Chicagoland, with the south suburbs and Kankakee County as our focus.
+
+## Services
+- [Websites and domains](https://www.b-tec.org/services/websites-domains): custom informational websites from $400 for the build. Hosting, domain registration, and renewals are quoted separately.
+- IT support and repair: hardware, cloud and email, backups, security, managed support.
+- Technology advisory: virtual CIO guidance, vendor review, workflow cleanup, technology planning, system audits.
+- Property and construction management: residential and light commercial design and project management, owner representation, drone-assisted site assessments.
+
+## Issues we solve
+Performance
+- Slow, bloated websites
+- Unreliable business hardware and systems
+
+Security
+- Websites and business systems exposed to attack
+- Phishing, fake invoices, and fraudulent renewal notices
+- Outdated software and plugins
+- Lost data from failed hardware or missing backups
+
+Ownership and cost
+- SaaS lock-in and subscription creep
+- Websites that can't be exported or moved
+- Recurring costs that were never disclosed
+- Overpriced website builds
+- Tangled vendor relationships and patchwork tools
+
+Websites and forms
+- Contact form spam
+- Websites search engines can't find
+- Simple website changes that take weeks
+
+Operations
+- Unstructured data and ad hoc processes
+- Systems that break when new tools are added
+
+## Guides and articles
+- [The Cost of Chaos: Why Systems Fail](https://www.b-tec.org/blog/CostOfChaos): why unstructured data and ad hoc processes become a liability.
+- [The Gate Is Open Again](https://www.b-tec.org/blog/TheGateIsOpenAgain): how software vendors' lock-in is changing and what customers can do.
+- [Digital Civil Defense](https://www.b-tec.org/blog/DigitalCivilDefense): practical steps for protecting your information systems.
+- [The Sovereign Design Approach](https://www.b-tec.org/blog/WhySovereignDesign): why tools should amplify people and keep their data under their control.
+- [Your AI Agent Forgets Everything](https://www.b-tec.org/blog/AiAgentAmnesia-Part1): why agent memory fails by default, and how to fix it (part 1 of 2).
+- [The 3-Layer Memory System](https://www.b-tec.org/blog/AiAgentAmnesia-Part2): a memory architecture for AI agents (part 2 of 2).
+- [Blog index](https://www.b-tec.org/blog)
+
+## Standards
+- [Digital product standards](https://www.b-tec.org/standards)
+- [Digital design](https://www.b-tec.org/standards/digital-design)
+- [UI responsiveness](https://www.b-tec.org/standards/ui-responsiveness)
+- [API architecture and scalability](https://www.b-tec.org/standards/api-architecture-scalability)
+
+## Products and research
+- [First principles](https://www.b-tec.org/first-principles): how we approach building systems.
+- [Research lab](https://www.b-tec.org/research): experimental systems and field notes.
+- [BDF](https://www.b-tec.org/bdf): Windows PDF utility (beta), local-first, with opt-in agent access.
+- [SHOW](https://www.b-tec.org/show): vendor market tracker (beta), local-first and encrypted on the device.
+- [OSP](https://www.b-tec.org/osp): Open Storage Platform (private beta).
+- [BASE](https://www.b-tec.org/base): local-first sovereign archive for digital history and agent conversations.
+
+## Security and transparency
+- [Security advisories and public data](https://www.b-tec.org/about): public vulnerability reports from CISA, NVD, and vendor feeds.
+- [Privacy and site preferences](https://www.b-tec.org/privacy): what this site stores, and where requests go.
+
+## Contact
+- [Contact form](https://www.b-tec.org/contact)
+- Email: hello@b-tec.org
+- 744 Olde Oak Drive, Bourbonnais, IL 60914

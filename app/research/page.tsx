@@ -1,7 +1,14 @@
+import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import PanoramaTour from '@/components/PanoramaTour';
 import ShowLaunchVideo from '@/components/ShowLaunchVideo';
+
+export const metadata: Metadata = {
+  title: 'Research Lab | b-tec',
+  description: 'Working experiments in digital agents, memory systems, and local-first products. Explore b-tec research, demonstrations, and project field notes.',
+  alternates: { canonical: 'https://www.b-tec.org/research' },
+};
 
 export default function ResearchPage() {
   const tracks = [
