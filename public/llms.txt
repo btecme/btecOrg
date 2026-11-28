@@ -1,0 +1,48 @@
+# b-tec
+
+> b-tec is a Bourbonnais, Illinois company. We provide IT support, technology advisory, websites, and property and construction management. Our founder has 25 years of experience in architecture, engineering, construction, and owner representation (AECO) and has trained hundreds of licensed professionals. We work on-site across Chicagoland, with the south suburbs and Kankakee County as our focus.
+
+## Services
+- IT support and repair: hardware, cloud and email, backups, security, managed support.
+- Technology advisory: virtual CIO guidance, vendor review, workflow cleanup, technology planning, system audits.
+- Websites and domains: custom informational websites from $400 for the build. Hosting, domain registration, and renewals are quoted separately.
+- Property and construction management: residential and light commercial design and project management, owner representation, drone-assisted site assessments.
+
+## Issues we solve
+Performance
+- Slow, bloated websites
+- Unreliable business hardware and systems
+
+Security
+- Websites and business systems exposed to attack
+- Phishing, fake invoices, and fraudulent renewal notices
+- Outdated software and plugins
+- Lost data from failed hardware or missing backups
+
+Ownership and cost
+- SaaS lock-in and subscription creep
+- Websites that can't be exported or moved
+- Recurring costs that were never disclosed
+- Overpriced website builds
+- Tangled vendor relationships and patchwork tools
+
+Websites and forms
+- Contact form spam
+- Websites search engines can't find
+- Simple website changes that take weeks
+
+Operations
+- Unstructured data and ad hoc processes
+- Systems that break when new tools are added
+
+## Products and research
+- BDF: Windows PDF utility (beta), local-first, with opt-in agent access.
+- SHOW: vendor market tracker (beta), local-first and encrypted on the device.
+- OSP: Open Storage Platform (private beta).
+- BASE: sovereign archive for digital history.
+- Research lab: https://www.b-tec.org/research
+
+## Contact
+- Contact form: https://www.b-tec.org/contact
+- Email: hello@b-tec.org
+- 744 Olde Oak Drive, Bourbonnais, IL 60914
